@@ -1,0 +1,15 @@
+# Never commit raw huge scan PDFs, Sphinx caches, or OS/editor noise
+*BETA*.pdf
+*Birles*.pdf
+*Birleş*.pdf
+*_kucuk.pdf
+*.jpg
+*.jpeg
+.doctrees/
+.buildinfo
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.swp
+*~

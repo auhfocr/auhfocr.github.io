@@ -329,7 +329,7 @@ Aynı zamanda maddi anlamda kanun diyebileceğimiz işlemlerdir.
 
 ↳ Muhatabı belli bir kişi değil geneldir.
 
-▽! Yönetmelikler en tipik düzenleyici işlemlerdir. Anayasada da öngörülmüştür.
+▽! Yönetmelikler en tipik düzenleyici işlemlerdir. Anayasa'da da öngörülmüştür.
 
 Bunun dışında mevzuatta öngörülen başka düzenleyici işlemler de var. Mesela İl İdaresi Kanunu'na baktığımızda valiye bir düzenleyici işlem yapma yetkisinin tanınmış olduğunu görüyoruz.
 
@@ -341,13 +341,13 @@ Genel emir de düzenleyici işlem mantığına uyuyor. Muhatabını ismen belirl
 
 Verdiğimiz örneğe göre bütün cenaze sahipleri bu işlemin muhatabı. Yani genellemiş.
 
-→ Anayasada öngörülmemiş olan başka adlarla da düzenleyici işlemler yapılabilir.
+→ Anayasa'da öngörülmemiş olan başka adlarla da düzenleyici işlemler yapılabilir.
 
 Tebliğ, yönerge, genelge, karar gibi isimlerle idarenin düzenleme yapması mümkündür.
 
 ↳ Bunlara "Adsız Düzenleyici İşlemler" diyoruz.
 
-★ Anayasada isimleri geçmediği için adsız denilmektedir.
+★ Anayasa'da isimleri geçmediği için adsız denilmektedir.
 
 Ancak hukuk düzeninde kabul ediliyor. Yani hukuka aykırılık yok.
 
@@ -488,3 +488,10 @@ Soru: Bakanlar Kurulu'nun 1930'larda aldığı Ayasofya Camii'nin müzeye çevri
 Cevap: İki durumun arasında bir işlem olduğundan "Ara işlem" - "Genel Karar" niteliğindedir.
 
 NOT: Hocamız son derste "İdari işlemin unsurları" konusuna giriş yapmıştır. Konu bütünlüğü olması açısından bu konu sonraki haftanın betasında yer alacak.
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   - **İdari İşlem Kavramı:** İdarenin kamu hukuku alanında, kamu gücü kullanarak hukuki sonuç doğurmak üzere yaptığı tek yanlı irade açıklamalarıdır.
+   - **Tek Yanlılık ve İcrailik:** İdari işlem ilgilinin rızasına bağlı olmaksızın hukuk düzeninde değişiklik yaratır; doğrudan uygulanabilir (icrai) ve hukuka uygunluk karinesinden yararlanır.
+   - **Re'sen İcra:** İdare, yargı kararına gerek kalmaksızın kendi işlemini doğrudan uygulayabilir.
+   - **Başlıca Tasnifler:** Birel (subjektif/şart) işlemler – düzenleyici işlemler; yararlandırıcı – yükümlendirici işlemler; açık – zımni (kabul/ret) işlemler; basit – kolektif – karma işlemler.

@@ -29,7 +29,7 @@ Yani idare hukukunun alternatifi özel hukuktur diyebiliriz.
 
 Fransız uyuşmazlık mahkemesinin 1873 tarihli bir kararı vardır. Bu karar idare hukuku kurallarının idari işleve uygulanması konusunda bir dönüm noktası kabul edilir.
 
-✱ Blanco Kararı : Blanco soyadlı küçük bir kız çocuğu fransız demiryollarına ait bir alanda oynarken ray üzerindeki aracın çarpmasıyla ağır yaralanıyor. Ailesi dava açıyor. Bu dava adli yargıda mı görülecek yoksa Danıştayda mı görülecek diye bir soru oluşuyor. Dava uyuşmazlık mahkemesine gidiyor ve uyuşmazlık mahkemesi 1873 tarihli Blanco kararıyla şunu söylüyor: İdarenin yürüttüğü kamu hizmetleri söz konusu olduğunda bu kamu hizmetinin yürütülmesinden doğan zararlar borçlar kanununun ya da medeni kanunun yani özel hukuk kurallarının uygulanması mümkün değildir. Çünkü kamu hizmetleri özel hukuktan farklı bir düzenleyişi gerektirir. Bu yüzden dava Danıştayda görülmeli ve idare hukuku kurallarına tabi olmalıdır.
+✱ Blanco Kararı : Blanco soyadlı küçük bir kız çocuğu Fransız demiryollarına ait bir alanda oynarken ray üzerindeki aracın çarpmasıyla ağır yaralanıyor. Ailesi dava açıyor. Bu dava adli yargıda mı görülecek yoksa Danıştay'da mı görülecek diye bir soru oluşuyor. Dava uyuşmazlık mahkemesine gidiyor ve uyuşmazlık mahkemesi 1873 tarihli Blanco kararıyla şunu söylüyor: İdarenin yürüttüğü kamu hizmetleri söz konusu olduğunda bu kamu hizmetinin yürütülmesinden doğan zararlar borçlar kanununun ya da medeni kanunun yani özel hukuk kurallarının uygulanması mümkün değildir. Çünkü kamu hizmetleri özel hukuktan farklı bir düzenleyişi gerektirir. Bu yüzden dava Danıştay'da görülmeli ve idare hukuku kurallarına tabi olmalıdır.
 
 .. PDF sayfa 2 (Not s. 2)
 
@@ -249,7 +249,7 @@ Bu durumlarda politik kaygı söz konusu değil daha çok nesnel bir alan belirl
 
 .. PDF sayfa 7 (Not s. 7)
 
-Ama acaba Cumhurbaşkanının yaptığı bazı işlemlerin idari işlev değil yürütme işlevi kapsamında olduğu söylenebilir mi? Hayır. [Kenar Notu: (hükümet tasarrufu)]
+Ama acaba Cumhurbaşkanı'nın yaptığı bazı işlemlerin idari işlev değil yürütme işlevi kapsamında olduğu söylenebilir mi? Hayır. [Kenar Notu: (hükümet tasarrufu)]
 
 Yasama yürütme ilişkileri Türkiye'de bu yeni sistemde yok denecek kadar az dolayısıyla o alanda fazla bir işlem yok. Ama yine de dar anlamda yürütme kapsamında yaptığı işlemler hükümet işlemidir diyebilir miyiz?
 
@@ -273,7 +273,7 @@ O zaman bu tedvin edilmemiş hukuk dalında kuralların kaynağı nedir?
 
 ↳ Bu soruyu bir özellikle açıklayabiliriz : İdare hukuku içtihadi bir hukuk dalıdır. Bütün bu kurallar yani genel idare hukuku kuralları idarenin yetkilerini sınırlayan, idarenin hangi hallerde verdiği zararlardan sorumlu olacağını öngören kuralların tümü içtihatla yani yargı kararlarıyla benimsenmiş ve o içtihadın istikrar kazanmasıyla da idare hukuku kuralına dönüşmüştür.
 
-Bugün Türkiye'de Anayasanın 125. maddesi diyor ki "idarenin her türlü eylem ve işlemlerine karşı yargı yolu açıktır."
+Bugün Türkiye'de Anayasa'nın 125. maddesi diyor ki "idarenin her türlü eylem ve işlemlerine karşı yargı yolu açıktır."
 
 ↳ İdari işleve ait son olarak söylenmesi gereken bir şey de, bir faaliyeti bir eylemi idari işlevin içinde görmemizin pratik sonucu idari işlevin yargısal denetimidir.
 
@@ -347,7 +347,7 @@ Sonuç olarak birey açısından hukuki güvenlik ve öngörülebilirlik sağlı
 
 ★ Yargı = kaza
 
-→ Jean-Jacques Rousseau ; sosyal sözleşme kitabında yasama yürütmeyi şöyle bir benzetmeyle açıklar : Yasama kafa, yürütme vücudun geri kalanı. Yani şu anlama geliyor : Bir devlette ikisine de ihtiyaç vardır. Biri olmadan diğeri olmaz. Örneğin : koşmaya karar verdik (yasama) fakat kolumuz bacağımız tutmuyor (yürütme) hiçbir sonuç ortaya çıkmaz. Tersinden bakarsak kolumuz bacağımız iyi çalışıyor ama koşmaya karar vermezsek irademizi kullanmazsak yine sonuç elde edemeyiz.
+→ Jean-Jacques Rousseau; sosyal sözleşme kitabında yasama yürütmeyi şöyle bir benzetmeyle açıklar : Yasama kafa, yürütme vücudun geri kalanı. Yani şu anlama geliyor : Bir devlette ikisine de ihtiyaç vardır. Biri olmadan diğeri olmaz. Örneğin : koşmaya karar verdik (yasama) fakat kolumuz bacağımız tutmuyor (yürütme) hiçbir sonuç ortaya çıkmaz. Tersinden bakarsak kolumuz bacağımız iyi çalışıyor ama koşmaya karar vermezsek irademizi kullanmazsak yine sonuç elde edemeyiz.
 
 Dolayısıyla yasama yürütme devlet için eşit ölçüde geçerli ama fonksiyonel bir ayrımları var.
 
@@ -379,7 +379,7 @@ Kural da olabilir bireysel durumlar da olabilir ki normlar hiyerarşisinin en al
 
 Fransız devriminden hemen sonra yürütmeye duyulan bir güvensizlik var. Hiçbir sebeple yürütme organı herhangi bir kural koymasın mantığı hakim. 1791-1792'ye kadar ilk yürütme organı kraldır. Zaten güvensizlik de bundan kaynaklanıyor.
 
-Yetersizlikler sonrasında idareye de düzenleme yetkisinin verilmesi kaçınılmaz hale geliyor. Burada en teknik sayabileceğimiz gerekçe şu ; Yasama organının yapısı, işleyişi, zamanın gerektirdiği her kuralın konulması ya da konulan kuralların ihtiyaca göre değiştirilmesi bakımından çok da elverişli olmaması.
+Yetersizlikler sonrasında idareye de düzenleme yetkisinin verilmesi kaçınılmaz hale geliyor. Burada en teknik sayabileceğimiz gerekçe şu; Yasama organının yapısı, işleyişi, zamanın gerektirdiği her kuralın konulması ya da konulan kuralların ihtiyaca göre değiştirilmesi bakımından çok da elverişli olmaması.
 
 O yüzden idarenin de bir düzenleme yetkisinin olması kaçınılmaz.
 
@@ -395,9 +395,9 @@ Bizim anayasamıza baktığımız zaman da idarenin kanundan doğan bir düzenle
 
 Sonrasında Anayasa mahkemesinin değişen bir içtihatıyla işin rengi değişti.
 
-Şöyle diyor AYM : Eğer bir konunun kanunla düzenleneceği Anayasada açıkça öngörülmüşse o zaman yasa koyucunun o konuya ilişkin genel esasları, temel çerçeveyi belirlemesi gerekir. Sonra ayrıntılı düzenlemeyi idareye bırakabilir
+Şöyle diyor AYM : Eğer bir konunun kanunla düzenleneceği Anayasa'da açıkça öngörülmüşse o zaman yasa koyucunun o konuya ilişkin genel esasları, temel çerçeveyi belirlemesi gerekir. Sonra ayrıntılı düzenlemeyi idareye bırakabilir
 
-Peki Anayasada kanunla düzenlenmesi gerektiği açıkça öngörülen bir konu değilse sadece yasallık ilkesi gereği kanunla düzenlenmesi gereken konu dediğimizde AYM diyor ki :
+Peki Anayasa'da kanunla düzenlenmesi gerektiği açıkça öngörülen bir konu değilse sadece yasallık ilkesi gereği kanunla düzenlenmesi gereken konu dediğimizde AYM diyor ki :
 
 Orada ana ilkeleri, temel çerçeveyi, prensipleri belirlemesi gerekmez yasa koyucunun sadece o konuya ilişkin bir düzenleme getirmesi yeterlidir.
 
@@ -439,9 +439,9 @@ Cumhurbaşkanı kararı : Bireysel nitelik taşır. Somut durumlara ilişkin gen
 
 Cumhurbaşkanlığı Kararnameleri An. m. 104/17'de düzenleniyor.
 
-→ An. m. 104/17 : Cumhurbaşkanı, yürütme yetkisine ilişkin konularda Cumhurbaşkanlığı kararnamesi çıkarabilir. Anayasanın ikinci kısmının birinci ve ikinci bölümlerinde yer alan temel haklar, kişi hakları ve ödevleriyle dördüncü bölümde yer alan siyasi haklar ve ödevler Cumhurbaşkanlığı kararnamesiyle düzenlenemez. Anayasada münhasıran kanunla düzenlenmesi öngörülen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz. Kanunda açıkça düzenlenen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz. Cumhurbaşkanlığı kararnamesi ile kanunlarda farklı hükümler bulunması halinde, kanun hükümleri uygulanır. Türkiye Büyük Millet Meclisinin aynı konuda kanun çıkarması durumunda Cumhurbaşkanlığı kararnamesi hükümsüz hale gelir.
+→ An. m. 104/17 : Cumhurbaşkanı, yürütme yetkisine ilişkin konularda Cumhurbaşkanlığı kararnamesi çıkarabilir. Anayasa'nın ikinci kısmının birinci ve ikinci bölümlerinde yer alan temel haklar, kişi hakları ve ödevleriyle dördüncü bölümde yer alan siyasi haklar ve ödevler Cumhurbaşkanlığı kararnamesiyle düzenlenemez. Anayasa'da münhasıran kanunla düzenlenmesi öngörülen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz. Kanunda açıkça düzenlenen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz. Cumhurbaşkanlığı kararnamesi ile kanunlarda farklı hükümler bulunması halinde, kanun hükümleri uygulanır. Türkiye Büyük Millet Meclisinin aynı konuda kanun çıkarması durumunda Cumhurbaşkanlığı kararnamesi hükümsüz hale gelir.
 
-Yasallık ilkesi açısından bizi en çok ilgilendiren boyutu Cumhurbaşkanlığı kararnamelerinin Cumhurbaşkanına, yürütme organına tanınan bir asli düzenleme yetkisinin kullanılarak çıkarılmasıdır.
+Yasallık ilkesi açısından bizi en çok ilgilendiren boyutu Cumhurbaşkanlığı kararnamelerinin Cumhurbaşkanı'na, yürütme organına tanınan bir asli düzenleme yetkisinin kullanılarak çıkarılmasıdır.
 
 Asliden kastımız Cumhurbaşkanı herhangi bir kanuna dayanmadan ilk elden bir konuyu Cumhurbaşkanlığı kararnamesi ile düzenleyebilir.
 
@@ -465,7 +465,7 @@ An. m. 104/17 bir açıklık getiriyor diyebiliriz.
 
 Anayasa Mahkemesi kararlarına baktığımızda
 
-Anılan fıkranın birinci cümlesinde Cumhurbaşkanının yürütme yetkisine ilişkin konularda Cumhurbaşkanlığı kararnamesi çıkarılabileceği ifade edilmiştir.
+Anılan fıkranın birinci cümlesinde Cumhurbaşkanı'nın yürütme yetkisine ilişkin konularda Cumhurbaşkanlığı kararnamesi çıkarılabileceği ifade edilmiştir.
 
 Buna göre yürütme yetkisine ilişkin konular dışında Cumhurbaşkanlığı kararnamesi ile düzenleme yapılması mümkün değildir.
 
@@ -485,7 +485,7 @@ Anayasa Mahkemesinin içtihatlarından çıkan sonuç bunlardan ibarettir.
 
 Türkiye Adalet Akademisi Cumhurbaşkanlığı kararnamesi ile kurulmuştur. Kamu tüzel kişiliğine de sahiptir. Akademinin görevlerine baktığımızda esas olarak hakimlerin ve savcıların staj eğitimini ve meslek içi eğitimlerini yürüten bir kuruluştur. Peki şöyle bir iddia hakkında ne düşünürüz?
 
-→ Evet Cumhurbaşkanının kamu tüzel kişisi kurmaya yetkisi var. Ama bu kamu tüzel kişisi üzerinde bu tüzel kişiliğin görevleri ve kuruluşuna ilişkin kurallar yargı yetkisinin kullanılmasını doğrudan etkileyebilir o yüzden bunun Cumhurbaşkanlığı kararnamesi ile yapılması mümkün değildir. Çünkü yalnızca yürütme yetkisine ilişkin bir konu olduğunu söylemek mümkün değildir denebilir mi?
+→ Evet Cumhurbaşkanı'nın kamu tüzel kişisi kurmaya yetkisi var. Ama bu kamu tüzel kişisi üzerinde bu tüzel kişiliğin görevleri ve kuruluşuna ilişkin kurallar yargı yetkisinin kullanılmasını doğrudan etkileyebilir o yüzden bunun Cumhurbaşkanlığı kararnamesi ile yapılması mümkün değildir. Çünkü yalnızca yürütme yetkisine ilişkin bir konu olduğunu söylemek mümkün değildir denebilir mi?
 
 ↳ ▽! Hocamız bu soruya kendisi cevap vermeyip bizim cevaplarımızı nedenleriyle birlikte ele alıp değerlendirmiştir.
 
@@ -497,9 +497,9 @@ Bir kere yürütme yetkisine ilişkin konularda çıkarılacak ama bunun dışı
 
 Geriye bir tek sosyal haklar kalıyor. Sosyal ve ekonomik haklar ve ödevler Cumhurbaşkanlığı kararnamesiyle düzenlenebilir anlamını çıkarabiliriz Ama bunların da sınırlandırılması mümkün değildir.
 
-Esas önemli ve en kapsamlı sınırlama aynı fıkranın 3. cümlesinde karşımıza çıkıyor : Anayasada münhasıran kanunla düzenlenmesi öngörülen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz.
+Esas önemli ve en kapsamlı sınırlama aynı fıkranın 3. cümlesinde karşımıza çıkıyor : Anayasa'da münhasıran kanunla düzenlenmesi öngörülen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz.
 
-Anayasada kanunla düzenleneceği belirlenen hiçbir konuda Cumhurbaşkanlığı kararnamesi çıkarılamaz.
+Anayasa'da kanunla düzenleneceği belirlenen hiçbir konuda Cumhurbaşkanlığı kararnamesi çıkarılamaz.
 
 Ne diyordu 2. cümle kişi hak ve ödevleri ile siyasi hak ve ödevler Cumhurbaşkanlığı kararnamesi ile düzenlenemez.
 
@@ -529,11 +529,11 @@ Yani temel hak ve özgürlükler ekonomik ve sosyal haklar dışında hiçbir ş
 
 α Ekonomik ve sosyal haklar ise sadece sınırlayıcı olmayan hakkın kullanımını kolaylaştırıcı ya da genişletici düzenlemelerle öngörülebilir Cumhurbaşkanlığı kararnamelerinde.
 
-Anayasada münhasıran kanunla düzenlenmesi öngörülen konulardan biri de idarenin kuruluşu ve görevleridir.
+Anayasa'da münhasıran kanunla düzenlenmesi öngörülen konulardan biri de idarenin kuruluşu ve görevleridir.
 
-Dolayısıyla Cumhurbaşkanının idarenin kuruluş ve görevlerine ilişkin de kararname çıkaramayacağı sonucu ortaya çıkıyor.
+Dolayısıyla Cumhurbaşkanı'nın idarenin kuruluş ve görevlerine ilişkin de kararname çıkaramayacağı sonucu ortaya çıkıyor.
 
-Ancak Anayasa tam bu noktada Cumhurbaşkanına bir alan açmak için An. 123. maddeyi koymakla beraber belli konularda açıkça kararname çıkarma yetkisi tanıyor.
+Ancak Anayasa tam bu noktada Cumhurbaşkanı'na bir alan açmak için An. 123. maddeyi koymakla beraber belli konularda açıkça kararname çıkarma yetkisi tanıyor.
 
 Bu belli konular şunlardır:
 
@@ -565,11 +565,11 @@ An. m. 104/17'nin 4. cümlesi diyor ki : Kanunda açıkça düzenlenen konularda
 
 Bir önceki cümleyle arasındaki farka bakalım :
 
-1\. Anayasada münhasıran kanunla düzenleneceği öngörülen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz.
+1\. Anayasa'da münhasıran kanunla düzenleneceği öngörülen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz.
 
 ↳ Kanunla düzenlemiş olsun ya da olmasın eğer anayasada bir konunun kanunla düzenleneceği öngörülmüşse Cumhurbaşkanlığı kararnamesi çıkarılamaz.
 
-2\. Anayasada münhasıran kanunla düzenlenmesi öngörülen bir konu olmayabilir. Ama eğer o konuda bir kanun varsa artık o konuda Cumhurbaşkanlığı kararnamesi çıkarılamaz.
+2\. Anayasa'da münhasıran kanunla düzenlenmesi öngörülen bir konu olmayabilir. Ama eğer o konuda bir kanun varsa artık o konuda Cumhurbaşkanlığı kararnamesi çıkarılamaz.
 
 ↳ Buradan ne anlamamız gerektiğine Anayasa Mahkemesi biraz ışık tutmuştur.
 
@@ -587,7 +587,7 @@ Eğer anayasaya uygunluğunu incelediğimiz Cumhurbaşkanlığı kararnamesi kur
 
 Ör: A kanunu ve B CBK'sı var.
 
-B Anayasaya uygun mu değil mi ona bakıyoruz.
+B Anayasa'ya uygun mu değil mi ona bakıyoruz.
 
 Birisi diyor ki B aslında kanunda açıkça düzenlenen bir konuyu düzenlemiş.
 
@@ -599,7 +599,7 @@ Bu yüzden de bu B Cumhurbaşkanlığı kararnamesi anayasaya aykırıdır.
 
 → Eğer bir konu kanunda açıkça düzenlenmişse o kanun yürürlükten kalkmadıkça o konu Cumhurbaşkanlığı kararnamesi ile düzenlenemez.
 
-Cumhurbaşkanlığı sistemi denilen bu sisteme geçilmesinden önce (2018 yılı yazında) henüz KHK'lar yani Bakanlar Kurulu varken 703 sayılı bir KHK ile Cumhurbaşkanının düzenlemesi istenilen pek çok konuda sırf Cumhurbaşkanı bu hükme takılmasın diye yani ona alan açmak için pek çok kanun yürürlükten kaldırılmıştır.
+Cumhurbaşkanlığı sistemi denilen bu sisteme geçilmesinden önce (2018 yılı yazında) henüz KHK'lar yani Bakanlar Kurulu varken 703 sayılı bir KHK ile Cumhurbaşkanı'nın düzenlemesi istenilen pek çok konuda sırf Cumhurbaşkanı bu hükme takılmasın diye yani ona alan açmak için pek çok kanun yürürlükten kaldırılmıştır.
 
 → Seçim yapılıp da Cumhurbaşkanı ile mecliste çoğunluğa sahip siyasi parti farklı olursa oldukça problem yaratabilecek bir konu da 104. maddenin 17. fıkrasının son cümlesinde yer alıyor.
 
@@ -706,3 +706,32 @@ Eğer genel ahlak kavramının nitelenmesinde bir tartışma olabilecekse ve bu 
 NOT: Hocamız dersin başında Cumhurbaşkanlığı kararnamesinin yasallık ilkesi karşısındaki durumu ve normlar hiyerarşisindeki yerine ilişkin bir soru yöneltmiştir.
 
 Bu soruyu kendi kendimize düşünmemiz gerektiğini söyledi.
+
+.. admonition:: Karşılaştırma Tablosu — CBK vs. Kanun (An. m. 104/17 Dört Sınır)
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 24 38 38
+
+      * - Ölçüt
+        - Kanun (TBMM)
+        - Cumhurbaşkanlığı Kararnamesi (CBK)
+      * - Konu Sınırı
+        - Yasama yetkisinin genelliği; her alanda düzenleme yapabilir.
+        - Yalnızca **yürütme yetkisine ilişkin** konularda çıkarılabilir (An. m. 104/17-1).
+      * - Temel Haklar Sınırı
+        - An. m. 13 çerçevesinde tüm temel hak ve hürriyetleri sınırlayabilir.
+        - Kişi hakları/ödevleri ile siyasi haklar/ödevler düzenlenemez; yalnızca **sosyal ve ekonomik haklar** düzenlenebilir (An. m. 104/17-2).
+      * - Münhasır Kanun Alanı
+        - Anayasa'da kanunla düzenlenmesi öngörülen alanlarda tek yetkilidir.
+        - Anayasa'da **münhasıran kanunla düzenlenmesi öngörülen** konularda CBK çıkarılamaz (An. m. 104/17-3).
+      * - Normlar Hiyerarşisi / Çatışma
+        - Kanunda açık hüküm bulunan konularda CBK çıkarılamaz; çatışma halinde **kanun hükümleri uygulanır** (An. m. 104/17-4).
+        - TBMM aynı konuda kanun çıkarırsa CBK **hükümsüz hale gelir** (mülga olur).
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   - **İdare Hukukunun Doğuşu:** 1873 *Blanco Kararı* (Fransa Uyuşmazlık Mahkemesi) ile kamu hizmeti ölçütü ve idarenin özel hukuktan ayrı sorumluluk rejimi yerleşmiştir.
+   - **İdari İşlevin Üç Boyutu:** Organik (idare organları), maddi (kamu yararını gerçekleştirmeye yönelik günlük, sürekli faaliyet) ve biçimsel (tek yanlı, icrai işlemler ve kamu gücü ayrıcalıkları).
+   - **Yasallık (Kanunilik) İlkesi:** *Secundum legem* (kanuna dayanma) ve *intra legem* (kanuna aykırı olmama) boyutlarıyla idarenin yetkisi kural olarak kanundan doğar (An. m. 123).
+   - **CBK ve Takdir Yetkisi:** An. m. 104/17'deki dört sınır CBK'nın alanını daraltır; idarenin takdir yetkisi ise keyfilik değil, hukuka ve kamu yararına bağlı bir seçme serbestisidir.

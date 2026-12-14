@@ -6,13 +6,13 @@ Pratik Çalışmalar
 Olay I
 --------
 
-Savunma Sanayii Başkanlığında savunma sanayii uzmanı olarak görev yapan (U), Savunma Sanayii Başkanının 12.10.2021 tarihli işlemiyle bu görevden alınmıştır. Sözü edilen işlemin iptali istemiyle idari yargıda dava açan (U), dava dilekçesinde, mevzuatta görevden alma işlemini yapmaya yetkili makamın düzenlenmediğini, Savunma Sanayii Başkanının böyle bir yetki kullanamayacağını, ayrıca yapılan işlemi haklı kılan herhangi bir neden bulunmadığını ileri sürmüştür. Davalı Başkanlık savunma dilekçesinde, görevden alma yetkisinin Cumhurbaşkanına ait olduğunu, ancak Cumhurbaşkanının bu yetkisini sözlü olarak Başkana devrettiğini belirtmiş; ayrıca görevden alma konusunda idarenin takdir yetkisini haiz olduğunu, herhangi bir nedene dayanmadan da bu işlemi yapabileceğini savunmuştur.
+Savunma Sanayii Başkanlığında savunma sanayii uzmanı olarak görev yapan (U), Savunma Sanayii Başkanının 12.10.2021 tarihli işlemiyle bu görevden alınmıştır. Sözü edilen işlemin iptali istemiyle idari yargıda dava açan (U), dava dilekçesinde, mevzuatta görevden alma işlemini yapmaya yetkili makamın düzenlenmediğini, Savunma Sanayii Başkanının böyle bir yetki kullanamayacağını, ayrıca yapılan işlemi haklı kılan herhangi bir neden bulunmadığını ileri sürmüştür. Davalı Başkanlık savunma dilekçesinde, görevden alma yetkisinin Cumhurbaşkanı'na ait olduğunu, ancak Cumhurbaşkanı'nın bu yetkisini sözlü olarak Başkana devrettiğini belirtmiş; ayrıca görevden alma konusunda idarenin takdir yetkisini haiz olduğunu, herhangi bir nedene dayanmadan da bu işlemi yapabileceğini savunmuştur.
 
 → İLGİLİ MEVZUAT
 
 7 Sayılı Savunma Sanayii Başkanlığı Hakkında CBK:
 
-\• Madde 3- (1) Cumhurbaşkanına bağlı ve tüzel kişiliği haiz Savunma Sanayii Başkanlığı kurulmuştur. (...)
+\• Madde 3- (1) Cumhurbaşkanı'na bağlı ve tüzel kişiliği haiz Savunma Sanayii Başkanlığı kurulmuştur. (...)
 
 \• Madde 8- (1) Başkanlık personeli 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu hükümlerine tabidir.
 
@@ -64,7 +64,7 @@ Kurumlar, ancak amaçlarına uygun tanıtıcı mahiyette reklam ve ilan verebili
 Olay I
 --------
 
-\• 1. soru cevabı: Bu soruda yoruma açık olmayan konu tüzelkişiliğe haiz olmasıdır. Burada yorumlanması gereken kısım "Cumhurbaşkanına bağlı" denmiş olmasıdır.
+\• 1. soru cevabı: Bu soruda yoruma açık olmayan konu tüzelkişiliğe haiz olmasıdır. Burada yorumlanması gereken kısım "Cumhurbaşkanı'na bağlı" denmiş olmasıdır.
 
 Eskiden bağlı, ilgili, ilişkili kuruluşların olduğunu, bunların kanunda tanımı olduğunu söylemiştik.
 
@@ -76,21 +76,21 @@ Bağlı kuruluş ise devlet dışında kendine ait tüzelkişiliği olan bir hiz
 
 Dolayısıyla bağlı kuruluşlar için iki durum da söz konusu olabiliyor demiştik. O yüzden bağlılık mutlaka hiyerarşiyi çağrıştırmak zorunda değil.
 
-Ama acaba bağlılıktan kast edilen Cumhurbaşkanının emir ve talimatlarıyla hareket etme, merkezi idare hiyerarşisine tabi olma gibi bir şey mi yoksa eski anlamındaki gibi aslında bir hizmet yönünden yerinden yönetim kuruluşu fakat ilginin derecesini gösteren bir şey mi?
+Ama acaba bağlılıktan kast edilen Cumhurbaşkanı'nın emir ve talimatlarıyla hareket etme, merkezi idare hiyerarşisine tabi olma gibi bir şey mi yoksa eski anlamındaki gibi aslında bir hizmet yönünden yerinden yönetim kuruluşu fakat ilginin derecesini gösteren bir şey mi?
 
 ↳ Bu soruda esas olarak yapmamız gereken tartışma bu şekildedir.
 
-2\. soru cevabı: Anayasanın 128. maddesine baktığımızda kamu görevlilerinin atanmasına ilişkin hususların kanunla düzenlendiğini görüyoruz.
+2\. soru cevabı: Anayasa'nın 128. maddesine baktığımızda kamu görevlilerinin atanmasına ilişkin hususların kanunla düzenlendiğini görüyoruz.
 
 An. m. 128/2 - Memurların ve diğer kamu görevlilerinin nitelikleri, atanmaları, görev ve yetkileri, hakları ve yükümlülükleri, aylık ve ödenekleri ve diğer özlük işleri kanunla düzenlenir. (...)
 
 .. PDF sayfa 171 (Not s. 177)
 
-An. m. 104/17 de diyor ki "Cumhurbaşkanı, yürütme yetkisine ilişkin konularda Cumhurbaşkanlığı kararnamesi çıkarabilir. (....) Anayasada münhasıran kanunla düzenlenmesi öngörülen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz. Kanunda açıkça düzenlenen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz."
+An. m. 104/17 de diyor ki "Cumhurbaşkanı, yürütme yetkisine ilişkin konularda Cumhurbaşkanlığı kararnamesi çıkarabilir. (....) Anayasa'da münhasıran kanunla düzenlenmesi öngörülen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz. Kanunda açıkça düzenlenen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz."
 
 Demek ki kamu görevlilerinin atanmasına ilişkin usul ve esasları Cumhurbaşkanlığı kararnamesi ile düzenlemek mümkün değil. Çünkü anayasa bunun münhasıran kanunla düzenleneceğini söylemiş.
 
-Ama sonra An. m. 104/9'u görüyoruz. Bu madde Cumhurbaşkanına bu konuda bir alan açıyor ve diyor ki:
+Ama sonra An. m. 104/9'u görüyoruz. Bu madde Cumhurbaşkanı'na bu konuda bir alan açıyor ve diyor ki:
 
 An. m. 104/9 - Üst kademe kamu yöneticilerini atar, görevlerine son verir ve bunların atanmalarına ilişkin usul ve esasları Cumhurbaşkanlığı kararnamesiyle düzenler.
 
@@ -104,13 +104,13 @@ Böyle olunca da An. m. 128'e gidip kanunla düzenlenmesi gerektiği sonucuna va
 
 Bu konuda karşıt görüş olarak AYM'nin söylediği birtakım şeyler var.
 
-Mesela diyor ki: Cumhurbaşkanına kamu tüzelkişisi kurma yetkisi verilmişse o yetkinin tamamen içi boş, anlamsız bir yetki olmaması için o kamu tüzelkişini kurarken buna görev verme, kadrolarını düzenleme gibi birtakım yetkileri de doğal olarak içerdiğini söylemek gerekir.
+Mesela diyor ki: Cumhurbaşkanı'na kamu tüzelkişisi kurma yetkisi verilmişse o yetkinin tamamen içi boş, anlamsız bir yetki olmaması için o kamu tüzelkişisini kurarken buna görev verme, kadrolarını düzenleme gibi birtakım yetkileri de doğal olarak içerdiğini söylemek gerekir.
 
 .. PDF sayfa 172 (Not s. 178)
 
-\• 3. soru cevabı: 5. fıkraya baktığımızda atamaya yetkili olanın Cumhurbaşkanı olduğunu anlıyoruz. Ayrıca Cumhurbaşkanının bu yetkisini Başkana devredebileceği de açıkça yazıyor.
+\• 3. soru cevabı: 5. fıkraya baktığımızda atamaya yetkili olanın Cumhurbaşkanı olduğunu anlıyoruz. Ayrıca Cumhurbaşkanı'nın bu yetkisini Başkana devredebileceği de açıkça yazıyor.
 
-Hal böyle olunca atama yetkisi Cumhurbaşkanına aittir sonucuna varıyoruz.
+Hal böyle olunca atama yetkisi Cumhurbaşkanı'na aittir sonucuna varıyoruz.
 
 Peki görevden alma yetkisi kime ait?
 
@@ -126,7 +126,7 @@ Dolayısıyla burada Cumhurbaşkanı, Savunma Sanayii Uzmanı ya da Uzman yardı
 
 İkinci kısma yani yetki devri kısmına geldiğimizde Cumhurbaşkanı bu yetkisini Başkana devredebilir. Bu doğru ama yetki devrinin yazılı olması gerekir.
 
-Soruda sözlü bir devirden bahsedildiği için bu devir geçersizdir. Yetki Cumhurbaşkanındadır ve Cumhurbaşkanına ait olan bu yetkiyi Savunma Sanayii Başkanı kullandığından burada bir yetki tecavüzü olduğunu söyleyebiliriz.
+Soruda sözlü bir devirden bahsedildiği için bu devir geçersizdir. Yetki Cumhurbaşkanındadır ve Cumhurbaşkanı'na ait olan bu yetkiyi Savunma Sanayii Başkanı kullandığından burada bir yetki tecavüzü olduğunu söyleyebiliriz.
 
 Sonuç olarak işlem yetki yönünden hukuka aykırıdır.
 
@@ -286,3 +286,9 @@ Dolayısıyla mahkemenin ilk başta bakması gereken şey idarenin gerekli güve
 Eğer bu şekilde durumların olmadığı sonucuna varılırsa o zaman kusursuz sorumluluğa geçilir.
 
 \- Bu somut olaya en uygun kusursuz sorumluluk nedeni de sosyal risk ilkesi uyarınca idarenin terör olayı dolayısıyla vatandaşın uğradığı zarardan sorumlu olması.
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   - **Teşkilat ve Tüzel Kişilik Analizi:** Bağlı ve ilgili kuruluşların devlet tüzel kişiliği içindeki veya dışındaki konumu ile hiyerarşi/vesayet ilişkisi somut olaylarda ayırt edilmelidir.
+   - **CBK ve Kanun Yetki Sınırı:** An. m. 104/17, An. m. 104/9 ve An. m. 128 birlikte okunarak kamu görevlilerinin atanması ve teşkilatlanma yetkisi değerlendirilir.
+   - **Yetki Devri ve İdari İşlem Denetimi:** Sözlü yetki devrinin geçersizliği, birel işlemlerde sebep–amaç–ölçülülük incelemesi pratik çözümlerde temel metodolojiyi oluşturur.

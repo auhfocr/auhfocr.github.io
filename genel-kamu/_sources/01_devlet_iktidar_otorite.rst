@@ -67,7 +67,7 @@ Her ne kadar günümüzdeki modern devlet yapısından çok farklı olsa da, ile
 
 İkincisi de, devletin ancak insan toplumlarının belli bir evriminden sonra ortaya çıkabilmiş olmasıdır. Ortak yararları ve karşılıklı ilişkileri nedeniyle bir topluluk halinde yaşamayı seçen insanlar, toplumu oluştururlar. İşte bu toplumda, her ne sebeple olursa olsun, bireylerin tümünün itaatini sağlayan bir üstün otorite belirir ve varlığını kabul ettirirse devlete giden yol açılmış demektir. Artık sosyal yapı, bir siyasal yapıya dönüşmüştür. Sonuç olarak devlet, insanoğlunun icat ettiği ilginç bir cihaz olarak karşımıza çıkmaktadır. Bu açıdan devlet, insanların toplum yaşamında başvurdukları bir örgütleme biçimidir ve siyasal bir organizasyondur.
 
-Yani devlete karşı bir takım güzel hisler besleniyorsa muhtemelen devleti daha güzel, daha ideal şekilde tanımlama eğilimi olur. Ya da aksine devleti ortadan kalkması gereken, zararlı yapı olarak görüyorsanız, muhtemelen devleti daha farklı tanımlarsınız.
+Yani devlete karşı birtakım güzel hisler besleniyorsa muhtemelen devleti daha güzel, daha ideal şekilde tanımlama eğilimi olur. Ya da aksine devleti ortadan kalkması gereken, zararlı yapı olarak görüyorsanız, muhtemelen devleti daha farklı tanımlarsınız.
 
 ✱ Egemenliğin süreklilik özelliği vardır, yönetenin ömründen bağımsızdır. Devlet, fetih ve boyun eğdirme yolu ile ortaya çıkmıştır. Mağlup eden toplum, mağlup olana üstün olur.
 
@@ -124,7 +124,7 @@ Bir şeyler serbest bırakılıyor yasaklanıyor. Sürekli bir döngü var. Ama 
 
 .. PDF sayfa 9 (Not s. 9)
 
-Bir soyutlamayı sorumlu tutuyorsunuz aslında. Günümüzde bu çok doğal ama hukuk devleti teorisi tam olarak oturana kadar da böyle değildi. Şuan bizim için çok doğal görünen sıradan olan şeyler yakın zamanda geçerli değildi. Dünyada bir evrim kendini göstermeye başladı. İktidarın yeniden kişiselleşmesi gibi bir olgu sanki ortaya çıkmaya başlıyor. Devletten ziyade belli oranda eskiden en azından bizim alıştığımız düzeyde iktidarın şahsileşmesi kişilerle özdeşleşmesi kendini giderek göstermeye başlıyor. Dünyada bu şekilde artan bir eğilim var. Devletin soyutluğundan tamamen vazgeçilmemekle birlikte iktidarın kişiselleşmesi anlamında yine geri dönüş anlamına geliyor.
+Bir soyutlamayı sorumlu tutuyorsunuz aslında. Günümüzde bu çok doğal ama hukuk devleti teorisi tam olarak oturana kadar da böyle değildi. Şu an bizim için çok doğal görünen sıradan olan şeyler yakın zamanda geçerli değildi. Dünyada bir evrim kendini göstermeye başladı. İktidarın yeniden kişiselleşmesi gibi bir olgu sanki ortaya çıkmaya başlıyor. Devletten ziyade belli oranda eskiden en azından bizim alıştığımız düzeyde iktidarın şahsileşmesi kişilerle özdeşleşmesi kendini giderek göstermeye başlıyor. Dünyada bu şekilde artan bir eğilim var. Devletin soyutluğundan tamamen vazgeçilmemekle birlikte iktidarın kişiselleşmesi anlamında yine geri dönüş anlamına geliyor.
 
 Devlet ve iktidar bir soyutlama. Tanımlayamam ama gördüğüm zaman tanırım diyebileceğimiz bir kavram olarak ortaya çıkıyor. Şimdi o zaman devleti anlayabilmemiz için açıklamamız gereken bir kavram iktidar kavramı. O kadar fazla anlamda kullanıyoruz ki dar anlamda, geniş anlamda, siyasi anlamda vs. Biz daha çok siyasal iktidar kavramı üzerinde duracağız. Siyasal iktidarı anlamak için genel anlamda sosyal iktidardan bahsedeceğiz. Günlük siyasette biz iktidar dediğimiz için fiilen yönetimle olan bir kadroyu bir partiyi veya bir kişiyi kastederek kullanabiliyoruz. Ama biz o anlamda kullanmayacağız. Dolayısıyla yapacağım açıklamalar daha çok devletin bu iktidar unsurunu kullanan siyasal iktidara karşılık gelecek fiilen partiye, kişiye ilişkin olmayacak. Bu ikisi arasında önemli bir fark var.
 
@@ -178,7 +178,7 @@ Kapsam bakımından siyasal iktidarın kapsama alanının çok daha geniş oldu�
 2\) Üstünlük Bakımından:
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
-Siyasal iktidarla sosyal iktidar arasında bir fark var. Tabi ki siyasal iktidar sosyal iktidardan daha üstün bir iktidar.
+Siyasal iktidarla sosyal iktidar arasında bir fark var. Tabii ki siyasal iktidar sosyal iktidardan daha üstün bir iktidar.
 
 Burada belki bizim altını çizmemiz gereken husus şu: Acaba siyasal iktidar bireyler üzerinde mi yoksa diğer sosyal iktidarlar üzerinde mi her istediğini yapabilecek anlamında bir mutlak üstünlüğe sahip? Günümüzde bunu söyleyebilmemiz mümkün değil özellikle demokratik sistemlerde. Hatta demokratik olmayan sistemleri de katabiliriz buna. Hiç kimse fiilen istediği her şeyi yapabilecek kadar sınırsız bir iktidara sahip değildir. Hele ki demokratik rejimlerde bunu zaten söyleyemiyoruz.
 
@@ -189,11 +189,11 @@ Burada belki bizim altını çizmemiz gereken husus şu: Acaba siyasal iktidar b
 
 [Kenar notu: → meşru sınırlar içerisinde devlete güç kullanma yetkisi]
 
-Tabi ki maddi güç deyince aklımıza yaptırım gelmeli. Siyasal iktidarlar yaptırım uygular, sosyal iktidarlar da yaptırım uygular mı? Tabi ki uygular. Ama o zaman aralarındaki fark ne? Yaptırımın niteliği bakımından çok temelli fark var.
+Tabii ki maddi güç deyince aklımıza yaptırım gelmeli. Siyasal iktidarlar yaptırım uygular, sosyal iktidarlar da yaptırım uygular mı? Tabii ki uygular. Ama o zaman aralarındaki fark ne? Yaptırımın niteliği bakımından çok temelli fark var.
 
-Sosyal iktidarlar da bir takım yaptırımlar uygulayabilir. Ayıplarsınız. Bu da bir yaptırımdır. Ama siyasal iktidarın yaptırımı böyle olmuyor. Para cezası, idari para cezası, hürriyeti bağlayıcı ceza hatta bazı ülkelerde ölüm cezası. Yani devlet bir insan hayatının sona ermesine bile karar verebiliyor.
+Sosyal iktidarlar da birtakım yaptırımlar uygulayabilir. Ayıplarsınız. Bu da bir yaptırımdır. Ama siyasal iktidarın yaptırımı böyle olmuyor. Para cezası, idari para cezası, hürriyeti bağlayıcı ceza hatta bazı ülkelerde ölüm cezası. Yani devlet bir insan hayatının sona ermesine bile karar verebiliyor.
 
-Cezalandırma, maddi güç kullanma konusunda benim bir tekelim var. Sadece ben yapabilirim bunu. Bazı kaynaklarda şiddet tekeli olarak geçer, bazı kaynaklarda meşru güç kullanma tekeli olarak geçer. Tabi ki meşru güç kullanma konusunda devletin tekeli vardır. Gayri meşru güç devlet kullanamaz. Devletin de güç kullanacağı durumlar yasalar da anayasalar da, uluslararası sözleşmeler de belirleniyor. Gayri meşru güç kullanma konusunda hiç kimsenin hiçbir yetkisi yoktur.
+Cezalandırma, maddi güç kullanma konusunda benim bir tekelim var. Sadece ben yapabilirim bunu. Bazı kaynaklarda şiddet tekeli olarak geçer, bazı kaynaklarda meşru güç kullanma tekeli olarak geçer. Tabii ki meşru güç kullanma konusunda devletin tekeli vardır. Gayri meşru güç devlet kullanamaz. Devletin de güç kullanacağı durumlar yasalar da anayasalar da, uluslararası sözleşmeler de belirleniyor. Gayri meşru güç kullanma konusunda hiç kimsenin hiçbir yetkisi yoktur.
 
 Sosyal iktidar resmi olarak kurulan bir tüzel kişilik olarak adlandırılır. Siyasal partiler, ticari şirketler olabilir. Devletin bunlara birtakım yaptırımları olabilir. Disiplin yaptırımları olabilir.
 
@@ -222,7 +222,7 @@ Acaba sosyal iktidarda böyle bir durumdan söz edilebilir mi? Diyelim ki bir de
 
 Bu başlıklar bize şunu gösteriyor. Aslında bir siyasal iktidara itaat etme nedenleri çok farklı. Herkes aynı duyguyla itaat etmiyor. Şu da mümkündür. Siyasal iktidarı o kadar çok benimsemişsinizdir ki veya tam tersine hiç beğenmezsiniz ama başka çareniz yoktur. Çünkü yaptırımı vardır. Bu ikisi arasında çok farklı aşamalar var. İtaat nedenleri çok farklı olabilir. Zorunluluktan dolayı da itaat edilebilir.
 
-OTORİTE :
+OTORİTE:
 ----------
 
 Bu kavramın neyi ifade ettiği konusunda iki farklı yaklaşım söz konusudur.
@@ -230,3 +230,11 @@ Bu kavramın neyi ifade ettiği konusunda iki farklı yaklaşım söz konusudur.
 ✱ Birinci yaklaşıma göre, otorite ile iktidar kavramları arasında herhangi bir anlam farkı yoktur; yani bu iki kavram eş anlamlıdır.
 
 ✱ İkinci görüş ise, otorite ile iktidarın aynı şeyi ifade etmediğini savunur. Buna göre otorite bir iktidardır; ama meşru bir iktidardır. Bir iktidarın emir ve kararlarının tartışma konusu yapılmaksızın geçerli sayılması ve onlara uyulması durumunda bir otoritenin varlığından söz edilebilecektir. Bu durumda emir ve kararlara muhatap olanlar, bu kararları ve emirleri verenlerin bu husustaki yetkilerini kabul ediyorlar demektir.
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   * **Genel Kamu Hukuku & Genel Devlet Teorisi:** Devleti tarihsel, sosyolojik, felsefi ve hukuki boyutlarıyla inceleyen üst çerçevedir; Anayasa Hukuku ve Siyaset Bilimi ile kesişir ancak pozitif anayasa düzeninin ötesinde devlet olgusunu bütüncül ele alır.
+   * **Devlet Bir Soyutlamadır:** Devlet; bina, memur veya halkın toplamı değil, tüzel kişilik kazandırılmış kurumsal bir soyutlamadır; süreklilik ve sorumluluk bu soyutlama üzerinden kurulur.
+   * **Siyasal İktidarın 4 Niteliği:** (1) Kapsam bakımından tüm toplumu kuşatması, (2) diğer iktidarlara göre üstün olması, (3) meşru maddi güç kullanma tekeline sahip olması, (4) yalnızca zorla değil rıza ve itaatle ayakta durması.
+   * **İktidar vs. Otorite:** İktidar başkalarının davranışını yönlendirebilme gücüdür; otorite ise bu gücün meşru, haklı ve uyulması gerekli kabul edilen biçimidir.
+   * **Anahtar Kavramlar ve Düşünürler:** *Genel Devlet Teorisi (Allgemeine Staatslehre)*, tüzel kişilik, siyasal iktidar, maddi güç tekeli, rıza–itaat, otorite.

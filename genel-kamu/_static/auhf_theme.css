@@ -318,3 +318,83 @@ html[data-theme="dark"] .auhf-portal-pill:focus-visible {
   border-radius: 5px;
   padding: 0.9rem 1.1rem;
 }
+
+/* Study-aid Admonition Boxes (Editör Özeti & Karşılaştırma Tabloları) */
+.bd-article div.admonition {
+  background: #F4FBF2;
+  border: 1px solid #C8E6C0;
+  border-left: 4px solid var(--auhf-green);
+  border-radius: 6px;
+  padding: 0.95rem 1.15rem;
+  margin: 1.5rem 0;
+  box-shadow: none;
+}
+
+.bd-article div.admonition > p.admonition-title {
+  font-family: var(--pst-font-family-heading);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #166D04;
+  background: transparent;
+  margin: 0 0 0.65rem 0;
+  padding: 0 0 0.35rem 0;
+  border-bottom: 1px solid #C8E6C0;
+}
+
+.bd-article div.admonition > p.admonition-title::before {
+  display: none;
+}
+
+.bd-article div.admonition ul {
+  margin-bottom: 0.25rem;
+  padding-left: 1.25rem;
+}
+
+.bd-article div.admonition li {
+  margin-bottom: 0.38rem;
+  text-align: left;
+}
+
+.bd-article div.admonition table.docutils {
+  width: 100%;
+  margin: 0.65rem 0;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+.bd-article div.admonition table.docutils th,
+.bd-article div.admonition table.docutils td {
+  border: 1px solid #C8E6C0;
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.bd-article div.admonition table.docutils thead th {
+  background: #E5F5E0;
+  color: #166D04;
+  font-family: var(--pst-font-family-heading);
+  font-weight: 700;
+}
+
+html[data-theme="dark"] .bd-article div.admonition {
+  background: #142217;
+  border-color: #26472A;
+  border-left-color: var(--auhf-green);
+}
+
+html[data-theme="dark"] .bd-article div.admonition > p.admonition-title {
+  color: #6CE052;
+  border-bottom-color: #26472A;
+}
+
+html[data-theme="dark"] .bd-article div.admonition table.docutils th,
+html[data-theme="dark"] .bd-article div.admonition table.docutils td {
+  border-color: #26472A;
+}
+
+html[data-theme="dark"] .bd-article div.admonition table.docutils thead th {
+  background: #1C3320;
+  color: #6CE052;
+}

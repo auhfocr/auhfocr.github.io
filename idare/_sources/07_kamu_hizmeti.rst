@@ -111,7 +111,7 @@ Burada kast ettiğimiz şu; Siyasi iktidar yani çoğunlukla yasa koyucu istedi�
 
 Kuşkusuz bunun bir sınırı var. Peki bu sınırı nerede ararız?
 
-↳ Anayasada arayabiliriz. Çünkü siyasi iktidarın yani yasakoyucunun sahip olduğu yetkinin sınırı anayasa.
+↳ Anayasa'da arayabiliriz. Çünkü siyasi iktidarın yani yasakoyucunun sahip olduğu yetkinin sınırı anayasa.
 
 — Acaba anayasada buna dair bir şey bulabilir miyiz?
 
@@ -135,11 +135,11 @@ Ama mesela çalışma ve sözleşme özgürlüğünü sınırlayacak şekilde bi
 
 Yasa koyucunun bir faaliyeti kamu hizmeti olmaktan çıkarmasının anayasal sınırı ne olabilir?
 
-Burada da şunu düşünebiliriz: Anayasada şu faaliyetler kamu hizmeti diye bir hüküm yok. Yani anayasa yasa koyucunun dokunamayacağı bir kamu hizmeti alanını açıkça yaratmıyor. Ama aslında dolaylı olarak yarattığını söylemek çok yanlış değil. Bunu nereden çıkarabiliriz?
+Burada da şunu düşünebiliriz: Anayasa'da şu faaliyetler kamu hizmeti diye bir hüküm yok. Yani anayasa yasa koyucunun dokunamayacağı bir kamu hizmeti alanını açıkça yaratmıyor. Ama aslında dolaylı olarak yarattığını söylemek çok yanlış değil. Bunu nereden çıkarabiliriz?
 
-— Biliyoruz ki anayasada temel hak ve özgürlükler üç kategoride düzenleniyor. Bunlar içerisindeki bir grup sosyal ve ekonomik haklar ve özgürlükler. Aslında bireylere devletin bir faaliyeti yerine getirerek sağlayacağı birtakım hakları öngörüyor. İşte anayasada sosyal ve ekonomik hak ve özgürlükler (tümü değil) içerisinde bir bölümüne baktığımızda aslında bireye hak olarak tanınan olanağın devlet açısından da bir yükümlülük getirdiğini görüyoruz. Peki bireye o hakkı sağlama yükümlülüğü nasıl yerine getirilir tabi ki kamu hizmetleri aracılığıyla
+— Biliyoruz ki anayasada temel hak ve özgürlükler üç kategoride düzenleniyor. Bunlar içerisindeki bir grup sosyal ve ekonomik haklar ve özgürlükler. Aslında bireylere devletin bir faaliyeti yerine getirerek sağlayacağı birtakım hakları öngörüyor. İşte anayasada sosyal ve ekonomik hak ve özgürlükler (tümü değil) içerisinde bir bölümüne baktığımızda aslında bireye hak olarak tanınan olanağın devlet açısından da bir yükümlülük getirdiğini görüyoruz. Peki bireye o hakkı sağlama yükümlülüğü nasıl yerine getirilir tabii ki kamu hizmetleri aracılığıyla
 
-Anayasanın sosyal ve ekonomik hak ve ödevler kısmına baktığımızda orada sağlık hakkına ilişkin bir düzenleme görüyoruz. Eğitim hakkına ilişkin de bir düzenleme görüyoruz. Bu ikisini ele alalım.
+Anayasa'nın sosyal ve ekonomik hak ve ödevler kısmına baktığımızda orada sağlık hakkına ilişkin bir düzenleme görüyoruz. Eğitim hakkına ilişkin de bir düzenleme görüyoruz. Bu ikisini ele alalım.
 
 ◦ Sağlık hakkına ilişkin düzenlemeye baktığımızda;
 
@@ -161,7 +161,7 @@ Bahsettiğimiz bu haklara anayasal kamu hizmetleri demek yanlış olmaz. Bunun s
 
 Peki bu neden anayasada var? Yani neden özel bir kanunla belirtilmemiş de anayasaya konmuş?
 
-↳ Anayasaya konmayıp kanunla belirlenseydi sorun olurdu. Çünkü anayasada laiklik ilkesi var.
+↳ Anayasa'ya konmayıp kanunla belirlenseydi sorun olurdu. Çünkü anayasada laiklik ilkesi var.
 
 Laiklik ilkesi normal koşullarda devletin din meselesine tümüyle yabancı olmasını ifade ediyor. Hatta o yüzden bazı kaynaklarda Türk tipi laiklik kavramını görürüz. Yani Türkiye'de laiklik var ama zorunlu din dersini, diyanet işleri başkanlığını içeren normalde batıdaki örneklerinde olmayan cinsten bir laiklik anlayışı geçerli.
 
@@ -185,7 +185,7 @@ Bu noktada soracağımız soru "Bir faaliyet kamu hizmetiyse hangi ilkelere bağ
 
 Şimdi bu ilkeler üzerinde duralım. Öncelikle bu ilkelerin herhangi bir yasal düzenlemede yazmadığını belirtelim.
 
-Bunlar idare hukukunun içtihadi karakterinin bir gereği olarak esas itibariyle Fransız Danıştayı tarafından 1920'li 1930'lu yıllarda geliştirilmiş ve hatta Fransa'da öğreti tarafından sistemleştirilmiş.
+Bunlar idare hukukunun içtihadi karakterinin bir gereği olarak esas itibariyle Fransız Danıştay'ı tarafından 1920'li 1930'lu yıllarda geliştirilmiş ve hatta Fransa'da öğreti tarafından sistemleştirilmiş.
 
 Üç ilke tespit edilmiş. Bir de dördüncü bir ilkenin olup olmadığı tartışması vardır. Bu ilkeler:
 
@@ -302,7 +302,7 @@ Kimi zaman bu hizmet özel kişiye gördürüldüğünde özel kişiye de tekel 
 
 Ama tabi idarenin tekel olarak yürüttüğü kamu hizmetleri var. Kolluk bunun tipik bir örneğidir. Başka bazı kamu gücü ayrıcalıkları kullanılarak yürütülen kamu hizmetlerinde hala tekelli kamu hizmetinin sürdüğünü söyleyebiliriz.
 
-◦ Buna karşılık tekelsiz kamu hizmeti dediğimiz zaman idare yada kamu hizmetini yürüten özel kişi bu hizmeti özel kişilerle rekabet halinde çoğu zaman da piyasa koşullarında yürütüyor dur.
+◦ Buna karşılık tekelsiz kamu hizmeti dediğimiz zaman idare ya da kamu hizmetini yürüten özel kişi bu hizmeti özel kişilerle rekabet halinde çoğu zaman da piyasa koşullarında yürütüyor dur.
 
 Ama özel kesimce yürütülen faaliyetin kamu yararını karşılamak için yetersiz kaldığı düşünüldüğünden aynı zamanda bu faaliyeti bir kamu hizmeti olarak onların yanında (özel kişiler yanında) yürütülmesi kabul edilebilir.
 
@@ -863,3 +863,10 @@ An. m. 47 - (Ek: 13.8.1999 - 4446/1 md.) Devlet, kamu iktisadi teşebbüsleri ve
 ↳ Böylelikle kamu hizmeti konusunu tamamlamış oluyoruz.
 
 Buraya kadar olan kısım bir önceki haftanın devamıydı.
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   - **Kamu Hizmetinin Tanımı:** Toplumsal nitelikteki ortak bir ihtiyacı karşılamak üzere siyasi iktidar (yasama) tarafından kamu hizmeti olarak belirlenen, idare tarafından veya idarenin gözetimi altında yürütülen faaliyetlerdir.
+   - **Kamu Hizmeti İlkeleri (Rolland Yasaları):** Süreklilik ve düzenlilik, tarafsızlık ve eşitlik, değişkenlik (uyarlama) ve bedelsizlik (ücretsizlik/katılım payı) ilkeleridir.
+   - **Kamu Hizmeti Türleri:** İdari kamu hizmetleri, iktisadi (sınai ve ticari) kamu hizmetleri, sosyal kamu hizmetleri ve bilimsel-teknik-kültürel kamu hizmetleri.
+   - **Yürütülme Usulleri ve An. m. 47:** Emanet usulü, müşterek emanet, iltizam, imtiyaz (Danıştay incelemesi — An. m. 155), ruhsat/izin ve kamu-özel işbirliği (yap-işlet-devret vb.) modelleri.

@@ -9,7 +9,7 @@ Tarihsel süreçleri hızlı hızlı geçerek modern devlete yaklaşıyoruz. Ant
 
 Şimdi söylediklerime ilişkin ayrıntılı kaynaklara baktığımız zaman İngiliz, Alman ve Fransız üç bre farklı feodalite tipinden bahseder. Bizim açımızdan çok önemli değil. Ayrıntılarına girecek değiliz. Ama mesela İngiltere ile Fransa'yı yan yana koyduğunuz zaman önemli zıtlıkları görürsünüz. Halbuki coğrafi bakımdan çok yakındırlar. Ama yine de farklıdır.
 
-Mesela İngiltere'de feodalite yavaş yavaş gelişmiş ve yavaş yavaş çözülmüştür. Fransa'da tam tersine aşırı çelişkiler ortaya çıkmıştır ve bir devrimle bir anda ortadan tamamen kalkmıştır. Tabi ki modern devletle ortak ilişkiler vardır ama ortadan kalkması tamamen bir anda olmuştur. 1480'leri feodalitenin ortadan kalktığı bir tarih olarak kabul edersiniz ve Fransa giderek toplumsal çelişkilerin daha aşırı olduğu bir yer olmuştur. Almanya'da biraz daha geç feodalitenin ortadan kalktığını görürsünüz, İngiltere ve Fransa'ya göre.
+Mesela İngiltere'de feodalite yavaş yavaş gelişmiş ve yavaş yavaş çözülmüştür. Fransa'da tam tersine aşırı çelişkiler ortaya çıkmıştır ve bir devrimle bir anda ortadan tamamen kalkmıştır. Tabii ki modern devletle ortak ilişkiler vardır ama ortadan kalkması tamamen bir anda olmuştur. 1480'leri feodalitenin ortadan kalktığı bir tarih olarak kabul edersiniz ve Fransa giderek toplumsal çelişkilerin daha aşırı olduğu bir yer olmuştur. Almanya'da biraz daha geç feodalitenin ortadan kalktığını görürsünüz, İngiltere ve Fransa'ya göre.
 
 .. PDF sayfa 140 (Not s. 140)
 
@@ -49,7 +49,7 @@ Feodaliteyi Ortaya Çıkaran Nedenler:
 
 Gianfranco Poggi'nin "Modern Devletin Gelişimi" adlı bir kitabı var ve kitapta feodaliteyi ortaya çıkaran nedenlerden bahsederken en başa Kavimler Göçü'nü koyar. Kavimler Göçü'de Batı tarihçileri açısından da Orta Çağ başlangıcı kabul edilir. Peki kavimler niye göç ediyor?
 
-↳ Çinlilerin baskısına dayanamayan Hunların bir kısmı Avrupa'ya geliyor. Savaşçı ve yurt edinmek isteyen bir toplumdan bahsediyoruz. Sığındıkları yer Roma İmparatorluğu. Roma İmparatorluğu bu baskılara dayanamayacak. Bu kadar toplumun sığınması sonunda Batı Roma bölünecek. Şimdi karşımızda Batı ve Doğu Roma İmparatorluğu var. Bir süre sonra Batı Roma dağılacak. Batı Avrupa açısından şöyle bir durum ortaya çıktı: Merkezi güçlü bir otorite yok oldu. Küçük küçük otoriteler ortaya çıkmaya başlıyor. Sonra dünyanın herhangi bir yerini ayakta tutan temel faaliyet ekonomidir ve tabi ki ticarettir. Batı'nın güçlü bir ekonomiye sahip olması için dış ticaret yapabilmesi gerekir.
+↳ Çinlilerin baskısına dayanamayan Hunların bir kısmı Avrupa'ya geliyor. Savaşçı ve yurt edinmek isteyen bir toplumdan bahsediyoruz. Sığındıkları yer Roma İmparatorluğu. Roma İmparatorluğu bu baskılara dayanamayacak. Bu kadar toplumun sığınması sonunda Batı Roma bölünecek. Şimdi karşımızda Batı ve Doğu Roma İmparatorluğu var. Bir süre sonra Batı Roma dağılacak. Batı Avrupa açısından şöyle bir durum ortaya çıktı: Merkezi güçlü bir otorite yok oldu. Küçük küçük otoriteler ortaya çıkmaya başlıyor. Sonra dünyanın herhangi bir yerini ayakta tutan temel faaliyet ekonomidir ve tabii ki ticarettir. Batı'nın güçlü bir ekonomiye sahip olması için dış ticaret yapabilmesi gerekir.
 
 .. PDF sayfa 142 (Not s. 142)
 
@@ -67,7 +67,7 @@ Ticaret yok peki ekonomik faaliyetiniz ne olacak?
 
 ↳ Tarım. Üretim fazla bile olsa satacak bir yer yok. O yüzden fazla üretimin değeri de yoktur. İhtiyacınız kadarı yeterli. Ticaret yoksa kentlerin gelişmiş olma ihtimali var mı? O da yok. Kentler ekonomik açıdan zayıflamış ve terkedilmiş durumda. Tarım ekonomisi var, üretkenlik çok düşük. Parayı harcayacağınız veya kazanacağınız bir yer yoktur. Zaten şu ortaya çıkıyor: Oldukça güçsüz, parçalı iktidara dayanan bir yönetim tarzıdır, modelidir diyebiliriz feodalite için.
 
-Yine feodalitenin ortaya çıkışında düşünce dünyasını da gözden uzak tutmamak gerekiyor. Orta Çağ Avrupası'na hristiyanlık hakim dindir. Kilisenin mutlak bir egemenliği vardır, hayatın her alanında ve tabi ki kilisenin ve dini ya da teolojik öğretide skolastik düşünce hakimdir. Bu da tabi ki feodaliteyi besler. Bir kere kilise bu kadar güçlüyse ister istemez ekonomik ve siyasal alanda da güçlü olacaktır. Peki kilise niye güçlü?
+Yine feodalitenin ortaya çıkışında düşünce dünyasını da gözden uzak tutmamak gerekiyor. Orta Çağ Avrupası'na hristiyanlık hakim dindir. Kilisenin mutlak bir egemenliği vardır, hayatın her alanında ve tabii ki kilisenin ve dini ya da teolojik öğretide skolastik düşünce hakimdir. Bu da tabii ki feodaliteyi besler. Bir kere kilise bu kadar güçlüyse ister istemez ekonomik ve siyasal alanda da güçlü olacaktır. Peki kilise niye güçlü?
 
 ↳ Hristiyanlığın dünyada ilk yerleştiği yerler Anadolu. Burası Kudüs'e uzak bir yer değil. İşin ilginci İsrailoğullarında değil de başka topluluklarda hristiyanlık yayılmış ilginç bir şekilde. Bu da o dönemki Roma. Türkiye'de özellikle İç Anadolu'daki pek çok yerde yeraltı şehrini görürsünüz. Bunun sebebi hristiyanlığı benimsemiş olan insanların inançlarını rahat yaşayabilmek için iktidardan, otoriteden uzak, gizli ve gerektiği zaman saklanabilecekleri yeraltı şehrini inşa etmek zorunda kalmaları.
 
@@ -80,6 +80,10 @@ Feodal Toplum Piramidi:
 
 Feodalite de aslında toplumu bir piramitle ifade etmek mümkün. Sınıflı bir toplum çünkü. Piramitin en tepesine kralı koyarsınız. Kralın altında bir tarafta soylular var, diğer tarafta da din adamları vardır. Onun altında da adına serf dediğimiz köylü sınıfı vardır. Toprağa bağlı. Serf köle değildir. Ama toplumun en alt kısmı yani köleyle karıştırılmasının nedeni şu olabilir: Toprağınızdan ayrılamaz. Geleneksel toplumların çoğunda olduğu gibi yüzyıllardır belki aynı topraklarda yaşarlar aynı soyluya hizmet ederler. Muhtemelen yüzyıllar sonra yine aynısı olacaktır.
 
+.. raw:: latex
+
+   \begin{samepage}
+
 .. code-block:: text
 
    [Şema: Feodal Toplum Piramidi]
@@ -91,6 +95,10 @@ Feodalite de aslında toplumu bir piramitle ifade etmek mümkün. Sınıflı bir
          /---+-----\
    Serfler ← |      \
        /_____________\
+
+.. raw:: latex
+
+   \end{samepage}
 
 Avrupa'da kentleşme, sanayileşme başlayıp da, kentlere göçler başlayana kadar hemen hemen aynısı. Serfler köle değil. Toprağa bağlı köle ifadesi de doğru değil. Çünkü köle değiller ki o tarihlerde Avrupa'da çok köleden de bahsedemezsiniz.
 
@@ -136,9 +144,9 @@ Bir de serf var tabi halk. Aslında sistem tamamen serfler üzerine kurulmuş, �
 Dini Otorite:
 --------------
 
-Dünyevi otoritelerin yanında dini otorite var. O zaman aklımıza kilise gelecek. Kilise yerel de yani her yerde örgütlenmiş durumda ama bir de merkezi var: Roma, Papalık. Bunun sebebi Roma İmparatorluğu'nun başkenti Roma'ydı ve kilise tabi ki orada. Kilisenin skolastisizmi hakim düşünce biçimi olarak yerleştirmiş olması söz konusu. Zaten otorite param parçaydı. Belki bir kralın yanında yirmi tane feodal soylu vardı. Yetmemiş gibi bir de dini otorite var.
+Dünyevi otoritelerin yanında dini otorite var. O zaman aklımıza kilise gelecek. Kilise yerel de yani her yerde örgütlenmiş durumda ama bir de merkezi var: Roma, Papalık. Bunun sebebi Roma İmparatorluğu'nun başkenti Roma'ydı ve kilise tabii ki orada. Kilisenin skolastisizmi hakim düşünce biçimi olarak yerleştirmiş olması söz konusu. Zaten otorite param parçaydı. Belki bir kralın yanında yirmi tane feodal soylu vardı. Yetmemiş gibi bir de dini otorite var.
 
-Sınıftan bir arkadaşımız, feodal beyler arasında çatışma çıktığı zaman uyuşmazlığı kimin çözeceğini sordu. Burada muhtemelen olması gereken krala gitmeleridir. Ama kralın da gücünün yetemeyeceği durumlarda kendi aralarında çözmek gibi durumları olabilir. Bazen krala karşı iş birliğine gitmeleri de söz konusu. Bunun kesin bir yanıtı yok. Olması gereken tabi ki krala gitmeleridir. Ama o dönemin güç dengeleri zaman zaman farklı çözümleri de gerektirmiş olabilir.
+Sınıftan bir arkadaşımız, feodal beyler arasında çatışma çıktığı zaman uyuşmazlığı kimin çözeceğini sordu. Burada muhtemelen olması gereken krala gitmeleridir. Ama kralın da gücünün yetemeyeceği durumlarda kendi aralarında çözmek gibi durumları olabilir. Bazen krala karşı iş birliğine gitmeleri de söz konusu. Bunun kesin bir yanıtı yok. Olması gereken tabii ki krala gitmeleridir. Ama o dönemin güç dengeleri zaman zaman farklı çözümleri de gerektirmiş olabilir.
 
 Kral mı üstündür yoksa kilise mi?
 
@@ -146,13 +154,13 @@ Kral mı üstündür yoksa kilise mi?
 
 Huberman'ın Feodal Toplumdan Yirminci Yüzyıla adlı kitabında o dönemki Avrupa'yı anlatıyor. Şöyle ki: Feodal beylerin tek zenginliğinin ölçütü sahip olduğu tarımsal arazidir. Başka ekonomik faaliyet yok zaten ve Avrupa'nın o dönemki tarım arazilerinin yaklaşık % 30-40'ı kilisenin. Buna herhangi bir kralın karşı çıkması mümkün değil. Tartışmasız Avrupa'daki en büyük güç.
 
-Kilise ile ilgili şu var: Hristiyanlık dininin ortaya çıktığı zamanlarda genelde dünyevi yönetim ile ilgili işlerde kayıtsız kalır. Ama kilise özellikle Roma İmparatorluğu çöktükten sonra muazzam bir servete ve güce eriştikten sonra Papalar tabi ki boş durmak istemiyorlar: Biz de işte şu dünya işlerinde söz sahibi olalım diye kralları ve soyluların kendi aralarındaki işlere karışmaya başlıyorlar. Orta Çağ'dan bahsediyoruz: Papa'nın elinde aforoz yetkisi var. İstemediği kralı aforoz edebilir veya tahta meşru bir kral olarak çıkmanız için papanın size taç giydirmesi gerekir. Bunu yapmıyorsa meşru bir kral olarak görülmezsiniz. İster istemez tahtta kalma ihtimaliniz azalır ve papalar bu olanakları fazlasıyla kullanacaktır. Hristiyanlık başta ortaya çıktığı, verdiği mesajdan farklı bir mecraya doğru gidecektir.
+Kilise ile ilgili şu var: Hristiyanlık dininin ortaya çıktığı zamanlarda genelde dünyevi yönetim ile ilgili işlerde kayıtsız kalır. Ama kilise özellikle Roma İmparatorluğu çöktükten sonra muazzam bir servete ve güce eriştikten sonra Papalar tabii ki boş durmak istemiyorlar: Biz de işte şu dünya işlerinde söz sahibi olalım diye kralları ve soyluların kendi aralarındaki işlere karışmaya başlıyorlar. Orta Çağ'dan bahsediyoruz: Papa'nın elinde aforoz yetkisi var. İstemediği kralı aforoz edebilir veya tahta meşru bir kral olarak çıkmanız için papanın size taç giydirmesi gerekir. Bunu yapmıyorsa meşru bir kral olarak görülmezsiniz. İster istemez tahtta kalma ihtimaliniz azalır ve papalar bu olanakları fazlasıyla kullanacaktır. Hristiyanlık başta ortaya çıktığı, verdiği mesajdan farklı bir mecraya doğru gidecektir.
 
 .. PDF sayfa 147 (Not s. 147)
 
 Kilise niye güçlendi: Bir kere zaten tek örgütlü yapıydı. İkincisi kilisenin taşınaklarının arttığını görüyoruz. Bağış ile birlikte sayıları artar. Yani endülijans ile. Giderek de güçleniyor. İşler tersine dönmeye başladığı zaman pek çok yerde kilise mallarının yağmalanacağı ya da ellerinden alınacağı görülmekte ve sonuçta devlete, krala bağlı kiliseler oluşturulmaya başlanacağını göreceğiz.
 
-Orta Çağ yaklaşık bin yıllık bir dönem. Özellikle Haçlı Seferleri'nden sonra Avrupa'da bir farklılık kendisini göstermeye başlıyor. Haçlı Seferleri görünüşte savaştır ama bir yönüyle de Doğu ile Batı arasında bir etkileşimin başlamasını da sağladı. Ticaretin de yavaş yavaş Avrupa'da canlandığını görüyorsunuz. Batı Avrupa açısından kötü günler yavaş yavaş geride kalıyor. Bunun sebebi ticaretin yavaş yavaş canlanmaya başlaması. Ticaretin canlanmaya başlaması, toplumsal bir sınıfın ortaya çıkmasına sebep olacak: Burjuva. Burjuva ticaret yapan toplumsal kesim, soylu değillerdir. Ticaret ile uğraşılması kentlerin yavaş yavaş canlanmaya başlamasına neden olacak. Kent merkezleri daha çok krala bağlıdır ve oradaki vergi krala gider. Kral birden ticaretle beklemediği bir vergi geliri almaya başlıyor. Orta Çağ'ın biraz ilerleyen dönemlerinde kendisini göstermeye başlıyor. Tabi ki kentler ekonomik olarak güçlendikçe krala daha fazla vergi vermeye başladıkça şöyle bir talepleri oluyor: Kral nezdinde söz sahibi olmak isteriz. Sonuç şu ki: Kral nezdinde o tarihe kadar söz sahibi olan milletler sadece ya din adamları sınıfıdır ya da soylulardır. Ama kentteki burjuva sınıfı soylu değil. Ne olacak peki?
+Orta Çağ yaklaşık bin yıllık bir dönem. Özellikle Haçlı Seferleri'nden sonra Avrupa'da bir farklılık kendisini göstermeye başlıyor. Haçlı Seferleri görünüşte savaştır ama bir yönüyle de Doğu ile Batı arasında bir etkileşimin başlamasını da sağladı. Ticaretin de yavaş yavaş Avrupa'da canlandığını görüyorsunuz. Batı Avrupa açısından kötü günler yavaş yavaş geride kalıyor. Bunun sebebi ticaretin yavaş yavaş canlanmaya başlaması. Ticaretin canlanmaya başlaması, toplumsal bir sınıfın ortaya çıkmasına sebep olacak: Burjuva. Burjuva ticaret yapan toplumsal kesim, soylu değillerdir. Ticaret ile uğraşılması kentlerin yavaş yavaş canlanmaya başlamasına neden olacak. Kent merkezleri daha çok krala bağlıdır ve oradaki vergi krala gider. Kral birden ticaretle beklemediği bir vergi geliri almaya başlıyor. Orta Çağ'ın biraz ilerleyen dönemlerinde kendisini göstermeye başlıyor. Tabii ki kentler ekonomik olarak güçlendikçe krala daha fazla vergi vermeye başladıkça şöyle bir talepleri oluyor: Kral nezdinde söz sahibi olmak isteriz. Sonuç şu ki: Kral nezdinde o tarihe kadar söz sahibi olan milletler sadece ya din adamları sınıfıdır ya da soylulardır. Ama kentteki burjuva sınıfı soylu değil. Ne olacak peki?
 
 ↳ Kimi yazarların feodalitenin son bulduğu aşamadır dediği çoğunun ise hayır bittiği aşama değil feodalitenin devamı, ileri aşamasıdır dedikleri bir aşama: Ständestaat. Belli bir zümreye bir tür tüzel kişilik tanınması söz konusu. Yani o zümrenin, burjuvanın kral nezdinde kendisine söz sahibi olmasına yol açıyor.
 
@@ -185,7 +193,7 @@ Ticaret o zamana kadar hiç gerekli olmayan yeni bir ihtiyaç doğuruyor: Ticare
 
 Feodaliteyi çökerten iç çelişkilerden en önemlisi farklı iktidar olanaklarının söz konusu olmasıdır. Bir kere belli bir dini otoritenin ayrı yerde paylaşıldığını üstelik dünyevi otoritenin de kral ve feodal soylular arasında paylaşıldığını biliyoruz. Bu da ister istemez zayıf bir sistem olduğu anlamına geliyor. Çünkü birbirleriyle çatışan güçlerden söz ediyoruz. Şimdi bunu şeyle karıştırmayın: Güçler ayrılığından bahsediyoruz. Bunları tek bir kişiye tek bir odağa verilmesinden bahsetmiyorum. Kuvvetler ayrılığının mantığı siyasal iktidarın keyfiliğini ortadan kaldırmaktır. Bu yüzden kuvvetler ayrılığı sistemin daha uzun ömürlü olmasını sağlıyor. Ama feodalitede aslında feodal beyi aşağı çeken, zayıflatan bir yapı doğal olarak söz konusu.
 
-Geçen ders anlattığım o aşırı nüfus artışı, ormanların ve bataklıkların tarıma açılması, arkasından büyük veba salgını gibi nüfusun bir anda azalmasına sebep olan olaylar feodal sistemin ayakta kalmasını sağlayan, özellikle köylü sınıfın feodal sistemin dışına çıkmasına neden oluyor. Diğer taraftan bu sınıfın çok küçük bir kısmı zamanla burjuva sınıfına dönüşüyor ki sonuç olarak feodalite ekonomik olarak kendi dayandığı temeli kaybetmeye başlıyor ve burjuva sınıfı da belki giderek güçlenerek feodal düzendeki bütün dengeleri değiştirmeye başlayacaktır. Kim ile iş birliği yapacaklar? Kral ile. Kral ile gireceği iş birliği kralın feodal soylular karşısında ve tabi ki kilise karşısında da giderek daha güçlü bir hale getirecektir. Bunların hepsini bir araya getirince feodaliteyi çökerten en önemli çelişkiler olarak karşımıza çıkıyor.
+Geçen ders anlattığım o aşırı nüfus artışı, ormanların ve bataklıkların tarıma açılması, arkasından büyük veba salgını gibi nüfusun bir anda azalmasına sebep olan olaylar feodal sistemin ayakta kalmasını sağlayan, özellikle köylü sınıfın feodal sistemin dışına çıkmasına neden oluyor. Diğer taraftan bu sınıfın çok küçük bir kısmı zamanla burjuva sınıfına dönüşüyor ki sonuç olarak feodalite ekonomik olarak kendi dayandığı temeli kaybetmeye başlıyor ve burjuva sınıfı da belki giderek güçlenerek feodal düzendeki bütün dengeleri değiştirmeye başlayacaktır. Kim ile iş birliği yapacaklar? Kral ile. Kral ile gireceği iş birliği kralın feodal soylular karşısında ve tabii ki kilise karşısında da giderek daha güçlü bir hale getirecektir. Bunların hepsini bir araya getirince feodaliteyi çökerten en önemli çelişkiler olarak karşımıza çıkıyor.
 
 Yine ekonomik faaliyetin tarımdan ticarete doğru kayması. Hatırlıyor musunuz değiş-tokuşa dayanan ekonomi vardı. Ama artık ticaret giderek asıl faaliyet haline geliyor. Bu da feodaliteyi çökerten bir diğer unsur olarak karşımıza çıkıyor ve bunun sonucunda şöyle bir ihtiyaç doğuyor: Artık ticaret daha karmaşık hukuki ilişkilerin ortaya çıkmasına neden oluyor ve ticaret küçük feodal birimlerde değil belki daha büyük alanlarda yapılmaya başlayınca her farklı yerde farklı hukukun geçerli olması ticareti de sürdürülemez hale getiriyor. Çünkü bugün dört elle sarılmamız gereken hukuki ilke var: Öngörülebilirlik.
 
@@ -204,7 +212,7 @@ Orta Çağ din adamlarının aynı zamanda filozoflar olarak düşünülmesinin 
 
 .. PDF sayfa 152 (Not s. 152)
 
-Orta Çağ'ın en büyük düşünürleri aynı zamanda din adamıdır. Dolayısıyla sadece din adamlarının öğretmesiyle birtakım bilgilere sahip olabilecek bir sınıftan bahsediyoruz ve tabi ki skolastik düşünce de Orta Çağ'da hakim düşünce biçimi olarak ortaya çıkıyor.
+Orta Çağ'ın en büyük düşünürleri aynı zamanda din adamıdır. Dolayısıyla sadece din adamlarının öğretmesiyle birtakım bilgilere sahip olabilecek bir sınıftan bahsediyoruz ve tabii ki skolastik düşünce de Orta Çağ'da hakim düşünce biçimi olarak ortaya çıkıyor.
 
 Aquinalı Thomas'ın bir sözü var: "Kutsal doktrin, insan aklını, inancın kanıtlanmasında değil, bu doktrinde ortaya konulan her şeyi açıklığa kavuşturulmasında kullanır." Yani Hristiyanlık dini size bir şeyin böyle olduğunu söylüyor. Mesela dünya düzdür. Dünyanın düz olduğunu kanıtlamanıza gerek yok. Onun söyledikleri bu. Dünya düzdür bunu böyle kabul etmek zorundasınız. Skolastik düşünce bundan dolayı bize sunulan bir bilgiyi size sorgulama fırsatı vermiyor. Ondan dolayı Avrupa'nın neden Doğu karşısında zayıf kaldığını, geride kaldığını bu açıklıyor zaten. O dönemde dogmalar sadece din kurallarını değil aynı zamanda Antik Yunan'dan Müslüman bilim adamları aracılığıyla Batı tekrar Aristo felsefesini öğrenebildi. Oradaki birtakım dogmaların da, birtakım söyledikleri sözlerinde kabul görüldüğünü görüyoruz. Çünkü Orta Çağ'da şöyle bir şey var: Müslüman alimler Antik Yunan filozofların eserlerini Arapçaya çevirmeye başlamaları üzerine felsefe tekrar doğmaya başlayınca Batı dünyası bu değerlere tekrar atılır. Tabi bunları işlemeye başlıyorlar, tercüme etmeye, yorumlamaya başlıyorlar. Ama şöyle bir sorunla karşılaşıyorlar: Antik Yunan polislerinde çok tanrılı bir inanç vardır, Hristiyanlık ile açıkça çelişmektedir. Bu arada Batılı filozofların, Aquinalı Thomas başında geliyor, yaptığı en temel işlerden bir tanesi Aristo felsefesini Hristiyanlık dinine uygun bir şekilde yorumlamaktı. Tabi bu aynı zamanda onun görüşlerinin büyük oranda benimsendiğinin sonucunu da doğuruyor. Demek ki bu dogmaları tartışamazsınız, bunları kanıtlamak ya da kanıtlamaya çalışmak gibi bir gayesi yoktur, çürütme şansınız yoktur.
 
@@ -241,7 +249,7 @@ Geleneksel kentler dış düşmana karşı surlarla çevrili. Çok büyük ordul
 
 .. PDF sayfa 155 (Not s. 155)
 
-Surun dışına çıkmanız gerekir. Ya suru yıkacaksınız, zaten barutla beraber surların sizi koruyamayacağı ortaya çıkıyor. Daha farklı yöntemlerle savaş stratejileri geliştirmeniz gerekiyor. Diğer taraftan yeni kentler kuruluyor. Yeni kentleri de tabi ki dışarıdan gelecek saldırılardan korumak için kent surları inşa etmeniz gerekiyor. Ama bu sefer genelde taştan değil de daha güvenli olacak şekilde inşa edilmiş. Yeni kentler de kuruluyor elbet sadece mevcut kentlerin büyümesini düşünmeyin.
+Surun dışına çıkmanız gerekir. Ya suru yıkacaksınız, zaten barutla beraber surların sizi koruyamayacağı ortaya çıkıyor. Daha farklı yöntemlerle savaş stratejileri geliştirmeniz gerekiyor. Diğer taraftan yeni kentler kuruluyor. Yeni kentleri de tabii ki dışarıdan gelecek saldırılardan korumak için kent surları inşa etmeniz gerekiyor. Ama bu sefer genelde taştan değil de daha güvenli olacak şekilde inşa edilmiş. Yeni kentler de kuruluyor elbet sadece mevcut kentlerin büyümesini düşünmeyin.
 
 Bugün pek çok Avrupa şehrinin adının sonunda bir "burg" sözcüğü vardır. Farklı dillerde farklı yazılabilir. Burjuva sözcüğü buradan geliyor olabilir. Burg'un anlamı kale, faubourg'da kalenin dışı gibi bir anlamı verecek. Çünkü kentler büyümeye başlayınca siz o kale sınırları dışına taşmaya başlayacaksınız. Pek çok kentte duvarlar yıkılmaya başladı. Çünkü kentin büyümesini engelliyor. Kentlerin genişlemeye başlaması yeni bir toplum tipine doğru bizi götürmeye başlıyor. Nüfuslar çoğalmaya başlıyor ve karşınıza bugün bir köyden kente gelmek için benzer dediğimiz bir durum ortaya çıkıyor: Artık akrabalarınız yok, eski komşularınız yok, hiç tanımadığınız bir toplum içerisindesiniz, tarım da yok ticaret var. Aynı kentlerde yaşadığınız durumu belki ilkel koşullardaki halinden bahsediyorum. Bu da kent yaşamını eski cemaat tipi yapılanmadan cemiyet tipi yapılanmaya doğru bir girişe şahit oluyor. Yani biz artık feodal birimin içerisindeki cemaat üyesi olarak yaşıyorken artık cemiyet dediğimiz insan topluluğu içerisinde yaşamaya başlıyoruz. Artık birbirimizi tanımıyoruz, birbirimize farklı aidiyetlerle bağlıyız. Feodal birimde herkes akrabamız, komşumuz aramızda birbirimize sıkı sıkıya bağlayan bir bağ söz konusu. Ama kentte bu yok. Aidiyet tamamen değişiyor. Kentte genelde sizin iş bölümüne bağlı olarak bir arada tutmaya başlıyor. "Kent havası insanı özgürleştirir." böyle bir söz var. Çünkü kente geldiğiniz zaman feodal birimdeki sizi kısıtlayan bütün kurallardan kurtuluyorsunuz aynı zamanda. İnsan örgütlenme biçimine bundan dolayı cemaatten cemiyete doğru kaymaya başlıyor.
 
@@ -255,7 +263,7 @@ Güvenlik ihtiyacı kent yaşamında önemli bir ihtiyaç olarak ortaya çıkıy
 
 ↳ Kral hukuki ve fiziki güvenliğinizi sağlayarak sizi koruyacak. Hukuki güvenlikten anlamamız gereken: Siz bir teşebbüse giriştiğinizde hangi hukuki sonuçlarla karşılaşacağınızı bilmek istersiniz. Bunları bilebiliyorsanız hukuki güvenliğe sahipsiniz demektir ve keyfi bir muameleyle veya farklı feodal birimlerde farklı kurallarla karşılaşmaktan korumuş olur. Aynı zamanda fiziki güvenliğinizi sağlaması gerekir. Modern kral bu kadar ülkenin tamamına hakimdir, ülkenin her yerinde sizin fiziki güvenliğinizi sağlamak onun görevidir. Ama tarihte ilk defa Roma'da kralın bunu yapacak gücü var. Çünkü artık kendisine bağlı askeri gücü var. Bir kentten diğerine geçerken arada kalan boş alanlardan sizin güvenliğinizi eskiden kimse sağlayamıyordu, hiç kimse sorumlu değildi feodalitede böyleydi. Ama kralın güçlenmesiyle birlikte artık ülkenin her yerine hakimdir dolayısıyla başınıza gelebilecek bir şeyden sorumludur sonucu çıkıyor.
 
-Kral ve burjuva sürekli birbirini destekleyerek birisi ülkenin tamamına hakim oluyor, diğeri de giderek zenginleşiyor. Böylece birbirini desteklemeye devam ediyorlar, tabi ki bundan zarar gören: birincisi kilise, diğeri de soylular. Günümüzün Avrupa'sına baktığımızda pek çok ülkede artık soylu unvanları artık tamamen ortadan kalkmıştır, ama bazı ülkelerde hala devam etmektedir. O soylu unvanları işte Orta Çağ'dan kalma, feodaliteden kalmadır.
+Kral ve burjuva sürekli birbirini destekleyerek birisi ülkenin tamamına hakim oluyor, diğeri de giderek zenginleşiyor. Böylece birbirini desteklemeye devam ediyorlar, tabii ki bundan zarar gören: birincisi kilise, diğeri de soylular. Günümüzün Avrupa'sına baktığımızda pek çok ülkede artık soylu unvanları artık tamamen ortadan kalkmıştır, ama bazı ülkelerde hala devam etmektedir. O soylu unvanları işte Orta Çağ'dan kalma, feodaliteden kalmadır.
 
 .. PDF sayfa 157 (Not s. 157)
 
@@ -290,9 +298,9 @@ Magna Carta'nın öznel anlamı bir geriye gidiştir. Çünkü o günkü koşull
 
 .. PDF sayfa 159 (Not s. 159)
 
-Birtakım şekli benzerlikler olması aynı anlama geldiği şeklinde yorumlanmaz. Günümüzde biz Sened-i İttifak'ı çok temel özgürlük belgesi olarak nitelendirmiyoruz. Ama İngilizler böyle yapıyor Magna Carta için. Hatta biz bunu Tanzimat Fermanı için, Islahat Fermanı için, 1876 Anayasasında bile söylemiyoruz.
+Birtakım şekli benzerlikler olması aynı anlama geldiği şeklinde yorumlanmaz. Günümüzde biz Sened-i İttifak'ı çok temel özgürlük belgesi olarak nitelendirmiyoruz. Ama İngilizler böyle yapıyor Magna Carta için. Hatta biz bunu Tanzimat Fermanı için, Islahat Fermanı için, 1876 Anayasası'nda bile söylemiyoruz.
 
-Magna Carta'yı bir kenara atarsak Avrupa'daki bütün bu gelişmelerin sonucunda feodalitenin sonunda karşımıza merkezileşme dediğimiz kavram çıkıyor. Gücün merkezileşmesi, iktidarın merkezileşmesi, hukukun merkezileşmesi her yönden bir merkezileşme karşımıza çıkıyor. Şimdi günümüzde her ülkenin başkenti var. Biz şunu anlıyoruz: O başkent denilen yerler, ülkenin tamamı yönetilmektedir ve ülke ile başkentteki yöneten iktidarın arasındaki ülkenin her yerinde aynı şekilde geçerlidir. Örneğin Ankara Çankaya'da geçerli olan kanunlarla Hakkari Yüksekova'daki geçerli kanunlar arasında bir fark yoktur. Aynı hiyerarşik bağın içerisindedirler. Merkezileşmeden kastı budur. Artık gelen otoritelerde feodaliteden bahsetmemiz söz konusu olmuyor. Tabi ki Avrupa'da merkezileşmenin ortaya çıkması mutlak monarşi şeklinde karşımıza çıkıyor. Kralın eskiden feodal beylerle uzlaştığı iktidarın artık tek başına kendisinde toplandığını görüyoruz.
+Magna Carta'yı bir kenara atarsak Avrupa'daki bütün bu gelişmelerin sonucunda feodalitenin sonunda karşımıza merkezileşme dediğimiz kavram çıkıyor. Gücün merkezileşmesi, iktidarın merkezileşmesi, hukukun merkezileşmesi her yönden bir merkezileşme karşımıza çıkıyor. Şimdi günümüzde her ülkenin başkenti var. Biz şunu anlıyoruz: O başkent denilen yerler, ülkenin tamamı yönetilmektedir ve ülke ile başkentteki yöneten iktidarın arasındaki ülkenin her yerinde aynı şekilde geçerlidir. Örneğin Ankara Çankaya'da geçerli olan kanunlarla Hakkari Yüksekova'daki geçerli kanunlar arasında bir fark yoktur. Aynı hiyerarşik bağın içerisindedirler. Merkezileşmeden kastı budur. Artık gelen otoritelerde feodaliteden bahsetmemiz söz konusu olmuyor. Tabii ki Avrupa'da merkezileşmenin ortaya çıkması mutlak monarşi şeklinde karşımıza çıkıyor. Kralın eskiden feodal beylerle uzlaştığı iktidarın artık tek başına kendisinde toplandığını görüyoruz.
 
 Bu arada kilise de benzer süreçten geçiyor. Kilise rönesans, reform hareketleri, aydınlanma bütün bunların sonucunda kendi kabuğuna çekilmek zorunda kalıyor ve Vatikan'ın, Roma'nın etkisinin giderek kırılmasıyla milli kiliseler ortaya çıkmaya başlıyor, yani krala ait kiliseler. Üstelik çok eski tarihlerde Hristiyanlık içerisinde bir bölünme yaşanmıştır, Katolik ile Ortodoksluk şeklinde. Bir de protestanlık ortaya çıkacaktır. Sonuçta ortaya çıkan şey kral için iyi anlamda, kilisenin otoritesini de kendisine bağlıyor. Sonuçta kilise hala var olmaya devam ediyor. Ama milli kiliseler şeklinde, kralın kontrolü altındaki kiliseler şeklinde ve artık siyasi olarak olmayacak şekilde ortaya çıkıyor. Bunun en son kuvvetlenmesi de 1648 Westfalya Barış Antlaşması olacak. O tarihe kadar Avrupa'da devletlerin egemen eşitliğinden söz edilemiyor. Kutsal İmparatorluğun bir üstünlüğü söz konusudur. Ama o tarihten itibaren bütün devletler egemen eşitliği olarak kabul edilmiş olacaklar diyebiliriz.
 
@@ -363,3 +371,37 @@ Weber bürokrasinin dört tane özelliğinden bahsediyor:
 Diğer taraftan bürokrasinin hantallığı eleştiri olarak karşımıza çıkıyor. Bugün bir yargıda bürokrasi de işlerinizin asla yürümemesidir. Yine bürokraside gereksiz bir istihdam vardır piyasada. Yani özel bir işletmede böyle bir insandan en fazla nasıl bir verim alırım ile uğraşırız, en az paraya en çok işi nasıl yaptırırım diye uğraşırsınız. Bu bürokrasinin hantallığına ve bazı konularda da suistimale sebep oluyor. Aslında bütün bunların olmasının nedeni bürokrasi de olması gereken rasyonel değil işletilmemiş olmasından. Kişilerin uzmanlığına göre görevlendirilmemiş olması veya doğru yerlerde değerlendirilmiyor olması.
 
 ∝ Mesela bürokraside şu çok yaygındır: Bir tane memur örneğin yöneticisiyle ters düştüğü için veya çalıştığı mesai arkadaşıyla ters düştüğü için kurum içerisinde başka bir yere sürgün edilir. Ama bu arada kendi asıl iyi yaptığı işi yapamamış oluyor. Çünkü gönderildiği birim alakasız bir yerdir.
+
+.. admonition:: Karşılaştırma Tablosu: İlkel Toplum → Polis → Feodalite → Modern Devlet
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 20 26 27 27
+
+      * - Tarihsel Biçim
+        - İktidarın Yapısı
+        - Mülkiyet ve Ekonomi
+        - Hukuk ve Meşruiyet
+      * - **İlkel Toplum (Band–Tribe–Chiefdom)**
+        - Kurumsallaşmamış; şeflikte rıza ve prestije dayalı otorite
+        - Kolektif mülkiyet, avcılık–toplayıcılık ve ilkel tarım
+        - Yazısız örf, adet ve töreler
+      * - **Antik Yunan Polisi**
+        - Yurttaş katılımına dayalı kent devleti (*agora* vs. *oikos*)
+        - Tarım, zanaat ve köle emeği
+        - Yurttaş yasaları ve doğrudan demokrasi
+      * - **Feodalite (Orta Çağ)**
+        - Parçalı otorite (*Commendatio*, *Beneficium*, *Immunitas*)
+        - Toprağa bağlı tarım ve *serflik* düzeni
+        - Kilise otoritesi, skolastik düşünce ve feodal sözleşmeler
+      * - **Modern Devlet**
+        - Merkezi, tekil, bürokratik ve egemen güç tekeli
+        - Ticaret, sanayi ve ulusal piyasa ekonomisi
+        - Pozitif hukuk, anayasacılık ve akılcı meşruluk
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   * **Feodalitenin Üç Ayağı (Gianfranco Poggi):** *Commendatio* (güçsüzün güçlünün korumasına girmesi), *Beneficium* (hizmet karşılığı toprak imtiyazı/fief) ve *Immunitas* (merkezi otoritenin yargı ve vergi müdahalesinden bağışıklık).
+   * **Parçalı Otorite ve Kilise:** Toprağa bağlı *serfler*, soylular ve kral piramidinde egemenlik parçalanmıştır; Roma sonrası tek örgütlü kurum olan Kilise ve *skolastik düşünce* hem dünyevi hem ruhani alanda belirleyicidir.
+   * **Modern Devlete Geçiş ve Magna Carta:** Ticaretin canlanması, burjuvazinin yükselişi, ateşli silahlar ve merkezi bürokrasi/ordu feodaliteyi çözerek merkezi ulus-devleti doğurmuştur; *Magna Carta (1215)* iktidarın sınırlandırılmasının tarihsel eşiğidir.
+   * **Anahtar Kavramlar ve Düşünürler:** Gianfranco Poggi, *Commendatio*, *Beneficium*, *Immunitas*, *serf*, *Magna Carta*, Aquinolu Thomas, William of Ockham, Marsilius of Padua.

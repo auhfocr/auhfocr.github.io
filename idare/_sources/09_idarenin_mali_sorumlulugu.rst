@@ -46,7 +46,7 @@ Tabi bu kadar geniş alınması idarenin bir işlemi ya da eylemiyle birisine za
 
 Bu da idarenin işleyişiyle bağdaşacak ya da kamu yararına dönük bir şey olmaz.
 
-Yani idare bazen bir zarar verebilir ve ortada kusur yoktur. Kusursuz sorumluluk nedeni olarak kabul edilen bir hal de yoktur. O zaman o zarar tabi ki ödenmez.
+Yani idare bazen bir zarar verebilir ve ortada kusur yoktur. Kusursuz sorumluluk nedeni olarak kabul edilen bir hal de yoktur. O zaman o zarar tabii ki ödenmez.
 
 ⇒ Yani bu hükümden hareketle her türlü zararı tazmin edeceği anlamına ulaşmıyoruz. Biz idarenin hangi durumlarda işlem ve eylemlerinden sorumlu olacağı üzerinde duracağız.
 
@@ -172,9 +172,9 @@ Ama sahadaki bir kolluk personelinin eylemle kamu düzenini sağlamaya çalış�
 
 \• Hizmet kusurunun özelliklerinden bahsettik. Kamu görevlisinin özel hukuk anlamındaki kusur durumunun idarenin sorumluluğunun belirlenmesinde önemli olmadığını söyledik.
 
-İdari faaliyetler kamu görevlileri tarafından yürütülüyor. Çoğu zaman da idarenin bir işlem ya da eyleminde kamu görevlisinin payını kolaylıkla tepit edebiliyoruz.
+İdari faaliyetler kamu görevlileri tarafından yürütülüyor. Çoğu zaman da idarenin bir işlem ya da eyleminde kamu görevlisinin payını kolaylıkla tespit edebiliyoruz.
 
-Ama bu tabi ki kamu görevlileri tarafından yerine getirilen her fiilin, kamu görevlilerinin her türlü davranışının idareye atfedilebilir, idari faaliyetle ilişkilendirilebilir ve hizmet kusuruna, idarenin sorumluluğuna yol açan şeyler olduğu anlamına gelmez.
+Ama bu tabii ki kamu görevlileri tarafından yerine getirilen her fiilin, kamu görevlilerinin her türlü davranışının idareye atfedilebilir, idari faaliyetle ilişkilendirilebilir ve hizmet kusuruna, idarenin sorumluluğuna yol açan şeyler olduğu anlamına gelmez.
 
 .. PDF sayfa 151 (Not s. 157)
 
@@ -196,7 +196,7 @@ Bu ikili ayrımı yapmak önemli. Bunu soyut, teorik olarak yapmak zor değil. A
 
 Yani ne zaman hizmetle hiçbir bağı yok ne zaman hizmet içi sayacağız bunu belirlemek bazen zor bazen kolaydır.
 
-\• Anayasanın 129. maddesine bakalım.
+\• Anayasa'nın 129. maddesine bakalım.
 
 Madde 129/5 - Memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve kanunun gösterdiği şekil ve şartlara uygun olarak, ancak idare aleyhine açılabilir.
 
@@ -583,3 +583,10 @@ Deprem nedensellik bağını kesmiyor. Tam tersine zaten depremle doğabilecek o
 Ancak örneğin idareye ait bir aracın hareket halindeyken deprem anında yoldan çıkıp birisine zarar vermesi durumunda kimsede kusur olmayabilir. Yani deprem bu anlamda bir mücbir sebep oluşturabilir. O sarsıntıyla birlikte şoförün direksiyon hakimiyetini kaybetmesi sonucunda meydana gelen zararda deprem mücbir sebeptir diyebiliriz. Çünkü depreme ilişkin alınması gereken bir tedbirin alınmaması söz konusu değil burada.
 
 → Bu konuyu da bu şekilde bitirmiş olduk. Gelecek dersimizde geçmiş senenin sınav soruları üzerinden pratik yapılacaktır.
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   - **Hizmet Kusuru (An. m. 125):** Hizmetin hiç işlememesi, geç işlemesi veya kötü işlemesi hallerinde idare doğrudan kusurlu sorumluluk esaslarına göre tazminle yükümlüdür.
+   - **Kişisel Kusur ve Rücu (An. m. 129/5):** Kamu görevlilerinin yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davaları idareye karşı açılır; idare, kusurlu görevliye rücu eder.
+   - **Kusursuz Sorumluluk:** Kusur bulunmasa bile **tehlike (risk)** ilkesi ve **kamu külfetleri karşısında eşitlik** (fedakârlığın denkleştirilmesi) ilkesi gereği idare sorumlu tutulabilir.
+   - **Sorumluluğu Kaldıran/Azaltan Haller:** Mücbir sebep, beklenmeyen hal (yalnızca kusurlu sorumlulukta), zarar görenin kusuru ve üçüncü kişinin kusuru illiyet bağını kesebilir veya azaltabilir.

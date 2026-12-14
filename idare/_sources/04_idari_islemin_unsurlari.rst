@@ -95,7 +95,7 @@ Yetki tecavüzü konu bakımından yetkisizlik durumunda ortaya çıkar.
 
 Yetki unsurunun iki görünümü daha var. Bunlardan biri yer bakımından yetki.
 
-Bütün idari makamların yetkisi yer bakımından sınırlı değildir. Mesela Cumhurbaşkanının yer bakımından yetki sınırı yok. Ama Valinin, Belediye Başkanının, Belediye Meclisinin yetkisi yer bakımından sınırlıdır. Dolayısıyla kendi coğrafi sınırlarını aşacak şekilde işlem yaparlarsa o zaman yer bakımından yetkiye göre hukuka aykırıdır denebilir.
+Bütün idari makamların yetkisi yer bakımından sınırlı değildir. Mesela Cumhurbaşkanı'nın yer bakımından yetki sınırı yok. Ama Valinin, Belediye Başkanının, Belediye Meclisinin yetkisi yer bakımından sınırlıdır. Dolayısıyla kendi coğrafi sınırlarını aşacak şekilde işlem yaparlarsa o zaman yer bakımından yetkiye göre hukuka aykırıdır denebilir.
 
 → Diğer görünüm ise zaman bakımından yetki. Bu iki şekilde karşımıza çıkabilir
 
@@ -370,7 +370,7 @@ Toplantı yeter sayısı ve karar yeter sayısına baktığımızda bunlara uyul
 
 ★★ Şimdi bir örnek olayla bu konuları tartışacağız.
 
-Olay: Cumhurbaşkanının İstanbul Sözleşmesine ilişkin fesih kararı.
+Olay: Cumhurbaşkanı'nın İstanbul Sözleşmesine ilişkin fesih kararı.
 
 Öncelikle sözleşmeyi baştan ele alalım.
 
@@ -378,7 +378,7 @@ Olay: Cumhurbaşkanının İstanbul Sözleşmesine ilişkin fesih kararı.
 
 Bu süreçle yürürlüğe giren sözleşme geçen sene Cumhurbaşkanı kararı ile feshedildi.
 
-↳ Meselemiz budur. Yani Cumhurbaşkanının bu kararı uygun mu ona bakacağız.
+↳ Meselemiz budur. Yani Cumhurbaşkanı'nın bu kararı uygun mu ona bakacağız.
 
 NOT: İçerikle ilgili özellikler başka konu kapsamında. Biz şimdi içeriğe bakmayacağız. Sadece yetki-şekil tartışması açısından ele alacağız.
 
@@ -418,7 +418,7 @@ Dolayısıyla baktığımız zaman onay işlemi Cumhurbaşkanı kararı ile yap�
 
 → Milletlerarası andlaşmaları onaylama yetkisi bizim hukukumuzda hangi organa ya da organlara aittir sorusuyla başlayalım.
 
-★ İlk olası cevap Cumhurbaşkanına yani yürütmeye aittir.
+★ İlk olası cevap Cumhurbaşkanı'na yani yürütmeye aittir.
 
 ★ 2. olası cevap da yasama ve yürütmenin ortak kullandığı bir yetkidir.
 
@@ -434,9 +434,9 @@ Eğer onaylama yetkisi yasama ve yürütmenin ortak yetkisiyse sadece yürütmey
 
 Dolayısıyla bu Cumhurbaşkanlığı Kararnamesinin tümüyle anayasaya aykırı olduğu ileri sürülebilir.
 
-↳ Aynı görüşe göre 2. sorumuz: Anayasada onaylamaya ilişkin hüküm bulunmakta ancak sona erdirmeye dair bir hüküm bulunmuyor. Bu duruma göre acaba yetkide ve usulde (şekil) paralellik ilkesini uygulayabilir miyiz?
+↳ Aynı görüşe göre 2. sorumuz: Anayasa'da onaylamaya ilişkin hüküm bulunmakta ancak sona erdirmeye dair bir hüküm bulunmuyor. Bu duruma göre acaba yetkide ve usulde (şekil) paralellik ilkesini uygulayabilir miyiz?
 
-\- Uygulayabiliriz. Peki uygularsak nasıl uygulayacağız? Yani yetkinin ortak olduğu görüşünü savunursak ve yasama organının onaylamayı bir kanunla uygun bulması ilk aşamadır, 2. aşama da Cumhurbaşkanının onay kararı vermesidir dersek neredeyse bir tür karma işlem görüyoruz demektir. Buna göre de yetkide paralellik ilkesi devreye girer.
+\- Uygulayabiliriz. Peki uygularsak nasıl uygulayacağız? Yani yetkinin ortak olduğu görüşünü savunursak ve yasama organının onaylamayı bir kanunla uygun bulması ilk aşamadır, 2. aşama da Cumhurbaşkanı'nın onay kararı vermesidir dersek neredeyse bir tür karma işlem görüyoruz demektir. Buna göre de yetkide paralellik ilkesi devreye girer.
 
 Eğer tersi bir işlem yapılıyorsa yani fesih kararı veriliyorsa o zaman burada da 2 aşamayı (yani iradeleri) aramamız gerekir.
 
@@ -460,7 +460,7 @@ Ve fonksiyon gaspının yaptırımı da yokluktur.
 
 ↳ Tüm bu değerlendirmelerimizi milletlerarası andlaşmaların onaylanmasına ilişkin yetkinin yasama ve yürütmenin ortak yetkisi olduğu görüşüne dayanarak yaptık.
 
-→ Şimdi diğer görüş olan onaylama yetkisinin sadece Cumhurbaşkanına ait olduğu görüşüne bakıyoruz.
+→ Şimdi diğer görüş olan onaylama yetkisinin sadece Cumhurbaşkanı'na ait olduğu görüşüne bakıyoruz.
 
 Buna göre meclisin çıkarmış olduğu uygun bulma kanunu sadece izin veriyor yani onaylama iradesini kullanmıyor.
 
@@ -470,11 +470,11 @@ Dolayısıyla burada sadece yürütme, idare tarafından yapılan bir işlem var
 
 Bu görüşü savunduğumuzda 9 Sayılı Cumhurbaşkanlığı Kararnamesinin tümüyle anayasaya aykırı olmadığını söyleyebiliriz.
 
-Çünkü eğer onaylama Cumhurbaşkanının yetkisindedir diyorsak onaylamaya ilişkin usul ve esasları düzenlemek de yürütme yetkisinin içinde olmuş oluyor.
+Çünkü eğer onaylama Cumhurbaşkanı'nın yetkisindedir diyorsak onaylamaya ilişkin usul ve esasları düzenlemek de yürütme yetkisinin içinde olmuş oluyor.
 
-Paralellik açısından baktığımızda eğer yasama organı yetkiye ortak değildir, sadece onaylamaya izin veren bir aşamada işlev görüyor esas yetkiyi Cumhurbaşkanı kullanıyor ama Cumhurbaşkanının da bu yetkiyi kullanabilmesi için bir kanunla onaylamanın uygun bulunması gerekiyor dersek bu sefer yetkide paralellik değil şekilde paralellik ilkesi karşımıza çıkmış oluyor.
+Paralellik açısından baktığımızda eğer yasama organı yetkiye ortak değildir, sadece onaylamaya izin veren bir aşamada işlev görüyor esas yetkiyi Cumhurbaşkanı kullanıyor ama Cumhurbaşkanı'nın da bu yetkiyi kullanabilmesi için bir kanunla onaylamanın uygun bulunması gerekiyor dersek bu sefer yetkide paralellik değil şekilde paralellik ilkesi karşımıza çıkmış oluyor.
 
-Çünkü onaylama yetkisi Cumhurbaşkanına ait ama onaylama usulünün bir parçası da onaylamanın kanunla uygun bulunmasıdır.
+Çünkü onaylama yetkisi Cumhurbaşkanı'na ait ama onaylama usulünün bir parçası da onaylamanın kanunla uygun bulunmasıdır.
 
 .. PDF sayfa 70 (Not s. 70)
 
@@ -785,3 +785,35 @@ Mesela trafik polisi para cezası verirken kamu yararı için bu işlemi yapmı�
 ↳ Bu da bir tür sakatlık halidir ancak böyle durumların ispatı çok zordur.
 
 → Bu dersle birlikte idari işlemin unsurları konusunu bitirmiş oluyoruz.
+
+.. admonition:: Karşılaştırma Tablosu — İdari İşlemin 5 Unsuru ve Sakatlık Yaptırımları
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 18 42 40
+
+      * - Unsur
+        - İçeriği ve Kapsamı
+        - Başlıca Sakatlık Halleri ve Yaptırımı
+      * - Yetki
+        - İşlemi yapmaya hukuken ehil makam/organ (kişi, konu, yer, zaman yönünden).
+        - Yetkisizlik, yetki gasbı (ağır hallerde **yokluk**), fonksiyon gasbı, yetki tecavüzü (iptal).
+      * - Şekil (ve Usul)
+        - İradenin açıklanma biçimi ve işlem öncesi uyulması gereken usul kuralları (yazılılık, gerekçe, savunma).
+        - Asli şekil/usul sakatlıkları **iptal** sebebi; tali (sonucu etkilemeyen) sakatlıklar iptale yol açmaz.
+      * - Sebep
+        - İdareyi işlem yapmaya yönelten hukuki veya fiili olgular.
+        - Sebebin hiç bulunmaması, yanlış nitelendirilmesi veya hukuki sebebin bulunmaması (**iptal**).
+      * - Konu
+        - İşlemin doğurduğu hukuki sonuç (objektif etki).
+        - Konunun imkânsız, belirsiz veya kanuna/hukuka aykırı olması (**iptal**; ağır imkânsızlıkta yokluk).
+      * - Amaç
+        - İşlemin yöneldiği nihai hedef: her zaman **kamu yararı** (ve varsa özel amaç).
+        - Kişisel, siyasi veya üçüncü kişi yararı güdülmesi — **yetki saptırması** (**iptal**).
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   - **Yetki Kuralları Kamu Düzenindendir:** İdare hukukunda yetkisizlik kural, yetkili olmak istisnadır; yetki devri ve imza devri ayrımı önemlidir.
+   - **Asli vs. Tali Şekil Sakatlığı:** Savunma hakkının (An. m. 129) veya zorunlu danışma/kurul kararının ihlali asli şekil sakatlığı olup işlemi iptal edilebilir kılar.
+   - **Sebep ve Takdir Yetkisi:** Bağlı yetkide sebep unsuru katıdır; takdir yetkisinde ise sebep–konu ilişkisi ölçülülük ve kamu yararı yönünden denetlenir.
+   - **Amaç Unsuru ve Yetki Saptırması:** İdarenin kamu yararı dışında bir amaçla veya kanunun öngördüğü özel amacı aşarak işlem yapması amaç yönünden hukuka aykırılık oluşturur.

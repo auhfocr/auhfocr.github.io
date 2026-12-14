@@ -12,7 +12,7 @@ Devletin Kaynağı:
 
 Bu sorun acaba hukukun ilgilenmesi gereken bir sorun mudur? Belki de hukukun ilgilenmesi gereken en önemli sorunlardan bir tanesidir. Hukukçuların kafalarında çözmüş olmaları gereken bir sorundur. Çünkü hayatımızdaki en önemli sosyal organizasyon devlettir ve iktidarı teslim etmişiz şiddet tekeli dediğimiz meşru güç kullanma tekelini kendisine teslim etmişiz, devlete bazen hak ettiğinin çok üzerinde anlamlar yüklemişiz. Bu da aslında devleti anlayamamaktan kaynaklanıyor. Sıradan insanların Devleti anlayamamasından kaynaklanan izlenimler olumsuz yönde olur ama hukukçuların devleti doğrudan anlayamaması çok daha fazla olumsuz sonuçlar doğuruyor.
 
-Hukuku devletin elinde mi toplayacağız iktidarın elinde mi toplayacağız yoksa adaletin elinde mi toplayacağız? Çünkü burada bir adaleti sağlamak için ihtiyaç duyuyoruz. Tabi ki toplumsal düzeni sağlamak için de ihtiyaç duyuyoruz ama toplumsal düzen adaletli bir temele sahip olursa en azından ideale yakın bir düzen olması itibariyle. Bu da herhalde devlete veya siyasi iktidara. O yüzden devletin kaynağının ne olduğuna ilişkin teorileri bunların artılarını eksilerini ve acaba tüm teorilerden hareketle nasıl bir sonuca ulaşabileceğimizi az çok kestirmemiz gerekiyor.
+Hukuku devletin elinde mi toplayacağız iktidarın elinde mi toplayacağız yoksa adaletin elinde mi toplayacağız? Çünkü burada bir adaleti sağlamak için ihtiyaç duyuyoruz. Tabii ki toplumsal düzeni sağlamak için de ihtiyaç duyuyoruz ama toplumsal düzen adaletli bir temele sahip olursa en azından ideale yakın bir düzen olması itibariyle. Bu da herhalde devlete veya siyasi iktidara. O yüzden devletin kaynağının ne olduğuna ilişkin teorileri bunların artılarını eksilerini ve acaba tüm teorilerden hareketle nasıl bir sonuca ulaşabileceğimizi az çok kestirmemiz gerekiyor.
 
 Zaten modern çağda geçmişte devlet teorisini devlet üzerine yazan çizen düşünür filozofların yaptığı şöyle bir hata var. Belki gerekli bir çalışmaydı ama eksik bırakılması hataydı. Onların yaptığı şey sadece ideal devleti aramaya çalışmak. İdeal devlet nasıl olur? İdeal bir devleti aramak elbette önemlidir, merak edilir ama mevcut bir devlet düzeni içerisinde yaşıyoruz buna ilişkin söyleyecek bir şeyler olmalı. Yani masallar ülkesinde gezerken gerçek hayatı göz ardı etmemek gerekiyor.
 
@@ -52,7 +52,7 @@ Yine devletin aileden geldiğini gösteren hiçbir bilimsel bulgumuz yok. Tamam 
 2\) DİNSEL KAYNAKLI KURAM:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-İkinci kuramımız dinsel kaynaklı kuramlar. Bu da çok tabi eski bir teori. Tabi ki dinsel kaynaklı devlet kuramı deyince her dinin farklı bir devlet anlayışı devleti açıklama şekli olabilir. Aslında mantıken neydi zaten az önce söylemiştim. Devlet Tanrı tarafından kurulan yaratılan bir varlıktır yine tanrının iktidarı belli bir kişiye veya belli kişiler topluluğuna vermiştir ve kural olarak da sorumluluk yine Tanrıya karşı olabilecek bir sorumluluk olarak karşımıza çıkıyor.
+İkinci kuramımız dinsel kaynaklı kuramlar. Bu da çok tabi eski bir teori. Tabii ki dinsel kaynaklı devlet kuramı deyince her dinin farklı bir devlet anlayışı devleti açıklama şekli olabilir. Aslında mantıken neydi zaten az önce söylemiştim. Devlet Tanrı tarafından kurulan yaratılan bir varlıktır yine tanrının iktidarı belli bir kişiye veya belli kişiler topluluğuna vermiştir ve kural olarak da sorumluluk yine Tanrıya karşı olabilecek bir sorumluluk olarak karşımıza çıkıyor.
 
 .. PDF sayfa 56 (Not s. 56)
 
@@ -147,7 +147,7 @@ Peki niye etmesin, güvenceniz ne kaldı ki?
 
 .. PDF sayfa 64 (Not s. 64)
 
-Aynı şey Jean Locke'da var, liberalizmin babası. Niye liberalizmin babası olmasın ki? Bu adam burjuva, zengin. Onun da istediği şu: devlet benim zenginliğime, mülkiyetime dokunmasın. O zaman devletin öyle çok fazla güce, yetkiye sahip olmasına gerek yok. Tam da bugün liberalizmin bugün savunduğu şeyleri söylüyor. Tabiat halinde insanlar son derece mutluydu, huzurluydu. İnsanların üç tane temel hakkı vardı: Hayat, hürriyet ve mülkiyet. Üç tane hakları vardır. Tabi ki dördüncü hakları daha vardır o da eğer birisi onlara saldırdığı zaman bunu cezalandırma yetkisine de sahipler dördüncü yetki de bu hak. Ya da bazen insanlar birbirlerini cezalandırırken başka yerlere kaçabiliyorlar bu da tabiat halinin düzenini bozuyor. O zaman ne yapalım? Yine insanlar bir araya geliyor bir toplum sözleşmesi yapıyor. Devlete de diyelim ki sana sadece cezalandırma yetkisi veriyoruz. Birileri başkalarının haklarına saldırdığında tecavüz ettiği zaman sen objektif belli kurallara dayanarak o kişiyi cezalandır ve biz tabiat halinde olduğu gibi mutlu huzurlu yaşamaya devam edelim.
+Aynı şey Jean Locke'da var, liberalizmin babası. Niye liberalizmin babası olmasın ki? Bu adam burjuva, zengin. Onun da istediği şu: devlet benim zenginliğime, mülkiyetime dokunmasın. O zaman devletin öyle çok fazla güce, yetkiye sahip olmasına gerek yok. Tam da bugün liberalizmin bugün savunduğu şeyleri söylüyor. Tabiat halinde insanlar son derece mutluydu, huzurluydu. İnsanların üç tane temel hakkı vardı: Hayat, hürriyet ve mülkiyet. Üç tane hakları vardır. Tabii ki dördüncü hakları daha vardır o da eğer birisi onlara saldırdığı zaman bunu cezalandırma yetkisine de sahipler dördüncü yetki de bu hak. Ya da bazen insanlar birbirlerini cezalandırırken başka yerlere kaçabiliyorlar bu da tabiat halinin düzenini bozuyor. O zaman ne yapalım? Yine insanlar bir araya geliyor bir toplum sözleşmesi yapıyor. Devlete de diyelim ki sana sadece cezalandırma yetkisi veriyoruz. Birileri başkalarının haklarına saldırdığında tecavüz ettiği zaman sen objektif belli kurallara dayanarak o kişiyi cezalandır ve biz tabiat halinde olduğu gibi mutlu huzurlu yaşamaya devam edelim.
 
 Hobbes'tan farkı ne?
 
@@ -173,7 +173,7 @@ Genel irade diyor ki kendisini oluşturan bireysel iradelerden bağımsız ayrı
 
 Bütün kararlar doğruysa ne denetlemeye gerek duyar ne de sınırlamaya gerek duyarsınız. Rousseau'da genel iradeye bunu yüklüyor.
 
-Şimdi hukuk düzenine uygulayın bir devlet düzenine uygulayın. Anayasa yargısına gerek var mı? Bütün kararları doğru niye denetleyeyim ki veya anayasada bunlara ilişkin bir sürü sınır koymaya gerek var mı ya da en azından bu sınırları yaptırıma veya denetime bağlamaya gerek var mı? Yok. Çünkü yanılmıyor bu yanılmazlık noktası işte özellikle ulus devletlere uyguladığınız zaman o Cenevre'de verdiğinden çok daha farklı sonuçlar vermeye başlıyor. Böyle bir toplumda siyasi bir çelişki olduğu zaman farklı grupların birbirlerine artık normal bir rakipten daha fazlasını görmeye başlama riski var. Dost-düşman ayrımına kadar gidiyor bu. Dolayısıyla böyle bir yerde siyasi iktidarın da içinde bulunduğu çoğunluğun azınlığı hiç umursamaması son derece olasıdır. Düşünün böyle bir topluluğu hiç sınırlamayacağız, denetlemeyeceğiz. İşte çoğunlukçu demokrasi buradan geliyor. Hem çoğulcu demokraside hem de çoğunlukçu demokraside tabi ki asıl kural çoğunluğun dediğinin olmasıdır. Ama bu çoğunlukçu demokraside mutlaktır. Çünkü onun yanılmayacağına inanır.
+Şimdi hukuk düzenine uygulayın bir devlet düzenine uygulayın. Anayasa yargısına gerek var mı? Bütün kararları doğru niye denetleyeyim ki veya anayasada bunlara ilişkin bir sürü sınır koymaya gerek var mı ya da en azından bu sınırları yaptırıma veya denetime bağlamaya gerek var mı? Yok. Çünkü yanılmıyor bu yanılmazlık noktası işte özellikle ulus devletlere uyguladığınız zaman o Cenevre'de verdiğinden çok daha farklı sonuçlar vermeye başlıyor. Böyle bir toplumda siyasi bir çelişki olduğu zaman farklı grupların birbirlerine artık normal bir rakipten daha fazlasını görmeye başlama riski var. Dost-düşman ayrımına kadar gidiyor bu. Dolayısıyla böyle bir yerde siyasi iktidarın da içinde bulunduğu çoğunluğun azınlığı hiç umursamaması son derece olasıdır. Düşünün böyle bir topluluğu hiç sınırlamayacağız, denetlemeyeceğiz. İşte çoğunlukçu demokrasi buradan geliyor. Hem çoğulcu demokraside hem de çoğunlukçu demokraside tabii ki asıl kural çoğunluğun dediğinin olmasıdır. Ama bu çoğunlukçu demokraside mutlaktır. Çünkü onun yanılmayacağına inanır.
 
 Rousseau da aynen bunu söylüyor. Bir konu bir referanduma getirildiği zaman biz onun genel iradenin ne olduğunun tespiti için yaparız diyor. Oy kullandım ve ben azınlıkta kaldım o zaman benim çıkaracağım sonuç şu: Demek ki ben yanılmışım ben kendi görüşümü genel irade zannediyordum ama öyle değilmiş, o zaman ben yanıldım. Yani çoğunluğun haklı olduğu azınlığın da yanıldığı bir sistem.
 
@@ -187,4 +187,42 @@ Buradan şöyle bir sonuca ulaşmamız lazım özgürlükler demek ki böyle ref
 
 .. PDF sayfa 67 (Not s. 67)
 
-Sonradan Kırşehir il yapıldı ama birtakım ilçeleri kendisine tekrar bağlanmadı. Bunun tersi de var aslında tek partili dönemde de çok partili dönemde de gücü ele geçirenin başkasını cezalandırdığı bir sürü uygulama bulabilirsiniz. Şimdi çoğunlukçu demokrasi bize bunu getiriyor ama Rousseau da sadece bu genel irade de söyledikleri değil şimdi özgürlüğü nasıl elde edeceğine ilişkin söyledikleri ile ilgili de ciddi çelişkiler var. Rousseau şunu söylüyor: Toplum sözleşmesini yaptık devleti kurduk peki nasıl hala özgür kalacağız? Herkes bütün hak ve yetkilerini devlete devredecek. İyi de ben bu kadar hakkı devlete devredince nasıl özgür olacağım, diyor ki herkes bütün haklarını devrettiği zaman bir kere herkes eşit olacak tamam kölelik ile eşit olacağız o zaman. Zaten Rousseau özgürlükle eşitliği denk görür ikincisi herkes bütün haklarını devrettiği için herkes devrettiği kadarını başkasından geri alacak diyor. Anlamadınız ben de anlamadım :) . Rousseau böyle diyor geri aldığı için herkes eskisi gibi yaşamaya devam eder diyor o zaman hiç vermeseydik niye uğraşayım? Ciddi mantıksızlık var dolayısıyla herkes her şeyi devrettiği için devrettiği kadarını geri aldığı için özgür yaşamaya devam edecek diyor ama sonuç olarak toplum sözleşmesi devletin oluşumunu insan iradesine bağlayan tek teori olduğu için önem taşıyor. Aslında bunu rasyonel temellere oturtturulduğu günümüzde görebiliyoruz. Modern toplum sözleşmecilerinde anayasaların toplum sözleşmeleri olduğu veya en azından olması gerektiği şeklinde birtakım teoriler var bu bizim için daha değerli.
+Sonradan Kırşehir il yapıldı ama birtakım ilçeleri kendisine tekrar bağlanmadı. Bunun tersi de var aslında tek partili dönemde de çok partili dönemde de gücü ele geçirenin başkasını cezalandırdığı bir sürü uygulama bulabilirsiniz. Şimdi çoğunlukçu demokrasi bize bunu getiriyor ama Rousseau da sadece bu genel irade de söyledikleri değil şimdi özgürlüğü nasıl elde edeceğine ilişkin söyledikleri ile ilgili de ciddi çelişkiler var. Rousseau şunu söylüyor: Toplum sözleşmesini yaptık devleti kurduk peki nasıl hala özgür kalacağız? Herkes bütün hak ve yetkilerini devlete devredecek. İyi de ben bu kadar hakkı devlete devredince nasıl özgür olacağım, diyor ki herkes bütün haklarını devrettiği zaman bir kere herkes eşit olacak tamam kölelik ile eşit olacağız o zaman. Zaten Rousseau özgürlükle eşitliği denk görür ikincisi herkes bütün haklarını devrettiği için herkes devrettiği kadarını başkasından geri alacak diyor. Anlamadınız ben de anlamadım :). Rousseau böyle diyor geri aldığı için herkes eskisi gibi yaşamaya devam eder diyor o zaman hiç vermeseydik niye uğraşayım? Ciddi mantıksızlık var dolayısıyla herkes her şeyi devrettiği için devrettiği kadarını geri aldığı için özgür yaşamaya devam edecek diyor ama sonuç olarak toplum sözleşmesi devletin oluşumunu insan iradesine bağlayan tek teori olduğu için önem taşıyor. Aslında bunu rasyonel temellere oturtturulduğu günümüzde görebiliyoruz. Modern toplum sözleşmecilerinde anayasaların toplum sözleşmeleri olduğu veya en azından olması gerektiği şeklinde birtakım teoriler var bu bizim için daha değerli.
+
+.. admonition:: Kavram Özeti: Devletin Kaynağına İlişkin 7 Kuram
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 24 44 32
+
+      * - Kuram
+        - Temel İddiası
+        - Öne Çıkan İsim / Kavram
+      * - **1. Aile Kuramı**
+        - Devlet, ataerkil ailenin zamanla genişlemiş ve kurumsallaşmış biçimidir
+        - Robert Filmer, ataerkil otorite
+      * - **2. Dinsel Kuram**
+        - İktidarın kaynağı ilahi iradedir; itaat aynı zamanda dini bir yükümlülüktür
+        - Aquinolu Thomas, ilahi hak
+      * - **3. İçgüdüsel Görüş**
+        - İnsan doğası gereği topluluk halinde yaşamaya ve yönetilmeye eğilimlidir
+        - Topluluk/sürü içgüdüsü
+      * - **4. Kuvvet ve Mücadele**
+        - Devlet, güçlü grupların zayıfları egemenlik altına almasıyla doğmuştur
+        - İbni Haldun, Gumplowicz, Oppenheimer
+      * - **5. Ekonomik Kuramlar**
+        - Devlet, özel mülkiyet ve sınıf çatışmalarının doğurduğu bir egemenlik aracıdır
+        - Karl Marx, altyapı–üstyapı
+      * - **6. Biyolojik Kuram**
+        - Devlet, farklı organların iş bölümü yaptığı canlı bir organizmaya benzer
+        - Organizma benzetmesi
+      * - **7. Toplum Sözleşmesi**
+        - Bireyler doğa durumundan çıkmak için akılcı bir sözleşmeyle devleti kurar
+        - Hobbes, Locke, Rousseau
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   * **Klasik ve Sosyolojik Kuramlar:** *Aile kuramı* (ataerkil yapı, Robert Filmer), *Dinsel kuram* (ilahi hak, teokratik meşruiyet, Aquinolu Thomas), *İçgüdüsel görüş* (insanın sürü/topluluk içgüdüsü) ve *Biyolojik kuram* (organizmacı benzetme).
+   * **Çatışma ve Ekonomi Temelli Kuramlar:** *Kuvvet ve mücadele kuramı* (devleti güçlülerin zayıflar üzerindeki egemenliği olarak görür; İbni Haldun, Gumplowicz, Oppenheimer) ve *Ekonomik kuramlar* (Marksizm: devlet, sınıf egemenliğinin ve mülkiyetin aracıdır; altyapı–üstyapı).
+   * **Toplum Sözleşmesi Kuramı:** Devleti doğa durumundan çıkış için akılcı bir sözleşmeye dayandırır; Hobbes (mutlak egemen/Leviathan), Locke (sınırlı devlet, doğal haklar) ve Rousseau (genel irade).
+   * **Anahtar Kavramlar ve Düşünürler:** Thomas Hobbes, John Locke, Jean-Jacques Rousseau, Robert Filmer, Aquinolu Thomas, Karl Marx, *doğa durumu*, *toplum sözleşmesi*.

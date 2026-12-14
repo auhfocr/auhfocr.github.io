@@ -186,3 +186,42 @@ Bunun tipik örneği de kaldırımda çiçekçidir. Mesela kaldırımlara masa a
 → İşgaliye Bedeli: Belediye tarafından, yasada sayılan umuma ait yerlerin geçici suretle işgali halinde alınabilecek bir harçtır.
 
 \• Kaldırım aslında toplumun ortak yararlanmasına tahsis edilmiş ve amacı o olan bir şey. Ama eğer bu yararlanmayı engellemeyecek şekilde kaldırımın haricaten kullanımına izin verilebiliyorsa o zaman istisnai özel yararlanma biçimi olarak idare, karşılığında bedelini alıp izin vermek suretiyle o kamu malından özel kişinin kişiselleştirilmiş bir biçimde yararlanmasına izin verebiliyor.
+
+.. admonition:: Karşılaştırma Tablosu — Kusurlu vs. Kusursuz Sorumluluk ve Kamu Malları Türleri
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 22 39 39
+
+      * - Ölçüt (Sorumluluk)
+        - Kusurlu Sorumluluk (Hizmet Kusuru)
+        - Kusursuz Sorumluluk
+      * - Dayanak
+        - İdarenin hukuka aykırı işlem/eylemi veya hizmetin hiç/geç/kötü işlemesi.
+        - Tehlike (risk) ilkesi veya kamu külfetleri karşısında eşitlik (fedakârlığın denkleştirilmesi).
+      * - Beklenmeyen Hal Etkisi
+        - Kusuru ortadan kaldırdığı için idareyi sorumluluktan kurtarır.
+        - İlliyet bağını kesmediğinden idarenin sorumluluğunu **ortadan kaldırmaz**.
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 22 39 39
+
+      * - Kamu Malı Türü
+        - Niteliği ve Kullanımı
+        - Örnekler ve Hukuki Rejim
+      * - Sahipsiz Mallar
+        - Doğal nitelikleri gereği herkesin ortak yararlanmasına açık mallar.
+        - Kıyılar, dağlar, ormanlar, denizler (tahsis işlemine gerek yoktur).
+      * - Orta Malları
+        - İdarenin tahsisiyle herkesin veya belirli bir topluluğun doğrudan kullanımına sunulan mallar.
+        - Yollar, meydanlar, parklar, köprüler, meralar.
+      * - Hizmet Malları
+        - Bir kamu hizmetinin yürütülmesine özgülenmiş taşınır/taşınmaz mallar.
+        - Okul, hastane, adliye, kışla binaları ve hizmet araçları.
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   - **Kamu Mallarının Hukuki Rejimi:** Kamu malları özel mülkiyete konu olamaz, devir ve ferağ edilemez, zamanaşımıyla kazanılamaz ve haczedilemez.
+   - **Kamu Mallarının Kazanılması (Tahsis):** Sahipsiz mallar niteliği gereği kamu malıdır; orta ve hizmet malları ise tahsis (özgüleme) işlemi ile kamu malı statüsü kazanır.
+   - **İdarenin Mal Edinme Usulleri:** Kamulaştırma (2942 sayılı Kanun — kamu yararı kararı ve gerçek karşılık), istimval (olağanüstü hallerde taşınır/taşınmaz kullanımı), geçici işgal ve devletleştirme.

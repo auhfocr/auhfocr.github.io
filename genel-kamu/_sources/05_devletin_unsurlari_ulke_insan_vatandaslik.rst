@@ -22,7 +22,7 @@ Aslında devleti unsurlarıyla açıklamaya çalışmak düşünürler arasında
 
 ∝ Mesela Marksist kuram açısından devlet bir kere saf bir kötülüktür, mutlaka yok edilmesi gereken bir aygıttır ve aslında egemen güçlerin baskı ve sömürü aracıdır. İşte üretim araçlarına egemen olma, iktidarın çoğunluğu ezdiği, sömürdüğü bir mekanizmadır ve yok edilmelidir.
 
-∝ Anarşizm de aynı şekilde ama marksizm ile anarşizm arasında nasıl bir fark var? Anarşizmde devlet hemen yok edilmelidir. Devlete ihtiyaç yok, devletsiz de insanlar yaşayabilirler. Marksizmde ya da bilimsel sosyalizm de tam öyle değil belli bir aşamaya kadar devlete ihtiyaç vardır ama tabi ki belli sınırlar içerisinde çizilmiş, üretim araçlarının mülkiyetini eline geçiren proleter ya da diktatör oluşturan sınıfsız bir toplumu gerçekleştirmeyi amaçlayan bir devlete ihtiyaç vardır. Bunu tamamen sağladığınız zaman devlete ihtiyaçta ortadan kalkacaktır devlet de ozaman ortadan kalkacaktır.
+∝ Anarşizm de aynı şekilde ama marksizm ile anarşizm arasında nasıl bir fark var? Anarşizmde devlet hemen yok edilmelidir. Devlete ihtiyaç yok, devletsiz de insanlar yaşayabilirler. Marksizmde ya da bilimsel sosyalizm de tam öyle değil belli bir aşamaya kadar devlete ihtiyaç vardır ama tabii ki belli sınırlar içerisinde çizilmiş, üretim araçlarının mülkiyetini eline geçiren proleter ya da diktatör oluşturan sınıfsız bir toplumu gerçekleştirmeyi amaçlayan bir devlete ihtiyaç vardır. Bunu tamamen sağladığınız zaman devlete ihtiyaçta ortadan kalkacaktır devlet de ozaman ortadan kalkacaktır.
 
 ∝ Liberal görüş açısından devlet geçen haftaki Locke'un görüşlerini de hatırlayın. Aslında katlanılması gereken bir kötülük. Ama ona çok az yetki verelim sınırlı olsun öyle çok fazla sosyal hayata, ekonomik hayata karışmasın ve biz onu baştan sınırlı bir devlet olarak tasarlayalım. Şimdi farklı görüşlerden de bahsedeyim.
 
@@ -36,9 +36,9 @@ Hukuku belki de iktidar unsuruyla ilişki kurarak açıklarsınız ama dikkat ed
 
 Şimdi az önce sözünü ettiğim Türk Genel Kamu Hukukçuları diyor ki devlet üç unsur değil dört unsur üzerine kurulmuştur. Dört unsur iki tanesini öncüllemesine unsurlar olarak ayırıyoruz, iki tanesini de kurucu unsurlar olarak. Öncüllemesine unsurlar neden böyle adlandırılıyor?
 
-↳ Eğer bu iki unsur yoksa diğer iki unsurların zaten ortaya çıkma ihtimali yok. Öncül yani önceden olması gereken. Bunlar ülke unsuru ve o ülke üzerinde yaşayan bir insan topluluğu. Öncelikle bu iki unsur olmak zorunda. İki unsurla sadece açıklanamıyor. Demek ki başka iki unsur daha gerekiyor ki devlet ortaya çıkabilsin. Çünkü her toprak parçası üzerindeki her insan topluluğu otomatik olarak devleti ortaya çıkarır. Buna diyor bir de iktidar unsurunu ekleyelim. Ya da eski kaynaklarda bu devlet kudreti olarak geçer. Kastettiğimiz aynı şey. Tabi ki buradaki iktidar siyasal iktidar. Dördüncü unsur olarak devletin kişiliğinden bahsediyorlar. Zaten bu dördüncü unsur dediğimiz kişilik unsuru üç unsur kuramında olmayan unsur. Yani kişilik olmasa da ülke varsa orada bir insan topluluğu varsa ve bir siyasi iktidar ortaya çıkmışsa devlet vardır diyor. Günümüzde modern devletler de aynı hukuksal kişiliğe sahip olduğu kabul ediliyor zaten. Kişiliğe sahip olmayan devlet yok artık.
+↳ Eğer bu iki unsur yoksa diğer iki unsurların zaten ortaya çıkma ihtimali yok. Öncül yani önceden olması gereken. Bunlar ülke unsuru ve o ülke üzerinde yaşayan bir insan topluluğu. Öncelikle bu iki unsur olmak zorunda. İki unsurla sadece açıklanamıyor. Demek ki başka iki unsur daha gerekiyor ki devlet ortaya çıkabilsin. Çünkü her toprak parçası üzerindeki her insan topluluğu otomatik olarak devleti ortaya çıkarır. Buna diyor bir de iktidar unsurunu ekleyelim. Ya da eski kaynaklarda bu devlet kudreti olarak geçer. Kastettiğimiz aynı şey. Tabii ki buradaki iktidar siyasal iktidar. Dördüncü unsur olarak devletin kişiliğinden bahsediyorlar. Zaten bu dördüncü unsur dediğimiz kişilik unsuru üç unsur kuramında olmayan unsur. Yani kişilik olmasa da ülke varsa orada bir insan topluluğu varsa ve bir siyasi iktidar ortaya çıkmışsa devlet vardır diyor. Günümüzde modern devletler de aynı hukuksal kişiliğe sahip olduğu kabul ediliyor zaten. Kişiliğe sahip olmayan devlet yok artık.
 
-∝ Mesela idare hukukunda yansımaları var. Siz idari yargı dersini gelecekte gördüğünüz zaman şunu göreceksiniz. İdari yargıda kişilere dava açmazsınız. İdarenin eylem ve işlemleri nedeniyle bir muhattap bulundurursunuz. Bakanlık, cumhurbaşkanı, üniversite kamu tüzel kişiliği ararsınız, ona karşı dava açarsınız. Bu aslında devlet tüzel kişiliği içerisinde birtakım yine soyut varlıklara kişilik tanınması aslında. Peki bütün iç hukuk yollarını tükettiniz ve insan hakları ile ilgili sorununuzda iç hukukunuzda bir yol daha var, nereye gidebiliyoruz? Anayasa Mahkemesine bireysel başvuru yapabiliyoruz. Burada aslında dava ettiğimiz kimdir? Karşı taraf göstermiyorsunuz aslında bizzat devlete karşı açılmış bir davadır. Devlet kamusal eylem ve işlemleri nedeniyle anayasadaki şu hakları ihlal etmiş diye dava açıyorsunuz ve bundan devletin kişiliğe sahip olduğunun somut göstergesi veya oradaki yolu da tükettiniz, alternatif olarak başvurabileceğiniz bir yol daha var. Ama artık dışarıda. Avrupa İnsan Hakları Mahkemesine bireysel başvuru yapabilirsiniz. Kime karşı dava açıyorsunuz? Soyadı - Turkey. Bizzat devletin kendisine dava açmanız söz konusu.
+∝ Mesela idare hukukunda yansımaları var. Siz idari yargı dersini gelecekte gördüğünüz zaman şunu göreceksiniz. İdari yargıda kişilere dava açmazsınız. İdarenin eylem ve işlemleri nedeniyle bir muhattap bulundurursunuz. Bakanlık, cumhurbaşkanı, üniversite kamu tüzel kişiliği ararsınız, ona karşı dava açarsınız. Bu aslında devlet tüzel kişiliği içerisinde birtakım yine soyut varlıklara kişilik tanınması aslında. Peki bütün iç hukuk yollarını tükettiniz ve insan hakları ile ilgili sorununuzda iç hukukunuzda bir yol daha var, nereye gidebiliyoruz? Anayasa Mahkemesi'ne bireysel başvuru yapabiliyoruz. Burada aslında dava ettiğimiz kimdir? Karşı taraf göstermiyorsunuz aslında bizzat devlete karşı açılmış bir davadır. Devlet kamusal eylem ve işlemleri nedeniyle anayasadaki şu hakları ihlal etmiş diye dava açıyorsunuz ve bundan devletin kişiliğe sahip olduğunun somut göstergesi veya oradaki yolu da tükettiniz, alternatif olarak başvurabileceğiniz bir yol daha var. Ama artık dışarıda. Avrupa İnsan Hakları Mahkemesine bireysel başvuru yapabilirsiniz. Kime karşı dava açıyorsunuz? Soyadı - Turkey. Bizzat devletin kendisine dava açmanız söz konusu.
 
 .. PDF sayfa 71 (Not s. 71)
 
@@ -114,7 +114,7 @@ Peki diğer taraftan bir devlet örneğin bir başka devlet tarafından saldır�
 
 Acaba hukuk bakımından bir devletin ülkesi neden önemlidir?
 
-↳ Şimdi bir devletin hukuk düzeni tabi ki egemen olduğu sınırları içerisinde geçerli olacaktır. Hatta biz hukuk fakültesine geldiğimiz zaman garipsediğimiz bir ilke vardır. Hukuku bilmemek, kanunu bilmemek mazeret sayılmaz.
+↳ Şimdi bir devletin hukuk düzeni tabii ki egemen olduğu sınırları içerisinde geçerli olacaktır. Hatta biz hukuk fakültesine geldiğimiz zaman garipsediğimiz bir ilke vardır. Hukuku bilmemek, kanunu bilmemek mazeret sayılmaz.
 
 ∝ İngiltere'den Avustralya'ya gitmekte olan busırada İstanbul'daki yeni havaalanına gitmiş olan bir yabancı orada iki saat içerisinde bir suç işlese Türk Hukukuna göre ve işlediği fiil kendi ülkesine göre veya hukukunda suç olmasa bile bundan dolayı yargılanabilecektir. Çünkü buraya geldi ülkenin artık hukuk sistemine tabi iyse o zaman buranın hukukunu bilmiyorum demesi tutarlı değildir. Geçmişte böyle garip bir olayla karşılaşıyorduk.
 
@@ -132,7 +132,7 @@ Yine Cavid Hocanız anlatacaktır muhtemelen. Hukuki olarak bir devletin ülkesi
 
 ↳ Bu anlamda üç tane teori ileri sürülmüş. Mülkiyet hakkı kuramı var. Suje unsuru kuramı var ve sınır unsuru kuramı var. Üç tane unsurla devletin ülkesi üzerindeki ya da devletin ülkesiyle ilgili bir hukuki ilişkisini daha doğrusu açıklamaya çalışan üç tane kuramımız var. Mülkiyet hakkı kuramı aynı zamanda üstün ayni hak kuramı olarak da açıklanıyor. Devlet ülkesi üzerinde mülkiyet hakkına sahiptir. Dolayısıyla mülkiyetten kaynaklanan üstün ayni hakka sahiptir. Şimdi ayni hak size yabancı geliyor olabilir. Eşya hukuku dersinde bunu duyacaksınız. Kişilerin taşınmazlar üzerinde özellikle ayni hakları ve şahsi hakları vardır. İşte ayni hakların şahsi haklardan farkı bizim hukuk düzenimizde ayni haklarınızı gidersiniz tapu siciline kaydettirirsiniz. Mesela bir yeri satın aldınız. Bu işlemi tapuda yapmak zorundasınız. Mesela bir ev kiraladınız tapuda işlem yapar mısınız? Bir tane boş sözleşme aldınız doldurdunuz bir şeyler bu kadar. Bazı işlemler noterden yapmanız gerekir. Ama tapuya gitmiyorsunuz.
 
-Devletin o zaman ülkesi üzerinde bir ayni hakkı var mülkiyete dayanan bir hakkı var. Şahıslarında mülkiyeti var. Devletin ayni hakkı ile aynı mı acaba? Mesela devlet kamu yararı gerekçesi ile isterse özel mülkiyetinizi son verebiliyor. İdare hukukunda kamulaştırma konusu anlatırken duyacaksınız. Kamu yararı kası olarak devlet istediği her yere tabi ki belli bir bedel ödemek zorunda ayrıca. Ama kamu yararı var ise istediği mülkiyete el koyabilir. Peki siz devletin bir arazisine el koyabiliyor musunuz? Hukuken koyamazsınız, fiilen oluyor. Yine devlet üstün ayni hakka dayanarak bir kısım yerleri özel mülkiyete kapatabiliyor veya geniş bir tarlanız var altında bir maden çıktı. Ama burası benim mülküm diyip işleyebiliyor musunuz? Ruhsat almadan hiçbir şey yapamazsınız. Bunların hepsi devletin o üstün ayni hakkından kaynaklanıyor. İster hazine arazisi diye bildiğimiz yerler ülkenin en geniş kısımlarıdır. Özel mülkiyete konu olan yerler genelde yerleşik yerlerdir.
+Devletin o zaman ülkesi üzerinde bir ayni hakkı var mülkiyete dayanan bir hakkı var. Şahıslarında mülkiyeti var. Devletin ayni hakkı ile aynı mı acaba? Mesela devlet kamu yararı gerekçesi ile isterse özel mülkiyetinizi son verebiliyor. İdare hukukunda kamulaştırma konusu anlatırken duyacaksınız. Kamu yararı kası olarak devlet istediği her yere tabii ki belli bir bedel ödemek zorunda ayrıca. Ama kamu yararı var ise istediği mülkiyete el koyabilir. Peki siz devletin bir arazisine el koyabiliyor musunuz? Hukuken koyamazsınız, fiilen oluyor. Yine devlet üstün ayni hakka dayanarak bir kısım yerleri özel mülkiyete kapatabiliyor veya geniş bir tarlanız var altında bir maden çıktı. Ama burası benim mülküm diyip işleyebiliyor musunuz? Ruhsat almadan hiçbir şey yapamazsınız. Bunların hepsi devletin o üstün ayni hakkından kaynaklanıyor. İster hazine arazisi diye bildiğimiz yerler ülkenin en geniş kısımlarıdır. Özel mülkiyete konu olan yerler genelde yerleşik yerlerdir.
 
 .. PDF sayfa 78 (Not s. 78)
 
@@ -152,7 +152,7 @@ Demek ki bu kuram çok kulağa hoş gelen bir kuram olsa da devletle ülkeyi kay
 
 Oranın kaynaklarını işleyerek ekonomik olarak belli bir noktaya gelebilir ama ülkeyle devlet öldü değersiz işte ülkenin bir kısmı kaybedilmesi halinde bu kuramın açıklayıcı olmadığı ortaya çıkıyor.
 
-Üçüncü unsur : Sınır unsuru kuramı
+Üçüncü unsur: Sınır unsuru kuramı
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Bu şu anlama geliyor: Devletin ülkesi, devletin egemenliğini tespit etmek için lazım bize diyor. Devletin egemenliği nerede geçerlidir? Bunu tespit etmek için ülkeye bakacağız. O zaman ülkenin sınırlarına bakacağız. Bu sınırlar içerisinde bu ülkenin egemenliği vardır. Bu ilk başta saçma görünmüyor, tutarsız görünmüyor ama bu görüşü ileri süren diyor ki egemenlik imperium, imperium sadece insanlara uygulanabilir bir şeydir. Toprağa uygulanamaz. Yani bizim anladığımız ülkeye uygulanamaz. Peki hangi insanlara uygulanabilir? Bunu tespit etmek için de ülkenin sınırlarına bakacağız. Bu sınırlar içerisinde insanlara uygulanabilir. İster yabancı olsun dedim ya az önce 2 saat ülkenizde bulunan bir insan 2 saat süresince sizin hukukunuza tabiidir. Egemenliğinize tabiidir. Dolayısıyla bu kısmı ile tamam çok sorun görünmüyor ama acaba egemenlik gerçekten de sadece insanlara uygulanabilen bir şey mi diyeceğiz? Devletin ülkesi üzerinde bir egemenliği yoktur mu diyeceğiz?
@@ -173,7 +173,7 @@ Geçtiğimiz hafta devlet unsurlarına giriş yapmıştık. Ülke unsurunu anlat
 
 Bu vatan kavramı Latince sanırım bir kelimeden geliyor "patria". Yurttaşlık kuramını anlatırken "patriotism" vatanseverlik olarak bahsediyoruz. Demek ki Avrupa dillerinde olan bir kavram ve antik çağa kadar götürebiliyoruz o zaman ama ülkeye o tarihten bugüne aynı vatan denilmediği için vatan da aynı şekilde anlaşılmamış aslında.
 
-∝ Mesela Antik Yunan'da vatan değil daha çok önemli olan insan topluluğudur. Vatan için ölmek tabi ki o zaman onur kazanmanın şeref kazanmanın bir yoludur ama yine de asıl unsur insan topluluğudur yurttaşlar topluluğudur.
+∝ Mesela Antik Yunan'da vatan değil daha çok önemli olan insan topluluğudur. Vatan için ölmek tabii ki o zaman onur kazanmanın şeref kazanmanın bir yoludur ama yine de asıl unsur insan topluluğudur yurttaşlar topluluğudur.
 
 ∝ Mesela vatan kavramından Roma'da da aynı şeyden bahsederiz. Roma İmparatorluğu çok geniş alana yayılmıştır. Ama İtalya topraklarıyla İtalya toprakları dışındaki topraklardaki hukuki rejim bile farklıdır. İtalya'daki toprak bile daha imtiyazlı bir topraktır. Vatan kavramı ilginç bir şekilde orta çağda önemini kaybediyor. Çünkü orta çağı tanımlamak için belirlemek için kişiler arası sadakatmiş gibi görünür. Sınıflı bir toplum yapısına dönüşmüş ve altta olanlar üstte olanlara sadakatleri ile bağlanmış. Sözleşmeye dayanan ilişkiler adeta söz konusu. Yani siz bir selfseniz sizin sadakatiniz üzerinde yaşadığınız topraktan ziyade oradaki başınızda bulunan soyluya dayanıyor. Derebeyliğin sadakati ise krala yönelmiş durumda.
 
@@ -191,7 +191,7 @@ Ama artık böyle bir şey yok. Sizi soylu korumuyor, sizi kral koruyacak çünk
 
 Dikkat ederseniz ulus-devletlerin hepsi mutlaka birtakım semboller üretirler. Hani geleneksel sembolleri ortadan kaldırırlar ama kendi yeni sembollerini ortaya koyarlar. Geleneksel kutsallığı belki reddetmişler ama kendi kutsallığını ortaya koymaya başlarlar. Vatan böyle bir şey eskiden sizi ilgilendirmeyen yerler için canınızı vermeniz falan bekleniyor ama buna inanmazsanız bunu kabullenmezseniz yapmazsınız ki öyle değil mi?
 
-↳ O zaman vatan kavramı dediğim gibi yeniden orta çağda kaybettiği önemini kazanmak zorunda tabi ki biraz daha sevilen bir temele dayandırarak anlamları açıklanıyor. Çünkü o zaman eş zamanlı olarak ulusu yükseltecek, milliyetçilik akımları o zaman yavaş yavaş ortaya çıkmaya başlayacak. Millet bilinci kendini gösterecek kendinizi bir ulusun üyesi olarak görmeye başlayacaksınız ve ulusun yaşadığı yerde vatandır. Dolayısıyla hem ulusta olmanız hem de vatana bağlı olmanız gerekecek.
+↳ O zaman vatan kavramı dediğim gibi yeniden orta çağda kaybettiği önemini kazanmak zorunda tabii ki biraz daha sevilen bir temele dayandırarak anlamları açıklanıyor. Çünkü o zaman eş zamanlı olarak ulusu yükseltecek, milliyetçilik akımları o zaman yavaş yavaş ortaya çıkmaya başlayacak. Millet bilinci kendini gösterecek kendinizi bir ulusun üyesi olarak görmeye başlayacaksınız ve ulusun yaşadığı yerde vatandır. Dolayısıyla hem ulusta olmanız hem de vatana bağlı olmanız gerekecek.
 
 Bakın dikkat ederseniz insanlardan doğal olarak zaten yaşadığı yere bir bağlılık vardır bir sevgi vardır elbette vardır. Olmazsa olmaz ama bu siyasi birtakım amaçlar işlenerek vatan kavramı yükseltilerek aslında siyasi bir amaç da oluyor. Yani ulus kavramının yükselmesiyle değer kazanmasıyla vatan kavramının değer kazanmasıyla doğrudan bir ilişki var. Hepsi birbirini tamamlıyor. Aksi taktirde siz hiç tanımadığınız, bilmediğiniz bir kıtayla neden bağlı hissedersiniz ki?
 
@@ -345,7 +345,7 @@ Anne veya babanın Türk vatandaşı olması halinde çocuklar Türk vatandaşl�
 
 Türkçede vatandaş ya da yurttaş sözcüğü kullanılıyor. Doğrudan doğruya devletin ülke unsuruyla bir bağlantı kurarak aynı ülkeyi paylaşan anlamında kullanılıyor. Genelde aslında toprak üzerine bağlılık kurularak amaçlanmış (Hocamız kendisinin vereceği notlarda vatandaşlığın ve yurttaşlığın farklı disiplinler açısından ne anlama geldiğini de okumamız gerektiğini söyledi.)
 
-Şimdi hukuki olarak bizi devlete bağlar ama sosyolojik olarak da vatandaşlığın bir anlamı var. O sizi hem devlete hem de topluma bağlayan bir olgu. Siyaset teorisi açısından vatandaşlık bir topluluğa aidiyet. Şunu söylemek lazım vatandaşlık kavramı aslında yeni bir kavram değil. Biz bunu Antik Yunan'dan itibaren vatandaşlık kavramının olduğunu biliyoruz. Dolayısıyla Antik Çağda Modern Çağda kullanılmış bir kavram. Ama o günden bugüne gelmiş bütün kavramlar gibi o gün anlaşılanla bugün anlaşılan çok farklı yüklediğimiz anlam açısından. O eski yurttaşlık anlayışına Antik Yurttaşlık diyoruz ya da klasik. Klasik Yurttaşlık deyince o Antik Yunan'da geçerli olan yurttaşlığı anlayacağız. 1789'dan itibaren artık modern anlamda yurttaşlık kavramı kullanılıyor. Klasik Yurttaşlık ile Modern yurttaşlık arasında çok temel bir fark var: Antik Yunan polislerinde yurttaşlık bir ayrıcalıktır. Yani polisde yaşayan insanların sadece küçük bir kısmının sahip olduğu statüdür, bu anlamda ayrıcalıktır. Çünkü Antik Yunan'da köleler var. Günümüzde vatandaşlık hukuki ilişkiyi sağlamaya yarayan bir araç. Bir ayrıcalık değil. Tabi ki bizim kendi ülkemize baktığımız zaman Türk vatandaşlığına sahip olmayanlara karşı bir üstünlüğümüz var elbette ama toplum içerisinde sadece sınırlı bir kesimin vatandaşlığı var diye bir şey söylemiyoruz. Antik Yunan'da böyle.
+Şimdi hukuki olarak bizi devlete bağlar ama sosyolojik olarak da vatandaşlığın bir anlamı var. O sizi hem devlete hem de topluma bağlayan bir olgu. Siyaset teorisi açısından vatandaşlık bir topluluğa aidiyet. Şunu söylemek lazım vatandaşlık kavramı aslında yeni bir kavram değil. Biz bunu Antik Yunan'dan itibaren vatandaşlık kavramının olduğunu biliyoruz. Dolayısıyla Antik Çağda Modern Çağda kullanılmış bir kavram. Ama o günden bugüne gelmiş bütün kavramlar gibi o gün anlaşılanla bugün anlaşılan çok farklı yüklediğimiz anlam açısından. O eski yurttaşlık anlayışına Antik Yurttaşlık diyoruz ya da klasik. Klasik Yurttaşlık deyince o Antik Yunan'da geçerli olan yurttaşlığı anlayacağız. 1789'dan itibaren artık modern anlamda yurttaşlık kavramı kullanılıyor. Klasik Yurttaşlık ile Modern yurttaşlık arasında çok temel bir fark var: Antik Yunan polislerinde yurttaşlık bir ayrıcalıktır. Yani polisde yaşayan insanların sadece küçük bir kısmının sahip olduğu statüdür, bu anlamda ayrıcalıktır. Çünkü Antik Yunan'da köleler var. Günümüzde vatandaşlık hukuki ilişkiyi sağlamaya yarayan bir araç. Bir ayrıcalık değil. Tabii ki bizim kendi ülkemize baktığımız zaman Türk vatandaşlığına sahip olmayanlara karşı bir üstünlüğümüz var elbette ama toplum içerisinde sadece sınırlı bir kesimin vatandaşlığı var diye bir şey söylemiyoruz. Antik Yunan'da böyle.
 
 Vatandaş Antik Çağ'da klasik anlamında kullanıldıktan sonra aslında bir dönem unutuluyor. Orta Çağda Avrupa'da vatandaş diye bir kavram göremezsiniz.
 
@@ -353,7 +353,7 @@ Vatandaş Antik Çağ'da klasik anlamında kullanıldıktan sonra aslında bir d
 
 Din esaslı devletler kurulduğu için İslam dini mensuplarının ayrıcalıkları oluştu, gayrimüslimlerde kendilerine verilen statüler içerisinde belli vergileri ödeyerek devlet güvencesinden yararlanmışlardır ama vatandaş kavramı bildiğimiz anlamda ortadan kalkmış denebilir. 1600'lerden sonra vatandaş kavramının önem kazanmaya başladığını görüyoruz. Asıl olarak 1789 Fransız Devriminden sonra hatta Fransız Bildirgesinin adında da var. Yurttaş kavramının modern anlamını kazanmaya başladığını görüyoruz.
 
-Vatandaşlığın birey ve devlet açısından farklı sonuçları var. Birey açısından vatandaşlık bir devletin hukuki güvencesini bireye sağlıyor. Bu hukuki güvencelerden yararlanarak birey o devletten birtakım haklar temin edebiliyor ama buna karşın birtakım ödevleri de üstlenmek zorunda kalıyor. İşte yurttaşlığa tanınan haklar vatandaşın kazanımları, peki vatandaşın borçları ne? Maddi birtakım yükümlülükler altına girebilirsiniz vergi ödemek gibi veya zorunlu askerlik de olduğu gibi, gerekirse canınızı vermeniz sizden istenebilir. Tabi ki zorunlu askerlik bir yükümlülüktür ama aslında bir tür kamu hizmetine girme gibi düşünün. Çünkü sadece er değil ki. Güvenlik bir kamu hizmetiyse eğer aynı zamanda bir haktır.
+Vatandaşlığın birey ve devlet açısından farklı sonuçları var. Birey açısından vatandaşlık bir devletin hukuki güvencesini bireye sağlıyor. Bu hukuki güvencelerden yararlanarak birey o devletten birtakım haklar temin edebiliyor ama buna karşın birtakım ödevleri de üstlenmek zorunda kalıyor. İşte yurttaşlığa tanınan haklar vatandaşın kazanımları, peki vatandaşın borçları ne? Maddi birtakım yükümlülükler altına girebilirsiniz vergi ödemek gibi veya zorunlu askerlik de olduğu gibi, gerekirse canınızı vermeniz sizden istenebilir. Tabii ki zorunlu askerlik bir yükümlülüktür ama aslında bir tür kamu hizmetine girme gibi düşünün. Çünkü sadece er değil ki. Güvenlik bir kamu hizmetiyse eğer aynı zamanda bir haktır.
 
 Devlet açısından sonuçları da devletin de vatandaşlarına karşı birtakım yükümlülükleri üstlenmesi söz konusu olacak. Burada sadece şunu söylemem lazım: Vatandaşlık bize belli sahip bir statü gibi geliyor ama aslında içerik bakımından sahip değil. Çünkü hangi haklara sahip olacağımız veya hangi yükümlülüklerimizi yerine getireceğimiz sürekli bir işaretle söylenir. Anayasa değişir, vatandaşlığa ilişkin haklar değiştikçe aslında vatandaşlığın içeriği değişmiş olur veya yasal düzeyde birtakım değişiklikler yapılabilir. Örneğin zorunlu askerlikten kurtuldunuz. Dolayısıyla vatandaşların haklarını veya yükümlülüklerinin sabit olmadığı ve dolayısıyla aslında vatandaşlığın da sabit bir statü olmadığını söylemeye çalışıyorum.
 
@@ -389,11 +389,11 @@ Türkiye'de vatandaşlık ile ilgili madde de birtakım tartışmalar yaşandı.
 
 .. PDF sayfa 97 (Not s. 97)
 
-Burada karşı çıkanlar şunu söylüyor. Türk aynı zamanda etnik adı. Ama burada Türk olmayanlarda var. Karşı taraf da diyor ki: Burada Türk'lükten kastedilen ırk değil halka Türk denir. Burada asla bir etnik bulgu yok. Dolayısıyla kimse geri adım atmıyordu. Vatandaşlığı nasıl tanımlayacağız? Türk olarak mı içinde olmayacak mı? Soru şu keşke vatandaşlık kavramını tanımlamaya kalkışmasaydık. Anayasada geçen birçok kavramın tanımı yok.
+Burada karşı çıkanlar şunu söylüyor. Türk aynı zamanda etnik adı. Ama burada Türk olmayanlar da var. Karşı taraf da diyor ki: Burada Türk'lükten kastedilen ırk değil halka Türk denir. Burada asla bir etnik bulgu yok. Dolayısıyla kimse geri adım atmıyordu. Vatandaşlığı nasıl tanımlayacağız? Türk olarak mı içinde olmayacak mı? Soru şu keşke vatandaşlık kavramını tanımlamaya kalkışmasaydık. Anayasada geçen birçok kavramın tanımı yok.
 
 Şunu söylemek istiyorum: Herkesin uzlaştığı şekilde bir tanım yapılsaydı biz anayasal vatandaşlığa sahibiz diyebilecek miydik?
 
-↳ Sternberger'in dediklerine göre öyle sadece tanıma bakmak değil mesele. Anayasa bir bütün olarak incelendiğinde demokratik özgürlükçü bir anayasa olarak ortaya çıkıyorsa ancak anayasal vatandaşlıktan söz edilebilir. Kaç kişi 1982 Anayasasının demokratik özgürlükçü olduğunu savunabilir? Tabi ki ilerlemeler kaydettik ama sürekli değişiklikler yaparak belli bir bütünlüğünü aslında kaybettiğini söyleyebiliriz.
+↳ Sternberger'in dediklerine göre öyle sadece tanıma bakmak değil mesele. Anayasa bir bütün olarak incelendiğinde demokratik özgürlükçü bir anayasa olarak ortaya çıkıyorsa ancak anayasal vatandaşlıktan söz edilebilir. Kaç kişi 1982 Anayasası'nın demokratik özgürlükçü olduğunu savunabilir? Tabii ki ilerlemeler kaydettik ama sürekli değişiklikler yaparak belli bir bütünlüğünü aslında kaybettiğini söyleyebiliriz.
 
 Jürgen Habermas anayasal vatandaşlık kavramından bahsediyor. Şimdi AB'nin özelliği şu: Birden fazla ulus devlet ciddi bir kaynaşma projesi olarak AB'yi kurdular. Daha doğrusu az sayıda grup giderek çoğaldı en son bir tanesi ayrıldı, İngiltere ayrıldı. Habermas diyor ki bizim Avrupa yurttaşlığı oluşturmamız lazım. Ki AB başarılı bir proje olarak sürsün. Peki bu nasıl olacak? Çünkü insanların her birinin bir ulusla vatandaşlık bağı var. Kendini nasıl Avrupalı hissedecek?
 
@@ -414,3 +414,43 @@ Vatandaşlık Almanya-Fransa modeli arasında nasıl farklar var? Birisi devlet 
 Alman anlayışı halk merkezli, Fransa'daki ise devlet merkezli bir vatandaşlık anlayışı karşımıza çıkıyor.
 
 Bu şekilde insan unsurunu tamamlamış olduk. Sıradaki konumuz devletin iktidar unsuru.
+
+.. admonition:: Karşılaştırma Tablosu: Devletin 3 Unsuru, Millet ve Vatandaşlık Modelleri
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 24 38 38
+
+      * - Devletin Unsuru
+        - Hukuki / Siyasal Kapsamı
+        - Kritik Not
+      * - **Ülke (Toprak)**
+        - Kara, iç/karasuları, hava sahası ve kesinleşmiş sınırlar
+        - Yüzölçümü büyüklüğü devlet olmanın ön şartı değildir
+      * - **İnsan (Millet)**
+        - Devleti oluşturan kalıcı insan topluluğu
+        - Nüfus azlığı/çokluğu değil, siyasal birlik niteliği esastır
+      * - **İktidar (Egemenlik)**
+        - Ülke ve insan üzerinde üstün ve bağımsız yönetim gücü
+        - Devleti diğer topluluklardan ayıran kurucu unsurdur
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 26 37 37
+
+      * - Millet / Vatandaşlık Ayrımı
+        - Birinci Yaklaşım
+        - İkinci Yaklaşım
+      * - **Millet Anlayışı**
+        - *Objektif:* Din, dil, ırk gibi dışsal ve ölçülebilir birlik
+        - *Subjektif (Renan):* Ortak geçmiş ve birlikte yaşama iradesi
+      * - **Doğumla Vatandaşlık**
+        - *Kan Esası (Ius Sanguinis):* Anne veya babanın vatandaşlığına bağlılık
+        - *Toprak Esası (Ius Soli):* Devletin ülkesinde doğuma bağlılık
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   * **Devletin 3 Kurucu Unsuru:** Ülke (kara, su, hava sahası ve sınırlar), İnsan Topluluğu (millet/ulus) ve Siyasal İktidar (egemenlik). Ülke büyüklüğü veya nüfus niceliği devlet olmanın ön şartı değildir.
+   * **Cemaat vs. Cemiyet ve Millet Anlayışları:** Tönnies'in *Gemeinschaft* (yüz yüze, geleneksel) – *Gesellschaft* (soyut, sözleşmesel) ayrımı; *Objektif millet* (din, dil, ırk birliği) ve *Subjektif millet* (Ernest Renan: ortak geçmiş ve birlikte yaşama iradesi).
+   * **Vatandaşlık (Yurttaşlık) Modelleri:** Bireyi devlete bağlayan hukuki ve siyasal statü; doğumla kazanımda *kan esası (ius sanguinis)* ve *toprak esası (ius soli)* ile sonradan kazanım yolları ve çok vatandaşlık/vatansızlık sorunları.
+   * **Anahtar Kavramlar ve Düşünürler:** Ferdinand Tönnies, Ernest Renan, Max Weber (*ideal tip*), Ozan Erözden, *ius sanguinis*, *ius soli*, *ülke–vatan–sınır*.

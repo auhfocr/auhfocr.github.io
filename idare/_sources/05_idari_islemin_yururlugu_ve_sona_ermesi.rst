@@ -81,7 +81,7 @@ Oysa yayın kuramında yayımlanana kadar ortada bir işlem yoktur. Taslaktan ib
 
 → Bir idari işlem yargı kararı ile nasıl sona erer, niye sona erer?
 
-↳ Anayasaya göre bir idari işlemin iptalini, hukuki etkilerinin ortadan kaldırılmasını isteyen ilgililer yargı merciine başvurabilir. İdarenin işlem ve eylemlerine karşı açılacak davalarda kural olarak idari yargı yerleri görevlidir.
+↳ Anayasa'ya göre bir idari işlemin iptalini, hukuki etkilerinin ortadan kaldırılmasını isteyen ilgililer yargı merciine başvurabilir. İdarenin işlem ve eylemlerine karşı açılacak davalarda kural olarak idari yargı yerleri görevlidir.
 
 Bu dava iptal davasıdır. Gördüğümüz o beş unsurun hukuka aykırılığı iddiasıyla iptal davası açılarak denetlenmesi ve eğer işlem hukuka uygun değilse dava sonunda idari yargı tarafından verilecek iptal kararıyla geçersiz kılınması söz konusudur.
 
@@ -226,3 +226,29 @@ Böyle bir memurun yaptığı işlemlerin yetki unsuru yönünden sakat olduklar
 ↳ Çünkü yapılan o işlemlerle üçüncü kişilerin kazanılmış hakları veya haklı beklentileri oluşmuştur.
 
 NOT; 1. Dönemlik konularımız böylece bitmiş oldu. Önümüzdeki dersten itibaren sınava kadar pratik çalışması yapılacaktır. Bütün sınavlarınızda başarılar diliyorum.
+
+.. admonition:: Karşılaştırma Tablosu — İdari İşlemin Kaldırılması vs. Geri Alınması
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 20 40 40
+
+      * - Ölçüt
+        - Kaldırma (İlga)
+        - Geri Alma (İstirdat)
+      * - Etkisinin Yönü
+        - **Geleceğe etkilidir** (ex nunc); işlemin geçmişte doğurduğu sonuçlar korunur.
+        - **Geçmişe etkilidir** (ex tunc); işlem hiç yapılmamış gibi tüm sonuçlarıyla ortadan kalkar.
+      * - Konusu / Sebebi
+        - Kural olarak **hukuka uygun** işlemlerin değişen koşullara veya yerindelik takdirine göre sona erdirilmesi.
+        - Kural olarak **hukuka aykırı** (sakat) işlemlerin idarece ortadan kaldırılması.
+      * - Süre Sınırı
+        - Kazanılmış haklar saklı kalmak üzere kural olarak süreye bağlı değildir (düzenleyici işlemler her zaman kaldırılabilir).
+        - Dava açma süresi (60 gün) içinde geri alınabilir; **yokluk, açık hata ve hile** hallerinde süre sınırı aranmaz.
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   - **Yürürlüğe Girme:** Düzenleyici işlemler kural olarak yayım ile, birel işlemler ise ilgiliye **tebliğ** (veya ilanen duyuru) ile hukuki sonuç doğurur; idari işlemlerin **geriye yürümezliği** esastır.
+   - **Kendiliğinden Sona Erme:** Sürenin dolması, bozucu şartın gerçekleşmesi, konunun veya muhatabın ortadan kalkması ile işlem ayrıca bir işleme gerek kalmadan sona erer.
+   - **İdarece Sona Erdirme:** Kaldırma (geleceğe etkili) ve geri alma (geçmişe etkili) dışında, hukuka aykırı işlemin sonradan düzeltilmesi (**tashih**) veya başka bir işleme dönüştürülmesi (**tahvil**) de mümkündür.
+   - **Fiili Memur Teorisi:** Yetkisiz bir kişinin olağanüstü şartlarda veya görünüşte yetkiliymiş gibi yaptığı işlemler, kamu düzeni ve üçüncü kişilerin iyiniyetini korumak amacıyla geçerli sayılabilir.

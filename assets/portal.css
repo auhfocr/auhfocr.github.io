@@ -277,12 +277,13 @@ main {
 /* Course Grid */
 .course-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 1.5rem;
   margin-bottom: 3rem;
 }
 
 .course-card {
+  grid-column: span 2;
   display: flex;
   flex-direction: column;
   background: var(--auhf-card);
@@ -297,6 +298,11 @@ main {
 .course-card:hover {
   transform: translateY(-2px);
   box-shadow: var(--auhf-shadow-hover);
+}
+
+.course-card:nth-child(4),
+.course-card:nth-child(5) {
+  grid-column: span 3;
 }
 
 .course-card--ready {
@@ -609,6 +615,12 @@ html[data-theme="dark"] .btn--primary {
   .course-grid,
   .principles-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .course-card,
+  .course-card:nth-child(4),
+  .course-card:nth-child(5) {
+    grid-column: auto;
   }
 }
 

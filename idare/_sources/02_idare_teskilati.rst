@@ -137,11 +137,11 @@ Parlamenter sistemden farklı olarak bakanlıkların artık Cumhurbaşkanı tara
 
 Dolayısıyla Başkent Teşkilatını Cumhurbaşkanlığı Teşkilatı olarak adlandırmak mümkün.
 
-Tabi sadece bunlardan ibaret değil. Cumhurbaşkanlığı dediğimiz şey Cumhurbaşkanından ibaret değil çünkü.
+Tabi sadece bunlardan ibaret değil. Cumhurbaşkanlığı dediğimiz şey Cumhurbaşkanı'ndan ibaret değil çünkü.
 
 .. PDF sayfa 26 (Not s. 26)
 
-Cumhurbaşkanının bir özel kalem müdürlüğü var. Her şeyden önemlisi Cumhurbaşkanlığı idari işler başkanlığı denilen bütün o teşkilatın yönetiminden sorumlu bir birim var. Cumhurbaşkanı yardımcısı var.
+Cumhurbaşkanı'nın bir özel kalem müdürlüğü var. Her şeyden önemlisi Cumhurbaşkanlığı idari işler başkanlığı denilen bütün o teşkilatın yönetiminden sorumlu bir birim var. Cumhurbaşkanı yardımcısı var.
 
 ↳ Bunların hepsi merkezi idare içinde yer alıyor. Ayrı bir tüzelkişilikleri yok.
 
@@ -155,19 +155,19 @@ Yardımcı denmesinin sebebi kişiler üzerinde etkili kararlar alma yetkilerini
 
 ✱ Danıştay, bir yargı organıdır ama aynı zamanda merkezi idareye danışma işlevleri de vardır. Bu danışma işlevi dolayısıyla onu da başkentteki yardımcı kuruluşlar arasında sayabiliriz.
 
-✱ Hesap denetimi anlamında Sayıştayı da ekleyebiliriz.
+✱ Hesap denetimi anlamında Sayıştay'ı da ekleyebiliriz.
 
 Yeni sistemin getirdiği 1 sayılı CBK'da düzenlenen ve yine yardımcı kuruluşlar arasına koyabileceğimiz ama 2018'den beri hayatımızda olan bir kuruluş türü de Politika Kurulu'dur.
 
 Aslında birebir aynı olmamakla birlikte Bakanlıklara paralel olarak oluşturulan kurullardır.
 
-↳ Bunlar Cumhurbaşkanının politika belirlemesinde yardımcı olan, öneriler götüren yapılardır.
+↳ Bunlar Cumhurbaşkanı'nın politika belirlemesinde yardımcı olan, öneriler götüren yapılardır.
 
 Bakanlıklarla politika kurullarını birbirinden ayırırken şu mantıkla hareket etmeliyiz:
 
-Politika Kurullarının yüzü Cumhurbaşkanına dönük; Bakanlıkların yüzü ise topluma dönük. Yani Bakanlıklar topluma hizmet sunuyolar. Politika Kurulları ise doğrudan topluma bir hizmet sunmuyor.
+Politika Kurullarının yüzü Cumhurbaşkanı'na dönük; Bakanlıkların yüzü ise topluma dönük. Yani Bakanlıklar topluma hizmet sunuyolar. Politika Kurulları ise doğrudan topluma bir hizmet sunmuyor.
 
-Ama Bakanlıklar tarafından sunulacak hizmete ilişkin politikaların oluşturulmasında Cumhurbaşkanına dönerek ona danışmanlık yapma biçiminde bir işlevleri var.
+Ama Bakanlıklar tarafından sunulacak hizmete ilişkin politikaların oluşturulmasında Cumhurbaşkanı'na dönerek ona danışmanlık yapma biçiminde bir işlevleri var.
 
 Ayrıca 1 sayılı CBK'ya baktığımızda Bakanlıklarla Politika Kurulları ortak toplantılar da yapabiliyor.
 
@@ -189,29 +189,29 @@ Devlet Denetleme Kurulu An. 108. maddesinde Milli Güvenlik Kurulu 118. maddesin
 
 An. m. 106'nın son fıkrasında Bakanlıkların da CBK ile düzenlenebileceği söyleniyor.
 
-Geriye bir tek şey kalıyor. O da dar anlamda Cumhurbaşkanlığı Teşkilatı. (Politika Kurulları, idari işler Başkanlığı, kendi makamı) Anayasada buna ilişkin bir şey yok.
+Geriye bir tek şey kalıyor. O da dar anlamda Cumhurbaşkanlığı Teşkilatı. (Politika Kurulları, idari işler Başkanlığı, kendi makamı) Anayasa'da buna ilişkin bir şey yok.
 
 Ve anayasanın 123. maddesinde idarenin kuruluşu kanunla düzenlenir diyor.
 
 ▽! Bu saydığımız DDK, MGK, Bakanlıklar bu maddenin istisnası.
 
-Anayasanın 123. maddesine baktığımızda çıkan sonuç idarenin kuruluşuna ilişkin CBK çıkarılamayacağıdır.
+Anayasa'nın 123. maddesine baktığımızda çıkan sonuç idarenin kuruluşuna ilişkin CBK çıkarılamayacağıdır.
 
-→ Cumhurbaşkanının kendi teşkilatını kurma yetkisi var mı yok mu konusu AYM'nin önüne gitmiştir.
+→ Cumhurbaşkanı'nın kendi teşkilatını kurma yetkisi var mı yok mu konusu AYM'nin önüne gitmiştir.
 
-Anayasanın 106. maddesinde Bakanlıklarla ilgili bunların Cumhurbaşkanlığı Kararnamesi ile düzenleneceği öngörülmüş olup Cumhurbaşkanlığı Merkez Teşkilatı ile Cumhurbaşkanlığına bağlı kurum ve kuruluşlara ilişkin ayrıca bir hükme yer verilmemiştir.
+Anayasa'nın 106. maddesinde Bakanlıklarla ilgili bunların Cumhurbaşkanlığı Kararnamesi ile düzenleneceği öngörülmüş olup Cumhurbaşkanlığı Merkez Teşkilatı ile Cumhurbaşkanlığına bağlı kurum ve kuruluşlara ilişkin ayrıca bir hükme yer verilmemiştir.
 
-Anayasa değişikliğinin gerekçesinde Cumhurbaşkanına ilk elden CBK çıkarma yetkisi verilmesinin amacı yeni hükümet sisteminde Cumhurbaşkanının genel siyasetin yürütülmesinde ihtiyaç duyduğu konularda düzenleme yapabilmesini sağlamaktır.
+Anayasa değişikliğinin gerekçesinde Cumhurbaşkanı'na ilk elden CBK çıkarma yetkisi verilmesinin amacı yeni hükümet sisteminde Cumhurbaşkanı'nın genel siyasetin yürütülmesinde ihtiyaç duyduğu konularda düzenleme yapabilmesini sağlamaktır.
 
 .. PDF sayfa 28 (Not s. 28)
 
-Bu kapsamda CBK'lar ile Bakanlıkların kurulmasını, kaldırılmasını düzenleme yetkisine haiz Cumhurbaşkanının Cumhurbaşkanlığı Merkez Teşkilatı ile Cumhurbaşkanlığına bağlı kurum ve kuruluşların da kurulması, kaldırılması, görevleri ve yetkileri CBK ile düzenleyebileceği evleviyetle kabul edilmelidir.
+Bu kapsamda CBK'lar ile Bakanlıkların kurulmasını, kaldırılmasını düzenleme yetkisine haiz Cumhurbaşkanı'nın Cumhurbaşkanlığı Merkez Teşkilatı ile Cumhurbaşkanlığına bağlı kurum ve kuruluşların da kurulması, kaldırılması, görevleri ve yetkileri CBK ile düzenleyebileceği evleviyetle kabul edilmelidir.
 
-Dolayısıyla evleviyet mantığı çerçevesinde Cumhurbaşkanının kendi teşkilatını kurabileceği kabul ediliyor.
+Dolayısıyla evleviyet mantığı çerçevesinde Cumhurbaşkanı'nın kendi teşkilatını kurabileceği kabul ediliyor.
 
 Ancak iş sadece Başkent Teşkilatında bitmiyor. Mutlaka Başkent Teşkilatında alınan kararları ülke çapında uygulayacak bir Taşra Teşkilatına da ihtiyaç var.
 
-Anayasanın 126. maddesine baktığımızda açıkça ana birimin iller olduğunu illerin de kademeli bölümlere ayrıldığını görüyoruz.
+Anayasa'nın 126. maddesine baktığımızda açıkça ana birimin iller olduğunu illerin de kademeli bölümlere ayrıldığını görüyoruz.
 
 Bunu düzenleyen il idaresi Kanunu'dur. il idaresi Kanunu merkezi idarenin "Taşra Teşkilatını" düzenler.
 
@@ -251,7 +251,7 @@ Anayasadaki esas sebebiyle bir tür genel yetkili olarak görülüyor. Ancak kay
 
 ör: Kamu İktisadi Teşekkülleri, Üniversiteler, TRT vb.
 
-Soru: Acaba kanun yada Cumhurbaşkanlığı Kararnamesi ile bir kamu tüzel kişisinin kurulması konusunda idare yetkilendirilebilir mi?
+Soru: Acaba kanun ya da Cumhurbaşkanlığı Kararnamesi ile bir kamu tüzel kişisinin kurulması konusunda idare yetkilendirilebilir mi?
 
 ↳ Bunu değerlendirirken kullanmamız gereken şöyle bir argüman var. CBK sistemimize girmeden önce anayasa ne diyor: Kamu tüzel kişiliği ancak kanunla veya kanunun açıkça verdiği yetkiye dayanılarak kurulur.
 
@@ -263,7 +263,7 @@ Dolayısıyla idarenin yetkilendirilmesi mümkün görünmüyor. Çünkü eskide
 
 → Kamu İktisadi Teşebbüslerine ilişkin KHK'nin hala yürürlükte olan 3. maddesinin 1. fıkrasında teşebbüslerin Cumhurbaşkanı tarafından kurulacağı söyleniyor.
 
-↳ Burada kastedilen Cumhurbaşkanlığı Kararnamesi değil. Kanun direkt Cumhurbaşkanına yetki vermiş.
+↳ Burada kastedilen Cumhurbaşkanlığı Kararnamesi değil. Kanun direkt Cumhurbaşkanı'na yetki vermiş.
 
 .. PDF sayfa 30 (Not s. 30)
 
@@ -373,7 +373,7 @@ Kanunla bir tüzel kişi kurulmuş. Bu tüzel kişinin niteliğini bilmiyoruz. K
 
 .. PDF sayfa 33 (Not s. 33)
 
-Ama eğer kanunkoyucu birtakım kamu gücü ayrıcalıklarından yararlanma imkanı tanıyorsa o zaman kanun koyucunun iradesinde bir kamu tüzel kişisi kurma amacı vardır.
+Ama eğer kanun koyucu birtakım kamu gücü ayrıcalıklarından yararlanma imkanı tanıyorsa o zaman kanun koyucunun iradesinde bir kamu tüzel kişisi kurma amacı vardır.
 
 → En belirgin olarak idari işlem yapma yetkisi var mı yok mu ona bakarız.
 
@@ -433,7 +433,7 @@ Acaba idare Teşkilatı içindeki kamu tüzel kişisi merkezi idareyle nasıl il
 
 Bu ilişkinin kurulma biçimi olarak eskiden bütün Bakanlıkların kuruluş ve görevlerini düzenleyen bir kanun vardı. (3046 Sayılı Kanun)
 
-O kanunda bağlı ve ilgili kuruluş olmak üzere iki tanım veriliyordu. Bu tanımlar şuan yürürlükte değil.
+O kanunda bağlı ve ilgili kuruluş olmak üzere iki tanım veriliyordu. Bu tanımlar şu an yürürlükte değil.
 
 Ama 4 sayılı CBK'nın başlığına bakarsak "Bakanlıklara bağlı, ilgili veya ilişkili kuruluşlar hakkında" ifadesini görürüz.
 
@@ -570,7 +570,7 @@ Burada ilginç olan konu şu: Cumhurbaşkanlığı Teşkilatı içinde düzenlen
 
 ✱ İlgili kararnamenin 528. maddesi diyor ki:
 
-Başkan (Ofis Başkanı) ofisin en üst amiri olup ofisin genel yönetim ve temsilinden Cumhurbaşkanına karşı sorumludur.
+Başkan (Ofis Başkanı) ofisin en üst amiri olup ofisin genel yönetim ve temsilinden Cumhurbaşkanı'na karşı sorumludur.
 
 Başkan Cumhurbaşkanı tarafından belirlenen amaç, politika ve stratejilere uygun olarak hareket eder.
 
@@ -578,7 +578,7 @@ Başkan Cumhurbaşkanı tarafından belirlenen amaç, politika ve stratejilere u
 
 Ofiste görev yapan her kademedeki yöneticiler yapmakla yükümlü bulundukları hizmet veya görevleri Cumhurbaşkanı tarafından verilecek emir ve direktiflerle düzenlemekle yükümlüdür.
 
-Yani Cumhurbaşkanı ofislere emir ve talimat veriyor. Başkan Cumhurbaşkanına karşı sorumlu olarak bu ofisleri yönetiyor.
+Yani Cumhurbaşkanı ofislere emir ve talimat veriyor. Başkan Cumhurbaşkanı'na karşı sorumlu olarak bu ofisleri yönetiyor.
 
 ↳ Bu anlamda bir bağlılık bize aynı zamanda hiyerarşiyi hatırlatıyor.
 
@@ -598,4 +598,33 @@ CB'ye bağlı → merkezden yönetim
 
 Tüzel kişilik → hizmet yerinden yönetim
 
-↳ net bir cevap yok. Anayasanın 127. maddesi (yerinden yönetim ilkesi) ters.
+↳ net bir cevap yok. Anayasa'nın 127. maddesi (yerinden yönetim ilkesi) ters.
+
+.. admonition:: Karşılaştırma Tablosu — Hiyerarşi vs. İdari Vesayet
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 22 39 39
+
+      * - Ölçüt
+        - Hiyerarşi
+        - İdari Vesayet
+      * - Kapsam
+        - **Aynı tüzel kişilik** içinde (merkezi idare veya aynı kamu tüzel kişisi içi) geçerlidir.
+        - **Farklı tüzel kişilikler** arasında (merkezi idare ile yerinden yönetim kuruluşları arasında) uygulanır (An. m. 127/5).
+      * - Dayanak
+        - Genel ve doğal bir yetkidir; ayrıca kanunla düzenlenmesine gerek yoktur.
+        - **İstisnai bir yetkidir**; mutlaka kanunla açıkça öngörülmesi gerekir.
+      * - Kapsadığı Yetkiler
+        - Emir ve talimat verme, atama/disiplin, işlemi kaldırma, değiştirme ve **yerine geçip işlem yapma** (kural olarak).
+        - Onama, onamama, erteleme veya kanunla tanınmışsa iptal davası açma; kural olarak **ikame (yerine geçme) yetkisi yoktur**.
+      * - Amacı
+        - Aynı idare içinde birlik ve düzeni sağlamak.
+        - İdarenin bütünlüğünü (An. m. 123) ve kamu yararını koruyarak yerel özerklik ile denge kurmak.
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   - **İdarenin Bütünlüğü (An. m. 123):** Türkiye Cumhuriyeti idaresi kuruluş ve görevleriyle bir bütündür; bu bütünlük **hiyerarşi** ve **idari vesayet** araçlarıyla sağlanır.
+   - **Kamu Tüzel Kişiliği:** Devlet tek bir tüzel kişiliktir; yerinden yönetim kuruluşları ise kanunla veya Cumhurbaşkanlığı kararnamesiyle kurulan ayrı kamu tüzel kişilikleridir (An. m. 123/3).
+   - **Merkezden Yönetim ve Yetki Genişliği:** Başkent teşkilatı ile taşra teşkilatı (il ve ilçe idaresi) aynı devlet tüzel kişiliği içindedir; illerin idaresi **yetki genişliği** esasına dayanır (An. m. 126).
+   - **Yerinden Yönetim Türleri:** Yer yönünden (mahalli idareler: il özel idaresi, belediye, köy — An. m. 127), hizmet yönünden (kamu kurumları, KİT'ler, düzenleyici ve denetleyici kurumlar) ve meslek kuruluşları (An. m. 135).

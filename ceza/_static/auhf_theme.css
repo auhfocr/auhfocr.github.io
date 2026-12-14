@@ -1,7 +1,6 @@
 /* ==========================================================================
    Ankara Üniversitesi Hukuk Fakültesi (AÜHF 1925) — Sphinx Book Theme
    Logo-inspired heraldic palette + non-fatiguing long-form reading typography
-   + subtle portal home & PDF/EPUB download navigation bar
    ========================================================================== */
 
 :root {
@@ -74,112 +73,6 @@ body::before {
     #1E242B 84%,
     #1E242B 100%
   );
-}
-
-/* Subtle Portal Home + PDF/EPUB Download Bar in Article Header */
-.bd-header-article .header-article-items {
-  padding-top: 4px;
-}
-
-.bd-header-article .header-article-items__start {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-}
-
-.auhf-portal-bar {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  font-family: var(--pst-font-family-heading);
-  font-size: 0.84rem;
-  line-height: 1;
-}
-
-.auhf-portal-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.32rem;
-  padding: 0.34rem 0.65rem;
-  border-radius: 999px;
-  border: 1px solid var(--auhf-rule);
-  background: var(--auhf-ice);
-  color: var(--auhf-blue) !important;
-  font-weight: 700;
-  text-decoration: none !important;
-  white-space: nowrap;
-  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.12s ease;
-}
-
-.auhf-portal-pill:hover,
-.auhf-portal-pill:focus-visible {
-  background: var(--auhf-blue);
-  border-color: var(--auhf-blue);
-  color: #FFFFFF !important;
-  transform: translateY(-1px);
-}
-
-html[data-theme="dark"] .auhf-portal-pill:hover,
-html[data-theme="dark"] .auhf-portal-pill:focus-visible {
-  color: #0E1620 !important;
-}
-
-.auhf-portal-pill--pdf {
-  border-color: rgba(214, 31, 11, 0.28);
-}
-
-.auhf-portal-pill--pdf:hover,
-.auhf-portal-pill--pdf:focus-visible {
-  background: var(--auhf-red);
-  border-color: var(--auhf-red);
-  color: #FFFFFF !important;
-}
-
-.auhf-portal-pill--epub {
-  border-color: rgba(34, 177, 6, 0.32);
-}
-
-.auhf-portal-pill--epub:hover,
-.auhf-portal-pill--epub:focus-visible {
-  background: var(--auhf-green);
-  border-color: var(--auhf-green);
-  color: #FFFFFF !important;
-}
-
-.auhf-portal-sep {
-  display: inline-block;
-  width: 1px;
-  height: 1rem;
-  background: var(--auhf-rule);
-  margin: 0 0.08rem;
-}
-
-.auhf-pill-icon {
-  flex-shrink: 0;
-}
-
-.auhf-pill-label-short {
-  display: none;
-}
-
-@media (max-width: 576px) {
-  .auhf-pill-label-full {
-    display: none;
-  }
-  .auhf-pill-label-short {
-    display: inline;
-  }
-  .auhf-portal-pill {
-    padding: 0.3rem 0.52rem;
-    font-size: 0.78rem;
-  }
-}
-
-@media print {
-  .auhf-portal-bar {
-    display: none !important;
-  }
 }
 
 /* Eye-friendly reading column & ideal typography size */
@@ -317,4 +210,191 @@ html[data-theme="dark"] .auhf-portal-pill:focus-visible {
   border-left: 4px solid var(--auhf-green);
   border-radius: 5px;
   padding: 0.9rem 1.1rem;
+}
+
+/* ==========================================================================
+   Subtle AÜHF 1925 Portal Navigation & Download Bar
+   ========================================================================== */
+.auhf-portal-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--pst-font-family-heading);
+  font-size: 0.84rem;
+  line-height: 1;
+}
+
+.auhf-portal-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.34rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--auhf-rule);
+  background: var(--auhf-ice);
+  color: var(--auhf-blue) !important;
+  font-weight: 700;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.12s ease;
+}
+
+.auhf-portal-pill:hover,
+.auhf-portal-pill:focus-visible {
+  background: var(--auhf-blue);
+  border-color: var(--auhf-blue);
+  color: #FFFFFF !important;
+  transform: translateY(-1px);
+}
+
+html[data-theme="dark"] .auhf-portal-pill:hover,
+html[data-theme="dark"] .auhf-portal-pill:focus-visible {
+  color: #0E1620 !important;
+}
+
+.auhf-portal-pill--pdf {
+  border-color: rgba(214, 31, 11, 0.28);
+}
+
+.auhf-portal-pill--pdf:hover,
+.auhf-portal-pill--pdf:focus-visible {
+  background: var(--auhf-red);
+  border-color: var(--auhf-red);
+  color: #FFFFFF !important;
+}
+
+.auhf-portal-pill--epub {
+  border-color: rgba(34, 177, 6, 0.32);
+}
+
+.auhf-portal-pill--epub:hover,
+.auhf-portal-pill--epub:focus-visible {
+  background: var(--auhf-green);
+  border-color: var(--auhf-green);
+  color: #FFFFFF !important;
+}
+
+.auhf-portal-sep {
+  display: inline-block;
+  width: 1px;
+  height: 1rem;
+  background: var(--auhf-rule);
+  margin: 0 0.08rem;
+}
+
+.auhf-pill-icon {
+  flex-shrink: 0;
+}
+
+.auhf-pill-label-short {
+  display: none;
+}
+
+@media (max-width: 576px) {
+  .auhf-pill-label-full {
+    display: none;
+  }
+  .auhf-pill-label-short {
+    display: inline;
+  }
+  .auhf-portal-pill {
+    padding: 0.3rem 0.52rem;
+    font-size: 0.78rem;
+  }
+}
+
+@media print {
+  .auhf-portal-bar {
+    display: none !important;
+  }
+}
+
+/* ==========================================================================
+   Study-Aid Admonition Boxes (Editör Özeti & Karşılaştırma Tabloları)
+   ========================================================================== */
+.bd-article div.admonition {
+  background-color: #F4FBF2;
+  border: 1px solid rgba(34, 177, 6, 0.28);
+  border-left: 5px solid var(--auhf-green);
+  border-radius: 6px;
+  padding: 1rem 1.2rem;
+  margin: 1.75rem 0;
+  box-shadow: 0 1px 4px rgba(34, 177, 6, 0.06);
+}
+
+.bd-article div.admonition > p.admonition-title {
+  font-family: var(--pst-font-family-heading);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #167A04;
+  background-color: transparent;
+  margin-top: 0;
+  margin-bottom: 0.65rem;
+  padding-left: 0;
+  text-align: left;
+}
+
+.bd-article div.admonition > p.admonition-title::before {
+  display: none;
+}
+
+.bd-article div.admonition ul {
+  margin-bottom: 0;
+  padding-left: 1.25rem;
+}
+
+.bd-article div.admonition li {
+  margin-bottom: 0.42rem;
+  font-size: 0.98rem;
+  line-height: 1.62;
+  text-align: left;
+}
+
+.bd-article div.admonition li:last-child {
+  margin-bottom: 0;
+}
+
+.bd-article div.admonition table.docutils {
+  width: 100%;
+  margin: 0.5rem 0 0 0;
+  font-family: var(--pst-font-family-heading);
+  font-size: 0.92rem;
+  line-height: 1.48;
+  border-collapse: collapse;
+}
+
+.bd-article div.admonition table.docutils th {
+  background-color: rgba(34, 177, 6, 0.12);
+  color: #167A04;
+  font-weight: 700;
+  border: 1px solid rgba(34, 177, 6, 0.25);
+  padding: 0.48rem 0.6rem;
+  text-align: left;
+}
+
+.bd-article div.admonition table.docutils td {
+  border: 1px solid rgba(34, 177, 6, 0.2);
+  padding: 0.45rem 0.6rem;
+  vertical-align: top;
+  text-align: left;
+}
+
+html[data-theme="dark"] .bd-article div.admonition {
+  background-color: #132216;
+  border-color: rgba(58, 204, 30, 0.32);
+  border-left-color: #3ACC1E;
+}
+
+html[data-theme="dark"] .bd-article div.admonition > p.admonition-title {
+  color: #6CE854;
+}
+
+html[data-theme="dark"] .bd-article div.admonition table.docutils th {
+  background-color: rgba(58, 204, 30, 0.16);
+  color: #6CE854;
+  border-color: rgba(58, 204, 30, 0.3);
+}
+
+html[data-theme="dark"] .bd-article div.admonition table.docutils td {
+  border-color: rgba(58, 204, 30, 0.22);
 }

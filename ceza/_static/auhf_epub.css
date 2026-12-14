@@ -93,3 +93,58 @@ div.footer {
   padding-top: 0.5em;
   text-align: center;
 }
+
+/* Study-Aid Admonition Boxes (Editör Özeti & Karşılaştırma Tabloları) */
+div.admonition {
+  background-color: #F4FBF2;
+  border: 1px solid #B7E4AE;
+  border-left: 4px solid #22B106;
+  padding: 0.7em 0.85em;
+  margin: 1.2em 0;
+}
+
+div.admonition p.admonition-title {
+  font-family: "Carlito", "DejaVu Sans", sans-serif;
+  font-size: 0.98em;
+  font-weight: 700;
+  color: #167A04;
+  margin: 0 0 0.45em 0;
+  text-align: left;
+}
+
+div.admonition ul {
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+div.admonition li {
+  font-size: 0.92em;
+  line-height: 1.5;
+  margin-bottom: 0.35em;
+  text-align: left;
+}
+
+div.admonition table.docutils {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Carlito", "DejaVu Sans", sans-serif;
+  font-size: 0.84em;
+  line-height: 1.38;
+  margin-top: 0.4em;
+}
+
+div.admonition table.docutils th {
+  background-color: #E3F6DF;
+  color: #167A04;
+  font-weight: 700;
+  border: 1px solid #B7E4AE;
+  padding: 0.35em 0.45em;
+  text-align: left;
+}
+
+div.admonition table.docutils td {
+  border: 1px solid #CBECC4;
+  padding: 0.35em 0.45em;
+  vertical-align: top;
+  text-align: left;
+}

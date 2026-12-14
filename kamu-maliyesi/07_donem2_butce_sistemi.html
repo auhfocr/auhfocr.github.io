@@ -1,0 +1,762 @@
+
+<!DOCTYPE html>
+
+
+<html lang="tr" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>KAMU MALİ YÖNETİM SİSTEMİNDE BÜTÇE &#8212; Kamu Maliyesi</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=97bff6496786e52f2b3e" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=97bff6496786e52f2b3e" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=a746c00c" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=04c553cb" />
+    <link rel="stylesheet" type="text/css" href="_static/auhf_theme.css?v=459edb16" />
+  
+  <!-- So that users can add custom icons -->
+  <script src="_static/scripts/fontawesome.js?digest=97bff6496786e52f2b3e"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=97bff6496786e52f2b3e" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=97bff6496786e52f2b3e" />
+
+    <script src="_static/documentation_options.js?v=294d7ae7"></script>
+    <script src="_static/doctools.js?v=9bcbadda"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="_static/translations.js?v=b0f24d8d"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '07_donem2_butce_sistemi';</script>
+    <link rel="icon" href="_static/auhf_favicon.png"/>
+    <link rel="index" title="Dizin" href="genindex.html" />
+    <link rel="search" title="Ara" href="search.html" />
+    <link rel="prev" title="Kamu Harcamalarında Denetim ve Borçlanma" href="06_donem2_denetim_ve_borclanma.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="tr"/>
+  <meta name="docsearch:version" content="2022-2023" />
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/auhf_logo_thumb.png" class="logo__image only-light" alt=""/>
+    <img src="_static/auhf_logo_thumb.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">AÜHF • Kamu Maliyesi</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Ara" aria-label="Ara" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Ara</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="index.html">
+                    Kamu Maliyesi Ders Notları
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">1. Dönem</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_donem1_kamu_ekonomisi_gelirler_vergi_teorisi.html">I. Dönem — Kamu Ekonomisi, Kamu Gelirleri ve Vergi Teorisi</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_donem1_vergi_hukuku_matrah_ve_ilkeler.html">I. Dönem — Vergi Hukuku, Matrah ve Vergileme İlkeleri</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_donem1_vergi_sistemi_baski_ve_yansima.html">Vergi Sistemi ve Türleri, Vergi Baskısı ve Yansıması</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">2. Dönem</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="04_donem2_kamu_harcamalari_ve_hukuku.html">Kamu Harcamaları ve Kamu Harcama Hukuku</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_donem2_kamu_sektoru_5018_ve_harcama_sureci.html">2. Dönem — Kamu Sektörü, 5018 Sayılı Kanun ve Harcama Süreci</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_donem2_denetim_ve_borclanma.html">Kamu Harcamalarında Denetim ve Borçlanma</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">KAMU MALİ YÖNETİM SİSTEMİNDE BÜTÇE</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+        <div class="header-article-item"><nav class="auhf-portal-bar" aria-label="AÜHF Ders Notları Portalı ve İndirmeler">
+  <a class="auhf-portal-pill auhf-portal-pill--home" href="../index.html" title="AÜHF Ders Notları Ana Sayfasına Dön">
+    <svg class="auhf-pill-icon" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M10.5 3.5L5.5 8l5 4.5"/>
+    </svg>
+    <span class="auhf-pill-label-full">Tüm Ders Notları</span>
+    <span class="auhf-pill-label-short">Ana Sayfa</span>
+  </a>
+  <span class="auhf-portal-sep" aria-hidden="true"></span>
+  <a class="auhf-portal-pill auhf-portal-pill--pdf" href="../downloads/kamu-maliyesi-ders-notlari.pdf" title="PDF olarak indir" download>
+    <svg class="auhf-pill-icon" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M8 2.5v7.5M5 7.5L8 10.5l3-3M3 13h10"/>
+    </svg>
+    <span>PDF</span>
+  </a>
+  <a class="auhf-portal-pill auhf-portal-pill--epub" href="../downloads/kamu-maliyesi-ders-notlari.epub" title="EPUB (e-kitap) olarak indir" download>
+    <svg class="auhf-pill-icon" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 3.5A1.5 1.5 0 0 1 4.5 2H13v11.5H4.5A1.5 1.5 0 0 1 3 12V3.5z"/>
+      <path d="M3 11.5h10"/>
+    </svg>
+    <span>EPUB</span>
+  </a>
+</nav></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Tam ekran modu"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Ara" aria-label="Ara" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>KAMU MALİ YÖNETİM SİSTEMİNDE BÜTÇE</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Bu Bölümde </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-kavraminin-ortaya-cikisi">Bütçe Kavramının Ortaya Çıkışı</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#merkezi-yonetim-butce-sureci">Merkezi Yönetim Bütçe Süreci</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-hakki">Bütçe Hakkı</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-hakkinin-unsurlari">Bütçe Hakkının Unsurları</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butcenin-temel-ozellikleri">Bütçenin Temel Özellikleri</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butcenin-fonksiyonlari">Bütçenin Fonksiyonları</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#butcenin-klasik-fonksiyonu">1. Bütçenin Klasik Fonksiyonu</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#butcenin-modern-fonksiyonlari">2. Bütçenin Modern Fonksiyonları</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-hukukunun-kaynaklari">Bütçe Hukukunun Kaynakları</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-sistemleri">Bütçe Sistemleri</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#geleneksel-butce-sistemleri-girdilere-onem-veren-sistemler">1. Geleneksel Bütçe Sistemleri: Girdilere Önem Veren Sistemler</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#modern-butce-sistemleri">2. Modern Bütçe Sistemleri</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-gelir-tahmin-usulleri">Bütçe Gelir Tahmin Usulleri</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-butceleme-ilkeleri-temel-butceleme-ilkeleri">A. BÜTÇELEME İLKELERİ Temel Bütçeleme İlkeleri</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#genellik-ilkesi">1. Genellik İlkesi</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-kapatma-usulleri">Bütçe Kapatma Usulleri</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#egzersiz-hesap-donemi-usulu">1. Egzersiz (Hesap Dönemi) Usulü</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#jestiyon-yonetim-donemi-usulu">2. Jestiyon (Yönetim Dönemi) Usulü</a></li>
+</ul>
+</li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="kamu-mali-yonetim-sisteminde-butce">
+<h1>KAMU MALİ YÖNETİM SİSTEMİNDE BÜTÇE<a class="headerlink" href="#kamu-mali-yonetim-sisteminde-butce" title="Link to this heading">#</a></h1>
+<p class="rubric">2. DÖNEM | 11-12. HAFTA | KAMU MALİYESİ | 2 / A-B | 11</p>
+<p>Bir kamu harcamasının gerçekleştirilebilmesi için en önemli hukuki dayanak bildiğimiz üzere 5018 sayılı kanundur. Bu kanunla birlikte kamu harcamalarının yapımı sırasında sorumluluk ve denetimle ilgili önemli değişiklikler de meydana gelmiştir. 5018 sayılı kanunla oluşturulan yeni mali Yapıyla birlikte kamu idarelerinin yürüteceği sorumluluklar ve fonksiyonlar artırılmış, Mali yönetim ve kontrolün idarelerin sorumluluğu altında yönetileceğine dair yeni bir anlayış ortaya çıkmıştır. Bu kanunda Aynı zamanda bütçe kapsamı da genişletilmiştir.</p>
+<section id="butce-kavraminin-ortaya-cikisi">
+<h2>Bütçe Kavramının Ortaya Çıkışı<a class="headerlink" href="#butce-kavraminin-ortaya-cikisi" title="Link to this heading">#</a></h2>
+<p>Devlet bütçesi, kamu kaynaklarının elde edilmesi ve kullanılmasına sınırlı süre ile yetki veren bir kanundur.</p>
+</section>
+<section id="merkezi-yonetim-butce-sureci">
+<h2>Merkezi Yönetim Bütçe Süreci<a class="headerlink" href="#merkezi-yonetim-butce-sureci" title="Link to this heading">#</a></h2>
+<p>Genel yönetim kapsamındaki idarelerin bütçeleri:</p>
+<ul class="simple">
+<li><p>Merkezi Yönetim Bütçesi;</p></li>
+</ul>
+<p>Kanuna ekli (I), (II) ve (III) sayılı cetvellerde yer alan kamu idarelerinin bütçelerinden oluşur. Merkezi yönetim bütçe kanunu, merkezi yönetim kapsamındaki kamu idarelerinin gelir ve gider tahminlerini gösteren, bunların uygulanmasına ve yürütülmesine yetki ve izin veren kanundur. Kanuna ekli (I) sayılı cetvelde genel bütçeli idareler, (II) sayılı cetvelde özel bütçeli idareler, (III) sayılı cetvelde ise düzenleyici ve denetleyici kurumlar yer almaktadır.</p>
+<p>• <em>I. Sayılı Cetvel: Genel Bütçeli İdareler</em></p>
+<p>Devlet tüzel kişiliğine dahil olan ve bu Kanuna ekli (I) sayılı cetvelde yer alan kamu idarelerinin bütçesidir (Bakanlıklar, TBMM, Cumhurbaşkanlığı, yüksek yargı organları gibi).</p>
+<p>• <em>II. Sayılı Cetvel: Özel Bütçeli İdareler</em></p>
+<p>Bir bakanlığa bağlı veya ilgili olarak belirli bir kamu hizmetini yürütmek üzere kurulan, gelir tahsis edilen, bu gelirlerden harcama yapma yetkisi verilen, kuruluş ve çalışma esasları özel kanunla düzenlenen ve bu Kanuna ekli (II) sayılı cetvelde yer alan her bir kamu idaresinin bütçesidir.</p>
+<p>5018 sayılı Kanun’da düzenlenen özel bütçe 1050 sayılı Kanun’da yer alan ve mahalli gelir ve giderleri kapsayan özel bütçeden farklı olarak Kanuna ekli (II) sayılı cetvelde yer alan (Üniversiteler, ÖSYM, TODAİ, TÜBİTAK, TRT, TSE, Vakıflar Genel Müdürlüğü, Gençlik ve Spor Genel Müdürlüğü, Türkiye Atom Enerjisi Kurumu, Arsa Ofisi Genel Müdürlüğü gibi) idarelerin bütçesidir.</p>
+<p>• <em>III. Sayılı Cetvel: Düzenleyici ve Denetleyici Kurumlar</em></p>
+<p>Özel kanunlarla kurul, kurum veya üst kurul şeklinde teşkilatlanan ve bu Kanuna ekli (III) sayılı cetvelde yer alan (RTÜK, BDDK, SPK, Kamu İhale Kurumu, Tasarruf Mevduatı Sigorta Fonu gibi) her bir düzenleyici ve denetleyici kurumun bütçesidir.</p>
+<ul class="simple">
+<li><p>Sosyal Güvenlik Kurumları Bütçesi;</p></li>
+</ul>
+<p>Sosyal güvenlik hizmeti sunmak üzere, kanunla kurulan ve bu Kanuna ekli (IV) sayılı cetvelde yer alan (T.C. Emekli Sandığı Genel Müdürlüğü, SSK, Bağ-Kur Genel Müdürlüğü, Türkiye İş Kurumu Genel Müdürlüğü gibi) her bir kamu idaresinin bütçesidir.</p>
+<p>• <em>IV. Sayılı Cetvel: Sosyal Güvenlik Kurumu, İŞKUR.</em></p>
+<ul class="simple">
+<li><p>Mahalli İdareler Bütçeleri;</p></li>
+</ul>
+<p>Mahalli idare kapsamındaki kamu idarelerinin bütçesidir.</p>
+<p>Kanunda ayrıca, kamu idarelerince bunlar dışında herhangi bir ad altında bütçe oluşturulamayacağı açıkça belirtilmiştir. Böylece fon bütçesi veya başka adlar altında bütçelerin oluşturulmasının önüne geçilmek istenmiştir.</p>
+<p>Kanunda yapılan bu düzenlemelerle; katma bütçelerin, fonların kaldırılması ve 11.12.2007 tarihine kadar döner sermaye bütçelerinin kaldırılmasının öngörülmüş olması, kamu kaynaklarının kullanılmasında bütünlük, saydamlık ve verimliliğin sağlanması, kaynak israfının ve usulsüz işlemlerin önlenmesi bakımından yerindedir.</p>
+<p>• Belediyeler.</p>
+<p>• İl Özel İdareleri. Bütçenin Tarihi Gelişimi</p>
+<p>1050 sayılı kanuna göre 5018 sayılı kanun daha geniş düzenlemelere yer vermiştir.</p>
+<ul class="simple">
+<li><p>Osmanlı Döneminde;</p></li>
+</ul>
+<p>• Islahat layihaları</p>
+<p>• Tanzimat fermanı</p>
+<p>• 1856 Islahat Fermanı kapsamında yayınlanan 1855 tarihli Bütçe Nizamnamesi- Bütçe ile ilgili yapılan ilk düzenlemedir. Devletin ilk mali yıl bütçesi olarak düzenlenen bütçe, 1859 yılında meydana getirilen ıslıhatı mali komisyon tarafından hazırlanmıştır. Ama bu borçlanama yabancı yatırımcı bulabilmek ve dış borçlanmayı sağlamak amacıyla hazırlanmıştır.</p>
+<p>• 1876 Anayasası</p>
+<ul class="simple">
+<li><p>1921 Anayasası’nda bütçeye ait genel hükümler bulunmamaktadır (1921 Anayasası).</p></li>
+<li><p>1924 Anayasası’nda bütçeye geniş bir yer verilmiştir.</p></li>
+<li><p>Vergilemede mali güç ilkesi 1961 Anayasası ile getirilmiş bunun dışında bütçe hakkı açık olarak düzenlenmiş, milli bütçe gibi yeni kavramlara da yer verilmiştir. 1961 Anayasası’nda</p></li>
+</ul>
+<p>• Bütçenin yıllık olması,</p>
+<p>• Devlet harcamalarının sadece bütçelerle gerçekleştirileceği,</p>
+<p>• Bu yetki olmadan düzenleme yapılamayacağı ile ilgili düzenlemeler yapılmasının yanı sıra kesin hesap kanunu, yasama denetimiyle ilgili alanlara da yer verilmiştir.</p>
+<ul class="simple">
+<li><p>1982 Anayasası’nın dördüncü kısmının birinci bölümündeki 161. maddesi bütçeleme sürecine ayrılmıştır.1982 Anayasası’nda</p></li>
+</ul>
+<p>• Kamu idarelerinin ve kamu iktisadi teşebbüsleri dışındaki kamu tüzel kişilerinin harcamalarının yıllık bütçelerle yapılacağı,</p>
+<p>• bütçe kanununa bütçe ile ilgili hükümler haricinde hüküm koyulamayacağının belirtilmesinin dışında bütçenin TBMM Genel Kurulunda görüşülmesi sırasında, gider artırıcı veya gelirleri azaltıcı önerilerde bulunulamayacağı ve</p>
+<p>• özellikle harcanabilecek tutarın Cumhurbaşkanlığı kararnamesiyle aşılabileceğine dair bütçe kanununa hüküm konulamayacağı hükme bağlanmıştır.</p>
+</section>
+<section id="butce-hakki">
+<h2>Bütçe Hakkı<a class="headerlink" href="#butce-hakki" title="Link to this heading">#</a></h2>
+<p>Bütçe hakkı, kamu hizmetlerinin türü ile bu hizmetleri karşılayacak kamu gelirlerinin toplanması hakkında karar verme yetkisini ifade eder. Meclisler her yıl bütçe yasası ile bu yetkiyi kullanmaktadırlar.</p>
+<p>1215 yılında imzalanan Magna Carta Libertatum (Büyük özgünlük fermanı) ile Kralın vergileme yetkisi ilk kez sınırlandırılmış ve meclisin onayına bırakılmıştır. Magna Carta sonrasında “1628 Haklar Dilekçesi” ve daha sonra “1688 Haklar Bildirgesi” ile vergileme yetkisinde köklü değişiklikler yapılmıştır. Diğer yandan “Bağımsızlık Beyannamesi” ABD’de bütçe hakkının tarihsel noktasını; “İnsan ve Vatandaşlık Hakları Beyannamesi” ise Fransa’da bütçe hakkının tarihsel hareket noktasını oluşturur.</p>
+<p>Ülkemizde ise, bütçe uygulaması ilk defa 1908 yılında İkinci Meşrutiyetle başladığı söylenebilir. Bugünkü anlamda bütçe hakkının meclise verilmesi ise Cumhuriyet döneminde 1924 Anayasasında olmuştur.</p>
+<p>Harcama hukukunun varlık nedeni olan harcama yetkisi, bütçe hakkı kavramının vergilendirme yetkisi gibi temel unsurlarından biridir. Dolayısıyla harcama hukuku ile bütçe hakkı ve harcama yetkisi arasındaki bağ çok önemli olup bu iki kavram tam olarak ortaya konulmadan harcama hukukunun tam olarak anlaşılması mümkün değildir. Harcama hukuku kaynağını harcama yetkisinden, harcama yetkisi de kaynağını anayasanın 6,7 ve 87. Maddelerindeki egemenlik yetkisinden almaktadır. Egemenliği Türk ulusu adına parlamento kullanır. Bütçelerin genel ilkelerinin anayasada yer alması harcama yetkisi ve harcama hukuku açısından önem arz etmektedir.</p>
+</section>
+<section id="butce-hakkinin-unsurlari">
+<h2>Bütçe Hakkının Unsurları<a class="headerlink" href="#butce-hakkinin-unsurlari" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>Bütçenin Onaylanması</p></li>
+</ul>
+<p>Devletin gelir ve giderlerini tahmini olarak belirleme ve gelirlerin toplanması ve giderlerin hesaplanması izin veren kanunları üzerinde durulur. Kamu gelirlerinin belirlenmesi önemlidir. Vergiler başta olmak üzere kamu gelirleri öncelikle belirlenir. Temsilsin vergi olmaz kuralı Meclis izni olmadan verginin yürürlüğe girmeyeceğini ifade eder.</p>
+<ul class="simple">
+<li><p>Bütçe Uygulamalarının Gözetimi</p></li>
+</ul>
+<p>Planlama aşamasından uygulama ve sonuçlandırma aşamasına kadar olan süreçlerin tamamında yasama etkin bilgilendirilmesini gerekli kılar. Kamu parasının harcanmasına dair kararların neden ve nasıl alınması ve harcama sürecine ilişkin değerlendirme ve sorgulama sürecini de içerir.</p>
+<ul class="simple">
+<li><p>Bütçe Uygulama Sonuçlarının Denetlenmesi</p></li>
+</ul>
+<p><strong>Merkezi Yönetim Bütçesinin Denetim Aşamaları</strong></p>
+<ul class="simple">
+<li><p>Performans -Uygunluk- Mali Denetim,</p></li>
+<li><p>İç Denetim (Kamu İdarelerince) – Dış Denetim (Sayıştay’ca).</p></li>
+<li><p>Yasama (TBMM ve bunun adına Sayıştay’ca) -Yürütme (Kamu idareleri ve Hazine ve Maliye Bakanlığı’nca) ve Yargı (Sayıştay’ca) denetimi şeklinde ele alınmaktadır.</p></li>
+</ul>
+<p><strong>Bütçe Denetimini Sağlayan Belgeler:</strong></p>
+<ul class="simple">
+<li><p>İdare Faaliyet Raporları,</p></li>
+<li><p>Genel Faaliyet Raporları,</p></li>
+<li><p>Kesin Hesap Kanunu,</p></li>
+<li><p>Genel Uygunluk Bildirimi.</p></li>
+</ul>
+</section>
+<section id="butcenin-temel-ozellikleri">
+<h2>Bütçenin Temel Özellikleri<a class="headerlink" href="#butcenin-temel-ozellikleri" title="Link to this heading">#</a></h2>
+<ul class="simple">
+<li><p>Tahmin: Bütçelerde gelir ve giderler geleceğe yöneliktir ve bir öngörüdür.</p></li>
+<li><p>Tevzin: Bütçelerde yer alan gelir ve gider tahminlerinin denk olmasıdır.</p></li>
+<li><p>Tahdit: Bütçelerde gelir ve giderlerin tahminlerinin belli bir süreyi kapsamasıdır.</p></li>
+<li><p>Tastik: Bütçelerin uygulamadan önce ilgili makamlarca onaylanmasıdır.</p></li>
+</ul>
+<p><strong>Diğer taraftan bütçenin özelliklerini şu şekilde sıralayabiliriz:</strong></p>
+<ul class="simple">
+<li><p>Bütçe geleceğe yöneliktir ve bütçe tahminleri denk bağlanır.</p></li>
+<li><p>Bütçe belli bir süreyi kapsar ve uygulanmadan önce mecliste kabul edilir.</p></li>
+<li><p>Bütçe sınırlı süreli, her yıl yeniden çıkarılan ve veto edilmeyen bir kanundur.</p></li>
+<li><p>Bütçe yasama organı kararıdır ve hükümetin mali planıdır.</p></li>
+<li><p>Bütçe hükümetin mali, ekonomik, sosyal ve siyasal programıdır.</p></li>
+<li><p>Bütçe maliye politikası aracıdır, anayasalarda yer verilir ve tüm kamu kesimini kapsar</p></li>
+</ul>
+<ul class="simple">
+<li><p>Bütçe 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu çerçevesinde hazırlanır, onaylanır, uygulanır ve denetlenir.</p></li>
+</ul>
+</section>
+<section id="butcenin-fonksiyonlari">
+<h2>Bütçenin Fonksiyonları<a class="headerlink" href="#butcenin-fonksiyonlari" title="Link to this heading">#</a></h2>
+<section id="butcenin-klasik-fonksiyonu">
+<h3>1. Bütçenin Klasik Fonksiyonu<a class="headerlink" href="#butcenin-klasik-fonksiyonu" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Hukuki fonksiyonu: Bütçenin yasa olması ile ilişkilidir. Bütçe süreli bir kanundur ve bu kanunla yürütme organı tarafından gelirlerin toplanmasına yetki ve giderlerin yapılmasına izin verilir.</p></li>
+<li><p>Siyasi fonksiyonu: Bütçenin seçimle iş başına gelen siyasilerin ilke ve görüşleri doğrultusunda hazırlanması ve uygulanmasını ifade eder.</p></li>
+<li><p>İktisadi ve mali fonksiyonu: Bütçe kaynaklarının etkin, verimli ve ekonomik bir şekilde elde edilmesi ve kullanılmasını ifade eder.</p></li>
+<li><p>Denetim fonksiyonu: Bir plan anlayışı çerçevesinde, makroekonomik hedeflerin belirlenmesi ve kamu maliyesiyle ilgili olarak temel anlayışın ortaya konması yıllık bütçelerle olmaktadır.</p></li>
+</ul>
+</section>
+<section id="butcenin-modern-fonksiyonlari">
+<h3>2. Bütçenin Modern Fonksiyonları<a class="headerlink" href="#butcenin-modern-fonksiyonlari" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Kaynak tahsisi fonksiyonu,</p></li>
+<li><p>Ekonomik istikrar fonksiyonu,</p></li>
+<li><p>Gelir dağılımı fonksiyonu,</p></li>
+<li><p>Ekonomik kalkınma fonksiyonu ve</p></li>
+<li><p>Yönetim ve planlama aracı olma fonksiyonu yani bütçelerin bölgesel dengesizlikleri giderme, çevre sorunları çözme ve nüfus politikasını yürütme gibi diğer modern fonksiyonlarıdır.</p></li>
+</ul>
+</section>
+</section>
+<section id="butce-hukukunun-kaynaklari">
+<h2>Bütçe Hukukunun Kaynakları<a class="headerlink" href="#butce-hukukunun-kaynaklari" title="Link to this heading">#</a></h2>
+<p>Yasama Organından Doğan Kaynaklar</p>
+<p>Yürütme Organından Doğan Kaynaklar</p>
+<p>Yargı Organından Doğan Kaynaklar</p>
+<p>Diğer Kaynaklar</p>
+<p>Anayasalar</p>
+<p>Cumhurbaşkanlığı Kararnamesi</p>
+<p>Anayasa Mahkemesi Kararları</p>
+<p>Bilimsel Görüşler</p>
+<p>Kanunlar</p>
+<p>Cumhurbaşkanı Kararı</p>
+<p>Danıştay’ın İçtihadı Birleştirme Kararları</p>
+<p>Örf ve Adetler</p>
+<p>Uluslararası Antlaşmalar</p>
+<p>Yönetmelikler</p>
+<p>Diğer Bağımsız Mahkeme Kararları</p>
+<p>Genelgeler Sirküler Muktezalar vb.</p>
+</section>
+<section id="butce-sistemleri">
+<h2>Bütçe Sistemleri<a class="headerlink" href="#butce-sistemleri" title="Link to this heading">#</a></h2>
+<section id="geleneksel-butce-sistemleri-girdilere-onem-veren-sistemler">
+<h3>1. Geleneksel Bütçe Sistemleri: Girdilere Önem Veren Sistemler<a class="headerlink" href="#geleneksel-butce-sistemleri-girdilere-onem-veren-sistemler" title="Link to this heading">#</a></h3>
+<p>Geleneksel (Klasik) Bütçe Sistemi: Klasik bütçe sisteminde ödenekler kamu idarelerinin harcama kalemlerine ayrı ayrı tahsis edilir. Bu ödeneklerle idarelerin bir yıl boyunca faaliyetlerini sürdürmeleri gerekir.</p>
+<p>Torba Bütçe Uygulaması: Torba bütçe sisteminde ödenekler kamu idarelerine topluca tahsis edilir. Bu ödeneklerle idarenin bir yıl boyunca faaliyetlerini sürdürmeleri beklenir.</p>
+</section>
+<section id="modern-butce-sistemleri">
+<h3>2. Modern Bütçe Sistemleri<a class="headerlink" href="#modern-butce-sistemleri" title="Link to this heading">#</a></h3>
+<p>Performans Bütçe Sistemi: Performans bütçede işler ve faaliyetler belirli programlar şeklinde formüle edilmektedir. En az girdi kullanılarak en çok hizmet çıktısının alınmasına, kamu kurumlarının yürüteceği hizmetlere ve bu hizmetlerinin birim maliyetlerine odaklanır.</p>
+<p>Program Bütçe Sistemi: Performans bütçe sisteminin gelişmiş şekli olarak kabul edilen program bütçe sisteminde mevcut kaynakları etkin ve verimli kullanmak suretiyle halkın tercihlerini gözeten en uygun hizmet çıktısının elde edilmesi amaçlanır. Bu sistemde aynı sosyal amaca hizmet eden programlar fayda-maliyet-analizi yapılarak karşılaştırılır. Böylece öncelik sırası yapılarak karar alma kolaylaşır.</p>
+<p>2003 yılında 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu’nun yürürlüğe girmesiyle birlikte Türkiye’de de stratejik planlamaya dayalı performans esaslı bütçe sistemine geçilmiştir. Ancak son değişiklikle ülkemizde 2020 yılında 7254 sayılı Kanun yoluyla 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu’nda değişiklikler yapılmış ve mevcut sistem program bütçe temelinde yeniden yapılandırılmıştır.</p>
+<p>Plan- Program ve Bütçeleme: Program bütçe sisteminin gelişmiş şekli olarak kabul edilmektedir. İktisadi analizlerin kamu kesimi kararlarına uygulanması esas alınmıştır. Program bütçenin uzun vadeli planlar yapılarak uygulanan halidir. Bu sistemde bütçe çok yıllı hazırlanır.</p>
+<p>Sıfır Esaslı Bütçe Sistemi: Kamu idarelerinin geçmiş yıl ödenekleri dikkate alınmaksızın sıfır kabul edilir. Sıfır esaslılık kamu idarelerinin alacağı ödeneğin gerekçesini her yıl ayrıntılı bir şekilde hazırlamasını ifade eder.</p>
+</section>
+</section>
+<section id="butce-gelir-tahmin-usulleri">
+<h2>Bütçe Gelir Tahmin Usulleri<a class="headerlink" href="#butce-gelir-tahmin-usulleri" title="Link to this heading">#</a></h2>
+<p>Genel bütçe gelir teklifi, Cumhurbaşkanlığı tarafından; diğer bütçelerin gelir teklifleri ilgili idarelerce hazırlanmaktadır. Gelir bütçesi hazırlanırken gelir tahminlerine ilişkin olarak iki temel yöntem kullanılmaktadır. Bu yöntemler serbest tahmin ve otomatik tahmin yöntemleridir.</p>
+<p>1. Otomatik Usuller: Geçmiş yıl verilerini esas alan usuller.</p>
+<ul class="simple">
+<li><p>Bir Önceki Yıl Usulü: Bir önceki yılın gelir gerçekleşmesi esas alınır. Ekonomik ve sosyal değişkenlere göre gelir tahmini yapılır.</p></li>
+<li><p>Ortalama Usul: Önceki birkaç yılın gelir gerçekleşmelerinin ortalaması esas alınır ve ekonomik, sosyal değişkenlere göre gelir tahmini yapılır.</p></li>
+<li><p>Ortalama Artışa Göre Artırma Usulü: Önceki birkaç yılın gelir artma oranlarının ortalaması bulunur, bu ortalama oran bir önceki yılın gelir gerçekleşmesine eklenerek gelir tahmini yapılır.</p></li>
+</ul>
+<p>2. Serbest Takdir Usulü: Tüm veri setini esas alan usuldür.</p>
+<p>Doğrudan Doğruya Takdir Usulü, sadece geçmiş yıl verileri değil mevcut durum ve geleceğe ilişkin beklentiler iç ve dış ekonomik gelişmeler ile tüm veri seti dikkate alınır. Rasyonel bir usuldür. Tahminlerde ekonometrik tahmin yöntemlerinden yararlanılır.</p>
+<p>Türkiye’de Bütçe Gelir Tahmin Usulü: Türkiye’de çok yıllı bütçeleme anlayışı çerçevesinde, devletin gelecek bir yıl esas olmak üzere takip eden iki yıla ilişkin gider ve gelir tahminlerinin yer aldığı bir bütçeleme şekli vardır. Ülkemizde serbest takdir usulü uygulanmaktadır. Ancak geçici bütçe uygulanması halinde bütçe gelir tahminlerinde otomatik usullerden bir önceki yıl usulü esas alınmaktadır.</p>
+</section>
+<section id="a-butceleme-ilkeleri-temel-butceleme-ilkeleri">
+<h2>A. BÜTÇELEME İLKELERİ Temel Bütçeleme İlkeleri<a class="headerlink" href="#a-butceleme-ilkeleri-temel-butceleme-ilkeleri" title="Link to this heading">#</a></h2>
+<p>Bütçe sürecinde uyulması gereken kural ve kurallar bütününe bütçeleme ilkeleri denilir.</p>
+<section id="genellik-ilkesi">
+<h3>1. Genellik İlkesi<a class="headerlink" href="#genellik-ilkesi" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Gayrisafilik İlkesi: Tüm gelir ve giderler gayrisafi olarak bütçelerde gösterilir.</p></li>
+</ul>
+<p>Örneğin eğitim hizmetleri için yapılan harcamalar, bu hizmetlerden elde edilen gelirler mahsup edilmeden bütçenin gider kısmında elde edilen gelirler ise ayrıca bütçenin gelir kısmında gösterilir. Böylece tüm gelir ve giderler bütçede gösterilir. İsraf ve yolsuzlukların önlenmesine yardımcı olur.</p>
+<ul class="simple">
+<li><p>Adem-i Tahsis İlkesi: Belirli gelirlerin belirli giderlere tahsis edilmemesi esastır. Örneğin eğitim hizmetlerinden elde edilen harçlar, Milli Eğitim Bakanlığı bütçesinde kalarak eğitim giderlerinde kullanılamaz. Bu harçlar genel bütçeye gelir kaydedilir yani hazine birliği sağlanır.</p></li>
+</ul>
+<dl class="simple">
+<dt>2. Birlik Olma İlkesi: Devletin tüm gelir ve giderlerinin tek bir bütçede bir bütün olarak toplanmasıdır. Genellik ilkesi tüm gelir ve giderlerin bütçede gösterilmesini gerektirirken bunu tek bir bütçede göstermek zorunlu değildir. Kamu hizmetleri tek elden planlanarak yönlendirilmekte ve kamusal hizmetlerin finansman kaynaklarını oluşturarak kamusal kaynakların planlı</dt><dd><p>kullanılması hususunda yarar sağlamaktadır. 5018 sayılı Kanun’un 6. maddesi: “Merkezî yönetim kapsamındaki kamu idarelerinin gelir, gider, tahsilat, ödeme, nakit planlaması ve borç yönetimi Hazine birliğini sağlayacak şekilde yürütülür.”</p>
+</dd>
+</dl>
+<p>5018 sayılı Kanun’un 12. maddesi: “Genel yönetim kapsamındaki idarelerin bütçeleri; merkezî yönetim bütçesi, sosyal güvenlik kurumları bütçeleri ve mahallî idareler bütçeleri olarak hazırlanır ve uygulanır. Kamu idarelerince bunlar dışında herhangi bir ad altında bütçe oluşturulamaz.”</p>
+<p>3. Yıllık Olma İlkesi: Giderlerin yapılmasına ilişkin izin ve yetkilerin bir yıl için verilmesini öngörür. Bütçe denetimini daha kolay olacak ve doğruluk payı artacaktır. Bir yıldan daha uzun sürelerde tahminde bulunulmasının oldukça güç olmasının haricinde denetimi de daha güç olduğundan bir yıllık süre öngörülmüştür. Bu süre muhasebe uygulamaları bakımından da kolaydır.</p>
+<p>1982 Anayasası’nın 161. maddesi: “Kamu idarelerinin ve kamu iktisadî teşebbüsleri dışındaki kamu tüzel kişilerinin harcamaları yıllık bütçelerle yapılır.”</p>
+<p>5018 sayılı Kanun’un 13. maddesinin d fıkrası: “Bütçeler, stratejik planlar dikkate alınarak izleyen iki yılın bütçe tahminleriyle birlikte görüşülür ve değerlendirilir.”</p>
+<p>5018 sayılı Kanun’un 15. maddesinin 2. fıkrası: “Merkezî yönetim bütçe kanununda; yılı ve izleyen iki yılın gelir ve gider tahminleri, varsa bütçe açığının veya fazlasının tutarı, açığın nasıl kapatılacağı veya fazlanın nasıl kullanılacağı, vergi muafiyeti, istisnası ve indirimleri ile benzeri uygulamalar nedeniyle vazgeçilen vergi gelirleri, borçlanma ve garanti sınırları, bütçelerin uygulanmasında tanınacak yetkiler, bağlı cetveller, malî yıl içinde gelir ve giderlere yönelik olarak uygulanacak hükümler yer alır.”</p>
+<p>5018 sayılı Kanun’un 17. maddesinin 1. fıkrasının c bendi: “Kamu idarelerinin stratejik planları ile uyumlu çok yıllı bütçeleme anlayışı”</p>
+<p>4. Önceden İzin Alma İlkesi: Bu ilke gereğince hiçbir kamu geliri veya gideri ilgili organın onayı olmadıkça tahsil edilemez ve harcanamaz.</p>
+<p>5018 sayılı Kanun’un 13. maddesinin i. fıkrası: “Bütçeler, ait olduğu yıl başlamadan önce Türkiye Büyük Millet Meclisi veya yetkili organlarca kabul edilmedikçe veya onaylanmadıkça uygulanamaz.”</p>
+<p>5. Bütçenin Bölümler İtibariyle Onaylanması İlkesi: Bu ilkeye göre bütçe mali yıla girmeden önce yasama organı tarafından onaylanırken, bütçede yer alan gider ve gelirler bölümler itibariyle görüşülüp onaylanmakta, böylece bütçede yer alan gelirlerin toplanması ve giderlerin yapılmasında parlamentonun etkinliği artırıldığı gibi, yürütme organının bölümler arasında aktarma yapması da engellenmektedir.</p>
+<p>6. Bütçenin Denkliği İlkesi: 5018 sayılı Kanun’un 13. maddesinin h fıkrası: “Bütçelerde gelir ve gider denkliğinin sağlanması esastır.”</p>
+<p>5018 sayılı Kanun’un 13. maddesinin a fıkrası: “Bütçelerin hazırlanması ve uygulanmasında, makroekonomik istikrarla birlikte sürdürülebilir kalkınmayı sağlamak esastır.”</p>
+<p>Klasiklere göre, bütçe gelir ve giderleri denk olmalıdır. Bütçe giderleri borçlanmaya başvurulmadan, olağan kamu gelirleri ile finanse edilmelidir. Ancak, fonksiyonel maliyenin gelişimi ile birlikte bütçenin ekonomik denkliği sağlaması gerektiği de ortaya çıkmıştır. Buna göre, ekonomi deflasyonist bir eğilim içinde iken, bütçe açık vermeli ve enflasyonist süreçte iken fazla vermelidir. Dolayısıyla, bütçenin bu görüş çerçevesinde mali denklikten öte ekonomik denkliği sağlaması gerektiği belirtilmektedir.</p>
+<p>7. Açıklık, Doğruluk ve Mali Saydamlık İlkesi:</p>
+<ul class="simple">
+<li><p>Bütçede açıklık ilkesi, bütçe ile ilgili esasların açık ve anlaşılabilir olmasıdır.</p></li>
+<li><p>Bütçede doğruluk ilkesi, bütçe ile ilgili öngörülerin ülke ekonomisinin yapısı ve konjonktürel durumu dikkate alınarak gerçek durumu yansıtmasıdır.</p></li>
+<li><p>Mali saydamlık ilkesi ise, kamu mali yönetimindeki kurumlar arasında sorumlulukların açıkça belirtilmiş olması, kamuoyunun devletin hesap ve uygulamalarına ilişkin bilgilere erişebilmesi, bütçe hazırlama, uygulama ve raporlamasına ilişkin kuralların açık bir biçimde ortaya konması ve devlet hesaplarının raporlanmasında uluslararası kurallara uyumlu, devletin hesaplarının bağımsız dış denetime tabi olmasını kapsar.</p></li>
+</ul>
+<p>5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu’nda Belirtilen Bütçelemeye Yönelik İlkeler</p>
+<p>• Bütçeye verilen harcama yetkisinin kullanımı</p>
+<p>• Bütçenin hazırlanması, uygulanması, kontrol edilmesi</p>
+<p>• Mali ilkelerim kapsamlı ve saydam görülmesi</p>
+<p>• Gayrisafimin ilkesi</p>
+<p>• Belirli gelirlerin belirli giderlere tahsis edilmemesi</p>
+<p>• Gelir ve gider denkliğinin sağlanması</p>
+<p>• Bütçenin kabulü</p>
+<p>• Bütçede bulunmayacak hükümler</p>
+<p>• Bütçenin raporlanması</p>
+<p>5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu</p>
+<p>5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu 24.12.2003 tarihli ve 25326 sayılı Resmi Gazete’de yayımlanarak yürürlüğe girmiştir.</p>
+<p>5018 sayılı Kanun 12. maddesi: “Genel yönetim kapsamındaki idarelerin bütçeleri; merkezî yönetim bütçesi, sosyal güvenlik kurumları bütçeleri ve mahallî idareler bütçeleri olarak hazırlanır ve uygulanır.”</p>
+<p>5018 sayılı Kanun ile bütçelerin hazırlanması, uygulanması ve kontrolünde bazı ilkelere uyulmaktadır. Bunlar:</p>
+<ul class="simple">
+<li><p>Makroekonomik istikrarla birlikte sürdürülebilir kalkınmayı sağlamak esastır.</p></li>
+<li><p>Harcama yetkisi, kanunlarla düzenlenen görev ve hizmetlerin yerine getirilmesi amacıyla kullanılır.</p></li>
+<li><p>Bütçeler kalkınma planı ve programlarda yer alan politika, hedef ve önceliklere uygun şekilde, idarelerin stratejik planları ile performans ölçütlerine ve fayda-maliyet analizine göre hazırlanır, uygulanır ve kontrol edilir.</p></li>
+<li><p>Bütçeler, stratejik planlar dikkate alınarak izleyen iki yılın bütçe tahminleriyle birlikte görüşülür ve değerlendirilir.</p></li>
+<li><p>Bütçe, hükümetin mali işlemlerinin kapsamlı ve saydam bir şekilde görünmesini sağlar.</p></li>
+<li><p>Tüm gelir ve giderler gayri safi olarak bütçelerde gösterilir.</p></li>
+<li><p>Belirli gelirlerin belirli giderlere tahsis edilmemesi esastır.</p></li>
+<li><p>Bütçelerde gelir ve gider denkliğinin sağlanması esastır.</p></li>
+<li><p>Bütçeler, ait olduğu yıl başlamadan önce TBMM veya yetkili organlarca kabul edilmedikçe veya onaylanmadıkça uygulanamaz.</p></li>
+<li><p>Bütçelerde, bütçeyi ilgilendirmeyen hususlara yer verilmez.</p></li>
+<li><p>Bütçeler kurumsal, işlevsel ve ekonomik sonuçların görülmesini sağlayacak şekilde Hazine ve Maliye Bakanlığı’nca uluslararası standartlara uygun olarak belirlenen bir sınıflandırmaya tabi tutularak hazırlanır ve uygulanır.</p></li>
+<li><p>Bütçe gelir ve gider tahminleri ile uygulama sonuçlarının raporlanmasında açıklık, doğruluk ve mali saydamlık esas alınır.</p></li>
+<li><p>Kamu idarelerinin tüm gelir ve giderleri bütçelerinde gösterilir.</p></li>
+<li><p>Kamu hizmetleri, bütçelere konulacak ödeneklerle, mevzuatla belirlenmiş yöntem, ilke ve amaçlara uygun olarak gerçekleştirilir.</p></li>
+<li><p>Bütçelerde, ödenekler belirli amaçları gerçekleştirmek üzere tahsis edilir.</p></li>
+</ul>
+<p>Eylül Ayının İlk Haftası Sonuna Kadar, Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı ile Hazine ve Maliye Bakanlığınca hazırlanan “Orta Vadeli Programın” Cumhurbaşkanınca kabulü ve Resmi Gazetede yayımı</p>
+<p>Eylül Ayının 15’ine Kadar, Cumhurbaşkanlığınca bütçe çağrısı ve eki bütçe hazırlama rehberinin kuruluşlara gönderilmesi,</p>
+<p>Cumhurbaşkanlığınca yatırım genelgesi ve eki yatırım programı hazırlama rehberinin kuruluşlara gönderilmesi.</p>
+<p>Eylül Ayının Sonuna Kadar, Harcamacı birimlerce hazırlanan gider tekliflerinin Cumhurbaşkanlığı Strateji Bütçe Dairesine sunulması</p>
+<p>Hazine ve Maliye Bakanlığınca gelir tekliflerinin Cumhurbaşkanlığı Strateji Bütçe Dairesine sunulması</p>
+<p>En Geç 17 Ekim, Cumhurbaşkanlığınca hazırlanan bütçe kanun teklifinin TBMM’ye sunulması</p>
+<p>17 Ekim- 11 Aralık, Bütçe Kanun Teklifinin 30 üyeli Plan ve Bütçe Komisyonu tarafından 55 gün içerisinde görüşerek TBMM Genel Kuruluna sevk edilmesi</p>
+<p>11-31 Aralık, Genel Kurulun 20 gün içinde Bütçe Kanun Teklifi’ni görüşerek kabulü, Cumhurbaşkanınca yayımlanmak üzere Resmi Gazeteye gönderilmesi</p>
+<p>1 Ocak, Bütçe Kanunu’nun mali yılbaşında (1 Ocak) yürürlüğe girmesi.</p>
+</section>
+</section>
+<section id="butce-kapatma-usulleri">
+<h2>Bütçe Kapatma Usulleri<a class="headerlink" href="#butce-kapatma-usulleri" title="Link to this heading">#</a></h2>
+<section id="egzersiz-hesap-donemi-usulu">
+<h3>1. Egzersiz (Hesap Dönemi) Usulü<a class="headerlink" href="#egzersiz-hesap-donemi-usulu" title="Link to this heading">#</a></h3>
+<p>Bütçe hesapları ancak o mali yıla ait tüm giderlerin ve gelirlerin gerçekleşmesi halinde kapatılır. Mali yıl bitmesine rağmen o yıla ait gelirlerin tamamı toplanıncaya ve o yıla ait tüm giderler yapılıncaya kadar bütçe hesapları kapatılmaz.</p>
+</section>
+<section id="jestiyon-yonetim-donemi-usulu">
+<h3>2. Jestiyon (Yönetim Dönemi) Usulü<a class="headerlink" href="#jestiyon-yonetim-donemi-usulu" title="Link to this heading">#</a></h3>
+<p>Gelir ve gider hesapları her mali yılsonunda kapatılır. Bütçenin yıllık olma ilkesi ile uyumludur. Ülkemizde de bu yöntem uygulanır. Bu usulde gelir ve giderler fiilen yapıldıkları yılın bütçesine kaydedilir.</p>
+<p>2.dönem konuları burada sona ermiştir. Herkese tüm sınavlarında başarılar☺</p>
+<div class="admonition-karsilastirma-tablosu-borclanma-turleri-butce-sistemleri-ve-butce-kapatma-usulleri admonition">
+<p class="admonition-title">Karşılaştırma Tablosu — Borçlanma Türleri, Bütçe Sistemleri ve Bütçe Kapatma Usulleri</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<colgroup>
+<col style="width: 24.0%" />
+<col style="width: 38.0%" />
+<col style="width: 38.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Alan</p></th>
+<th class="head"><p>Tür / Yöntem</p></th>
+<th class="head"><p>Temel Özellik ve Uygulama</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Borç Yönetimi (06)</strong></p></td>
+<td><p><strong>Konsolidasyon</strong> / <strong>Konversiyon</strong> / <strong>Amortisman</strong></p></td>
+<td><p>Konsolidasyon kısa vadeli borcun uzun vadeye çevrilmesi; konversiyon yüksek faizli borcun düşük faizliyle değiştirilmesi; amortisman borcun itfa edilmesidir.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Bütçe Sistemleri</strong></p></td>
+<td><p><strong>Geleneksel</strong> vs <strong>Modern</strong> (Performans, Program, Sıfır Esaslı)</p></td>
+<td><p>Geleneksel bütçe girdi/harcama odaklıdır; modern bütçe sistemleri çıktı, hedef, maliyet-fayda ve sıfırdan gerekçelendirme esaslıdır.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>5018 Bütçe Cetvelleri</strong></p></td>
+<td><p><strong>I, II, III Sayılı Cetveller</strong></p></td>
+<td><p>I: Genel bütçeli idareler; II: Özel bütçeli idareler (üniversiteler, ÖSYM, TÜBİTAK vb.); III: Düzenleyici ve denetleyici kurumlar (RTÜK, BDDK, EPDK vb.).</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Bütçe Kapatma Usulleri</strong></p></td>
+<td><p><strong>Egzersiz (Hesap Dönemi)</strong> vs <strong>Jestiyon (Yönetim Dönemi)</strong></p></td>
+<td><p>Egzersizde tüm tahsilat/ödemeler bitene kadar hesap açık kalır; <strong>Jestiyon</strong> usulünde her mali yıl sonunda hesap kapatılır (<strong>Türkiye’de uygulanır</strong>).</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="admonition-editor-ozeti-anahtar-kavramlar admonition">
+<p class="admonition-title">Editör Özeti — Anahtar Kavramlar</p>
+<ul class="simple">
+<li><p><strong>5018 Sayılı Kanun’da Bütçe Kapsamı:</strong> Merkezi Yönetim Bütçesi (I, II, III sayılı cetveller), Sosyal Güvenlik Kurumları bütçeleri (IV sayılı cetvel) ve Mahalli İdareler bütçeleri.</p></li>
+<li><p><strong>Bütçe Hakkının Gelişimi ve Fonksiyonları:</strong> 1215 Magna Carta ile başlayan bütçe hakkı Türkiye’de 1876 Kanun-ı Esasi, 1924, 1961 ve 1982 Anayasalarıyla gelişmiştir; bütçenin klasik (hukuki, siyasi, iktisadi/mali, denetim) ve modern (kaynak tahsisi, istikrar, gelir dağılımı, kalkınma) fonksiyonları vardır.</p></li>
+<li><p><strong>Bütçe İlkeleri:</strong> Genellik, birlik, doğruluk, açıklık, yıllık olma, önceden izin alma, denklik, alenilik ve tahsis (adem-i tahsis) ilkeleri.</p></li>
+<li><p><strong>Bütçe Takvimi:</strong> Eylül sonu (tekliflerin Strateji ve Bütçe Başkanlığı’na sunulması) → En geç <strong>17 Ekim</strong> (TBMM’ye sunuş) → <strong>17 Ekim–11 Aralık</strong> (Plan ve Bütçe Komisyonu, 55 gün) → <strong>11–31 Aralık</strong> (Genel Kurul, 20 gün) → <strong>1 Ocak</strong> (yürürlük).</p></li>
+</ul>
+</div>
+</section>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="06_donem2_denetim_ve_borclanma.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">önceki</p>
+        <p class="prev-next-title">Kamu Harcamalarında Denetim ve Borçlanma</p>
+      </div>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Bu Bölümde
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-kavraminin-ortaya-cikisi">Bütçe Kavramının Ortaya Çıkışı</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#merkezi-yonetim-butce-sureci">Merkezi Yönetim Bütçe Süreci</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-hakki">Bütçe Hakkı</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-hakkinin-unsurlari">Bütçe Hakkının Unsurları</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butcenin-temel-ozellikleri">Bütçenin Temel Özellikleri</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butcenin-fonksiyonlari">Bütçenin Fonksiyonları</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#butcenin-klasik-fonksiyonu">1. Bütçenin Klasik Fonksiyonu</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#butcenin-modern-fonksiyonlari">2. Bütçenin Modern Fonksiyonları</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-hukukunun-kaynaklari">Bütçe Hukukunun Kaynakları</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-sistemleri">Bütçe Sistemleri</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#geleneksel-butce-sistemleri-girdilere-onem-veren-sistemler">1. Geleneksel Bütçe Sistemleri: Girdilere Önem Veren Sistemler</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#modern-butce-sistemleri">2. Modern Bütçe Sistemleri</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-gelir-tahmin-usulleri">Bütçe Gelir Tahmin Usulleri</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#a-butceleme-ilkeleri-temel-butceleme-ilkeleri">A. BÜTÇELEME İLKELERİ Temel Bütçeleme İlkeleri</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#genellik-ilkesi">1. Genellik İlkesi</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#butce-kapatma-usulleri">Bütçe Kapatma Usulleri</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#egzersiz-hesap-donemi-usulu">1. Egzersiz (Hesap Dönemi) Usulü</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#jestiyon-yonetim-donemi-usulu">2. Jestiyon (Yönetim Dönemi) Usulü</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Tarafından Dr. Öğr. Üyesi Tuğçe Akdemir
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2022-2023, Ankara Üniversitesi Hukuk Fakültesi — Ders Notları.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=97bff6496786e52f2b3e"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=97bff6496786e52f2b3e"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

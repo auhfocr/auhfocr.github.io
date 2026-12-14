@@ -46,6 +46,12 @@ Bunun adı fonksiyon gaspıdır. Yaptırımı da yokluktur.
 
 → "Görevleri ile ilgili bir suç sebebi ile hakkında soruşturma veya kovuşturma açılan mahalli idare organları veya bu organların üyelerini İçişleri Bakanı, geçici bir tedbir olarak, kesin hükme kadar uzaklaştırabilir."
 
-Olayda söz konusu suç yani Cumhurbaşkanına hakaret suçu görevle ilgili suç kapsamında değildir. Kişisel suçtur.
+Olayda söz konusu suç yani Cumhurbaşkanı'na hakaret suçu görevle ilgili suç kapsamında değildir. Kişisel suçtur.
 
 Dolayısıyla işlemin sebep unsurunda hukuka aykırılık meydana gelmiş oluyor.
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   - **Teşkilat ve Vesayet Denetimi:** Belediye gibi mahalli idareler üzerindeki vesayet denetiminin sınırları An. m. 127 ve ilgili kanun hükümleri çerçevesinde değerlendirilir.
+   - **Yetki Unsuru ve Yetki Devri:** İdari işlemin yetki unsuru çerçevesinde yetki/imza devrinin şartları ve devredilemez yetkiler sınav sorularının temel eksenini oluşturur.
+   - **Kazanılmış Hak ve Geri Alma:** Sakat bir işlemin geri alınmasında idari istikrar ilkesi, dava açma süresi ve ilgilinin iyiniyeti birlikte analiz edilmelidir.

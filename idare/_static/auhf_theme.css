@@ -318,3 +318,75 @@ html[data-theme="dark"] .auhf-portal-pill:focus-visible {
   border-radius: 5px;
   padding: 0.9rem 1.1rem;
 }
+
+/* Study-Aid Admonition Boxes (Editör Özeti & Karşılaştırma Tablosu) */
+.bd-article div.admonition {
+  background-color: #F4FBF2;
+  border: 1px solid #C6E8BF;
+  border-left: 5px solid var(--auhf-green);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  margin: 1.6rem 0;
+  box-shadow: 0 1px 3px rgba(34, 177, 6, 0.06);
+}
+
+.bd-article div.admonition > p.admonition-title {
+  font-family: var(--pst-font-family-heading);
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: #167A04;
+  background: transparent;
+  border-bottom: 1px solid #C6E8BF;
+  padding: 0 0 0.45rem 0;
+  margin: 0 0 0.75rem 0;
+  text-align: left;
+}
+
+.bd-article div.admonition > p.admonition-title::before {
+  display: none;
+}
+
+.bd-article div.admonition ul {
+  margin-bottom: 0;
+  padding-left: 1.25rem;
+}
+
+.bd-article div.admonition li {
+  margin-bottom: 0.45rem;
+  text-align: left;
+}
+
+.bd-article div.admonition table.table {
+  margin-top: 0.6rem;
+  margin-bottom: 0.4rem;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  background-color: #FFFFFF;
+}
+
+.bd-article div.admonition table.table th {
+  font-family: var(--pst-font-family-heading);
+  background-color: #EAF7E6;
+  color: #167A04;
+  font-weight: 700;
+}
+
+html[data-theme="dark"] .bd-article div.admonition {
+  background-color: #142214;
+  border-color: #284D23;
+  border-left-color: #36C918;
+}
+
+html[data-theme="dark"] .bd-article div.admonition > p.admonition-title {
+  color: #6CE452;
+  border-bottom-color: #284D23;
+}
+
+html[data-theme="dark"] .bd-article div.admonition table.table {
+  background-color: #182718;
+}
+
+html[data-theme="dark"] .bd-article div.admonition table.table th {
+  background-color: #1F341D;
+  color: #6CE452;
+}

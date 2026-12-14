@@ -1,0 +1,400 @@
+/* ==========================================================================
+   Ankara Üniversitesi Hukuk Fakültesi (AÜHF 1925) — Sphinx Book Theme
+   Logo-inspired heraldic palette + non-fatiguing long-form reading typography
+   + subtle portal home & PDF/EPUB download navigation bar
+   ========================================================================== */
+
+:root {
+  /* AÜHF 1925 Logo Palette (refined for low-fatigue academic reading) */
+  --auhf-azure: #0090FF;       /* Logo kalkan mavisi */
+  --auhf-blue: #0057A3;        /* Derin akademik mavi (başlık ve linkler) */
+  --auhf-blue-dark: #003D73;   /* Vurgu / hover */
+  --auhf-ice: #F0F7FF;         /* Yumuşak açık mavi arka plan */
+  --auhf-rule: #C7DFF5;        /* İnce ayırıcı çizgi */
+  --auhf-red: #D61F0B;         /* Logo üst şerit — hâkim/savcı kırmızısı */
+  --auhf-green: #22B106;       /* Logo sol şerit — avukat yeşili */
+  --auhf-ink: #1E242B;         /* Göz yormayan yumuşak antrasit gövde metni */
+  --auhf-muted: #52606D;       /* İkincil metin */
+  --auhf-paper: #FDFEFE;       /* Yumuşak kağıt beyazı */
+  --auhf-sidebar: #F6F9FC;     /* Hafif buz mavisi kenar çubuğu */
+
+  /* Override PyData / Sphinx Book Theme CSS tokens */
+  --pst-color-primary: var(--auhf-blue);
+  --pst-color-secondary: var(--auhf-azure);
+  --pst-color-link: var(--auhf-blue);
+  --pst-color-link-hover: var(--auhf-blue-dark);
+  --pst-color-text-base: var(--auhf-ink);
+  --pst-color-text-muted: var(--auhf-muted);
+  --pst-color-background: var(--auhf-paper);
+  --pst-color-surface: var(--auhf-sidebar);
+  --pst-color-border: var(--auhf-rule);
+  --pst-font-family-base: "Caladea", Georgia, "Liberation Serif", Cambria, serif;
+  --pst-font-family-heading: "Carlito", "DejaVu Sans", system-ui, -apple-system, sans-serif;
+  --pst-font-family-monospace: "DejaVu Sans Mono", ui-monospace, monospace;
+}
+
+html[data-theme="dark"] {
+  --auhf-blue: #5CB8FF;
+  --auhf-blue-dark: #8BCEFF;
+  --auhf-ice: #182635;
+  --auhf-rule: #2A3F54;
+  --auhf-ink: #E3EAF2;
+  --auhf-muted: #9FB1C4;
+  --auhf-paper: #131920;
+  --auhf-sidebar: #182029;
+
+  --pst-color-primary: #5CB8FF;
+  --pst-color-secondary: #2DA4FF;
+  --pst-color-link: #6DC0FF;
+  --pst-color-link-hover: #A3D7FF;
+  --pst-color-text-base: var(--auhf-ink);
+  --pst-color-text-muted: var(--auhf-muted);
+  --pst-color-background: var(--auhf-paper);
+  --pst-color-surface: var(--auhf-sidebar);
+  --pst-color-border: var(--auhf-rule);
+}
+
+/* Signature AÜHF 1925 heraldic 4-color top accent strip */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  z-index: 2000;
+  background: linear-gradient(
+    90deg,
+    var(--auhf-red) 0%,
+    var(--auhf-red) 24%,
+    var(--auhf-azure) 24%,
+    var(--auhf-azure) 64%,
+    var(--auhf-green) 64%,
+    var(--auhf-green) 84%,
+    #1E242B 84%,
+    #1E242B 100%
+  );
+}
+
+/* Subtle Portal Home + PDF/EPUB Download Bar in Article Header */
+.bd-header-article .header-article-items {
+  padding-top: 4px;
+}
+
+.bd-header-article .header-article-items__start {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.auhf-portal-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--pst-font-family-heading);
+  font-size: 0.84rem;
+  line-height: 1;
+}
+
+.auhf-portal-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.34rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--auhf-rule);
+  background: var(--auhf-ice);
+  color: var(--auhf-blue) !important;
+  font-weight: 700;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.12s ease;
+}
+
+.auhf-portal-pill:hover,
+.auhf-portal-pill:focus-visible {
+  background: var(--auhf-blue);
+  border-color: var(--auhf-blue);
+  color: #FFFFFF !important;
+  transform: translateY(-1px);
+}
+
+html[data-theme="dark"] .auhf-portal-pill:hover,
+html[data-theme="dark"] .auhf-portal-pill:focus-visible {
+  color: #0E1620 !important;
+}
+
+.auhf-portal-pill--pdf {
+  border-color: rgba(214, 31, 11, 0.28);
+}
+
+.auhf-portal-pill--pdf:hover,
+.auhf-portal-pill--pdf:focus-visible {
+  background: var(--auhf-red);
+  border-color: var(--auhf-red);
+  color: #FFFFFF !important;
+}
+
+.auhf-portal-pill--epub {
+  border-color: rgba(34, 177, 6, 0.32);
+}
+
+.auhf-portal-pill--epub:hover,
+.auhf-portal-pill--epub:focus-visible {
+  background: var(--auhf-green);
+  border-color: var(--auhf-green);
+  color: #FFFFFF !important;
+}
+
+.auhf-portal-sep {
+  display: inline-block;
+  width: 1px;
+  height: 1rem;
+  background: var(--auhf-rule);
+  margin: 0 0.08rem;
+}
+
+.auhf-pill-icon {
+  flex-shrink: 0;
+}
+
+.auhf-pill-label-short {
+  display: none;
+}
+
+@media (max-width: 576px) {
+  .auhf-pill-label-full {
+    display: none;
+  }
+  .auhf-pill-label-short {
+    display: inline;
+  }
+  .auhf-portal-pill {
+    padding: 0.3rem 0.52rem;
+    font-size: 0.78rem;
+  }
+}
+
+@media print {
+  .auhf-portal-bar {
+    display: none !important;
+  }
+}
+
+/* Eye-friendly reading column & ideal typography size */
+.bd-main .bd-content .bd-article-container {
+  max-width: 48rem; /* ~72ch ideal reading measure */
+}
+
+.bd-article {
+  font-family: var(--pst-font-family-base);
+  font-size: 1.125rem;      /* 18px ideal comfortable reading size */
+  line-height: 1.78;        /* Generous, zero-fatigue leading */
+  color: var(--auhf-ink);
+  letter-spacing: 0.004em;
+  text-rendering: optimizeLegibility;
+}
+
+.bd-article p {
+  margin-bottom: 1.05rem;
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* Headings styled with AÜHF blue & crisp sans-serif */
+.bd-article h1,
+.bd-article h2,
+.bd-article h3,
+.bd-article h4 {
+  font-family: var(--pst-font-family-heading);
+  color: var(--auhf-blue);
+  letter-spacing: -0.01em;
+}
+
+.bd-article h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  padding: 0.75rem 1rem 0.75rem 1.15rem;
+  margin-bottom: 1.4rem;
+  background: var(--auhf-ice);
+  border-left: 5px solid var(--auhf-azure);
+  border-radius: 0 6px 6px 0;
+}
+
+.bd-article h2 {
+  font-size: 1.42rem;
+  font-weight: 700;
+  margin-top: 2.1rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1.5px solid var(--auhf-rule);
+}
+
+.bd-article h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.6rem;
+}
+
+/* Weekly rubric banner (1. DÖNEM | X. HAFTA ...) */
+.bd-article p.rubric {
+  font-family: var(--pst-font-family-heading);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--auhf-blue);
+  background: var(--auhf-ice);
+  border: 1px solid var(--auhf-rule);
+  border-left: 4px solid var(--auhf-red);
+  border-radius: 4px;
+  padding: 0.45rem 0.85rem;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+/* Sidebar branding with AÜHF 1925 Crest */
+.bd-sidebar-primary {
+  background: var(--auhf-sidebar);
+  border-right: 1px solid var(--auhf-rule);
+}
+
+.navbar-brand-box {
+  padding-top: 1rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--auhf-rule);
+}
+
+.navbar-brand.logo {
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  text-align: center;
+}
+
+.navbar-brand.logo img.logo__image {
+  max-height: 118px;
+  width: auto;
+  filter: drop-shadow(0 2px 5px rgba(0, 87, 163, 0.14));
+}
+
+.navbar-brand.logo .logo__title {
+  font-family: var(--pst-font-family-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--auhf-blue);
+  line-height: 1.28;
+}
+
+/* Active sidebar item with AÜHF azure accent */
+.bd-sidebar-primary .nav-link.active,
+.bd-sidebar-primary .current > a {
+  color: var(--auhf-blue) !important;
+  font-weight: 700;
+  border-left: 3px solid var(--auhf-azure);
+  padding-left: 0.6rem;
+  background: var(--auhf-ice);
+  border-radius: 0 4px 4px 0;
+}
+
+.bd-sidebar-primary .caption-text {
+  font-family: var(--pst-font-family-heading);
+  color: var(--auhf-blue);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--auhf-rule);
+  padding-bottom: 0.25rem;
+}
+
+/* Code/Schema blocks (e.g., page 478 Suç Yolu Şeması) */
+.bd-article div.highlight pre {
+  font-family: var(--pst-font-family-monospace);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  background: var(--auhf-ice);
+  border: 1px solid var(--auhf-rule);
+  border-left: 4px solid var(--auhf-green);
+  border-radius: 5px;
+  padding: 0.9rem 1.1rem;
+}
+
+/* Study-aid Admonition Boxes (Editör Özeti & Karşılaştırma Tabloları) */
+.bd-article div.admonition {
+  background: #F4FBF2;
+  border: 1px solid #C8E6C0;
+  border-left: 4px solid var(--auhf-green);
+  border-radius: 6px;
+  padding: 0.95rem 1.15rem;
+  margin: 1.5rem 0;
+  box-shadow: none;
+}
+
+.bd-article div.admonition > p.admonition-title {
+  font-family: var(--pst-font-family-heading);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #166D04;
+  background: transparent;
+  margin: 0 0 0.65rem 0;
+  padding: 0 0 0.35rem 0;
+  border-bottom: 1px solid #C8E6C0;
+}
+
+.bd-article div.admonition > p.admonition-title::before {
+  display: none;
+}
+
+.bd-article div.admonition ul {
+  margin-bottom: 0.25rem;
+  padding-left: 1.25rem;
+}
+
+.bd-article div.admonition li {
+  margin-bottom: 0.38rem;
+  text-align: left;
+}
+
+.bd-article div.admonition table.docutils {
+  width: 100%;
+  margin: 0.65rem 0;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+
+.bd-article div.admonition table.docutils th,
+.bd-article div.admonition table.docutils td {
+  border: 1px solid #C8E6C0;
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.bd-article div.admonition table.docutils thead th {
+  background: #E5F5E0;
+  color: #166D04;
+  font-family: var(--pst-font-family-heading);
+  font-weight: 700;
+}
+
+html[data-theme="dark"] .bd-article div.admonition {
+  background: #142217;
+  border-color: #26472A;
+  border-left-color: var(--auhf-green);
+}
+
+html[data-theme="dark"] .bd-article div.admonition > p.admonition-title {
+  color: #6CE052;
+  border-bottom-color: #26472A;
+}
+
+html[data-theme="dark"] .bd-article div.admonition table.docutils th,
+html[data-theme="dark"] .bd-article div.admonition table.docutils td {
+  border-color: #26472A;
+}
+
+html[data-theme="dark"] .bd-article div.admonition table.docutils thead th {
+  background: #1C3320;
+  color: #6CE052;
+}

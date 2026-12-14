@@ -77,7 +77,7 @@ Bir toplantı ya da gösteri yürüyüşünü polisin zor kullanarak dağıtmas�
 
 Kolluk faaliyeti idari işlemlerle de yürütülen bir faaliyettir.
 
-İdare belli bir alanı tabi ki kanunilik ilkesi uyarınca yasanın çizdiği çerçeve içerisinde alt düzeyde düzenlemeler yaparak o alanda kamu düzeninin bozulmasını önleyecek birtakım kurallar getirebilir.
+İdare belli bir alanı tabii ki kanunilik ilkesi uyarınca yasanın çizdiği çerçeve içerisinde alt düzeyde düzenlemeler yaparak o alanda kamu düzeninin bozulmasını önleyecek birtakım kurallar getirebilir.
 
 Yani kolluk faaliyeti düzenleme yetkisini içerir. Sonra ilgili yasalar ve bu düzenlemeler çerçevesinde bir denetleme faaliyetini içerir.
 
@@ -185,7 +185,7 @@ Ancak bu üçünün dışında bir kavrama da yine idareye kolluk yetkisi veren 
 
 Madde 254 - (1) İçişleri Bakanlığının görev ve yetkileri şunlardır:
 
-a\) Bakanlığa bağlı iç güvenlik kuruluşlarını idare etmek suretiyle ülkesi ve milleti ile bölünmez bütünlüğünü, yurdun iç güvenliğini ve asayişini, kamu düzenini ve genel ahlakı, Anayasada yazılı hak ve hürriyetleri korumak,
+a\) Bakanlığa bağlı iç güvenlik kuruluşlarını idare etmek suretiyle ülkesi ve milleti ile bölünmez bütünlüğünü, yurdun iç güvenliğini ve asayişini, kamu düzenini ve genel ahlakı, Anayasa'da yazılı hak ve hürriyetleri korumak,
 
 (...)
 
@@ -249,7 +249,7 @@ Kamu düzeni kavramını inceledikten sonra özel kolluk dediğimizde ne anladı
 
 \• İdari işlemler tesis ederek kolluk faaliyeti yerine getiren idarelere idari makam diyoruz.
 
-Türk idare hukukunda kolluk makamları nelerdir dediğimizde yani idari işlemler yaparak kolluk faaliyeti yerine getiren idari makamlar nelerdir dediğimiz zaman Cumhurbaşkanından kaymakama Belediye Başkanına kadar neredeyse bütün idari makamların tümünün kolluk makamı olarak idari işlemler yapabileceğini görüyoruz.
+Türk idare hukukunda kolluk makamları nelerdir dediğimizde yani idari işlemler yaparak kolluk faaliyeti yerine getiren idari makamlar nelerdir dediğimiz zaman Cumhurbaşkanı'ndan kaymakama Belediye Başkanına kadar neredeyse bütün idari makamların tümünün kolluk makamı olarak idari işlemler yapabileceğini görüyoruz.
 
 .. PDF sayfa 132 (Not s. 138)
 
@@ -324,7 +324,7 @@ Bildirim usulünde kolluğun pozitif bir tepkisine ihtiyacımız yok. Bildirmemi
 
 ↳ Bildirim usulüyle yürütülen faaliyet hangi faaliyettir?
 
-= Anayasanın 34. maddesinde geçen toplantı ve gösteri yürüyüşü yapma hakkı.
+= Anayasa'nın 34. maddesinde geçen toplantı ve gösteri yürüyüşü yapma hakkı.
 
 → An. m. 34 - Herkes, önceden izin almadan, silahsız ve saldırısız toplantı ve gösteri yürüyüşü düzenleme hakkına sahiptir.
 
@@ -387,7 +387,7 @@ Dolayısıyla burada yasallık ilkesi çifte önem kazanmış oluyor. Niye çift
 
 .. PDF sayfa 136 (Not s. 142)
 
-Anayasa Madde 13 - Temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir.
+Anayasa Madde 13 - Temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasa'nın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir.
 
 Bu maddeye göre temel hak ve özgürlüklerin sınırlanması rejimine ilişkin temel kurallar neler? Yani bir temel hak ve özgürlük nasıl sınırlanabilir?
 
@@ -395,7 +395,7 @@ An. m. 104/17'ye göre diyebiliyoruz ki sosyal haklar ve ödevler CBK ile düzen
 
 Dolayısıyla bu da bir münhasır kanun alanı olduğu için sosyal ve ekonomik haklar da CBK ile sınırlanamaz. Düzenlenebilir ama sınırlanamaz. Bunun anlamı da CBK ile bu hakları geliştirici, zenginleştirici daha fazla kullanımını sağlayıcı türden şeyler yapılabileceği.
 
-Bütün temel hak ve özgürlükler açısından CBK sınırlayıcı bir işleve sahip değildir. Dolayısıyla CBK ile kolluk yetkisi öngörülmesi pek de mümkün görünmüyor. Anayasaya göre mutlaka kanunla yapılması gerekiyor. Ama kolluk faaliyetini düzenleyen yasalara baktığımızda bunun her zaman bu kadar net bir biçimde sağlanamadığını da görüyoruz.
+Bütün temel hak ve özgürlükler açısından CBK sınırlayıcı bir işleve sahip değildir. Dolayısıyla CBK ile kolluk yetkisi öngörülmesi pek de mümkün görünmüyor. Anayasa'ya göre mutlaka kanunla yapılması gerekiyor. Ama kolluk faaliyetini düzenleyen yasalara baktığımızda bunun her zaman bu kadar net bir biçimde sağlanamadığını da görüyoruz.
 
 ↳ Örnek olarak İl İdaresi Kanunu'nu inceleyelim.
 
@@ -413,9 +413,9 @@ Bunların neler olduğu belli değil. Hangi durumda hangi tedbirin alınacağı 
 
 — Temel hak ve özgürlükler sınırlanırken bir kanuna dayanılmalı dedik.
 
-Diğer bir sınırlama koşulu da Anayasada öngörülen sınırlama nedenlerinden biri geçerli olarak bunun yapılmasıdır.
+Diğer bir sınırlama koşulu da Anayasa'da öngörülen sınırlama nedenlerinden biri geçerli olarak bunun yapılmasıdır.
 
-Yani kolluk yetkisi kapsamında bir temel hak ve özgürlüğün sınırlanabilmesi için Anayasanın o temel hak ve özgürlüğün kamu düzeni mülahazasıyla ya da kamu düzeninin unsurlarından biri ya da birkaçına dayanılarak sınırlanabileceğini söylüyor olması lazım.
+Yani kolluk yetkisi kapsamında bir temel hak ve özgürlüğün sınırlanabilmesi için Anayasa'nın o temel hak ve özgürlüğün kamu düzeni mülahazasıyla ya da kamu düzeninin unsurlarından biri ya da birkaçına dayanılarak sınırlanabileceğini söylüyor olması lazım.
 
 .. PDF sayfa 137 (Not s. 143)
 
@@ -513,7 +513,7 @@ Aslında 17. maddede sayılan belli bir toplantının ertelenmesi ve yasaklanmas
 
 → Şimdi olağanüstü hal konusuna değineceğiz.
 
-\• Olağanüstü hal Anayasanın 119. maddesinde düzenleniyor. Şuan 2017 Anayasa değişikliği sonrasındaki ilk OHAL'i yaşıyoruz.
+\• Olağanüstü hal Anayasa'nın 119. maddesinde düzenleniyor. Şuan 2017 Anayasa değişikliği sonrasındaki ilk OHAL'i yaşıyoruz.
 
 .. PDF sayfa 141 (Not s. 147)
 
@@ -549,7 +549,7 @@ OHAL Cumhurbaşkanlığı Kararnameleri 2017 değişikliği öncesinde OHAL kanu
 
 Olağan dönemlerdeki CBK ile KHK'ların hukuki rejimleri birbirine o kadar benzemiyor. Ama OHAL'de çıkarılan CBK ile KHK birbirine çok benzer rejimler. O yüzden bunları birbirine benzeterek bahsetmek çok yanlış değil.
 
-Mevcut düzende OHAL'de Cumhurbaşkanı'na kararname çıkarma yetkisi tanınmış. Anayasanın bunu 119. maddesinde düzenlediğini söylemiştik.
+Mevcut düzende OHAL'de Cumhurbaşkanı'na kararname çıkarma yetkisi tanınmış. Anayasa'nın bunu 119. maddesinde düzenlediğini söylemiştik.
 
 Madde 119/6 - Olağanüstü hallerde Cumhurbaşkanı, olağanüstü halin gerekli kıldığı konularda, 104. maddenin onyedinci fıkrasının ikinci cümlesinde belirtilen sınırlamalara tabi olmaksızın Cumhurbaşkanlığı kararnamesi çıkarabilir. Kanun hükmündeki bu kararnameler Resmi Gazetede yayımlanır, aynı gün Meclis onayına sunulur.
 
@@ -559,13 +559,13 @@ Madde 119/6 - Olağanüstü hallerde Cumhurbaşkanı, olağanüstü halin gerekl
 
 Buna tabi olmaksızın Cumhurbaşkanı OHAL'in gerekli kıldığı konularda OHAL Kararnamesi çıkarabiliyor.
 
-Anayasa bu kararnamelerin kanun hükmünde olduğunu söylüyor. Biliyoruz ki olağan dönemde CBK'lar kanun hükmünde değil. Ama OHAL CBK'ları kanun hükmünde ve temel hak ve özgürlükleri düzenleme yasağına tabi değil. Yine eski OHAL KHK'leri için de geçerli olan bir özellik de OHAL'de çıkarılan CBK'lara karşı Anayasaya aykırılık gerekçesiyle Anayasa Mahkemesine gidilemiyor olmasıdır.
+Anayasa bu kararnamelerin kanun hükmünde olduğunu söylüyor. Biliyoruz ki olağan dönemde CBK'lar kanun hükmünde değil. Ama OHAL CBK'ları kanun hükmünde ve temel hak ve özgürlükleri düzenleme yasağına tabi değil. Yine eski OHAL KHK'leri için de geçerli olan bir özellik de OHAL'de çıkarılan CBK'lara karşı Anayasa'ya aykırılık gerekçesiyle Anayasa Mahkemesine gidilemiyor olmasıdır.
 
 .. PDF sayfa 143 (Not s. 149)
 
 OHAL Kanununun anayasaya aykırılığını ileri sürebiliyoruz ama OHAL'de çıkarılan CBK'ların anayasaya aykırılığını ileri süremiyoruz.
 
-▽! Daha önce böyle bir konu gündeme gelmedi. Çünkü şuan ilk defa yaşıyoruz bu durumu. Daha önce OHAL CBK'sı çıkmadı.
+▽! Daha önce böyle bir konu gündeme gelmedi. Çünkü şu an ilk defa yaşıyoruz bu durumu. Daha önce OHAL CBK'sı çıkmadı.
 
 Burada önemli bir fark OHAL KHK'ları Resmi Gazetede yayımlandığı gün Meclis onayına sunuluyordu ama Mecliste görüşülmesi için bir süre yoktu. Hiç görüşülmeden de kalabiliyordu. Yani Meclise sunulması yetiyordu. Yeni anayasal düzenleme OHAL'de çıkarılan CBK'ların aynı gün Meclise sunulacağını ve Meclisin bunları görüşüp karara bağlayacağını söyledikten sonra şayet Meclis bunları üç ay içerisinde görüşmezse kararnamenin kendiliğinden yürürlükten kalkacağını söylüyor.
 
@@ -573,9 +573,9 @@ Dolayısıyla depremde çıkarılan bu kararnameler açısından konuşursak muh
 
 → Peki bir OHAL düzeninde temel hak ve özgürlüklerin sınırlanmasında nasıl bir şeyle karşılaşıyoruz?
 
-↳ Bunu Anayasanın 15. maddesi düzenliyor. 13. maddede olağan döneme ilişkin kurallar var. 15. maddede ise olağanüstü hallerde bunun nasıl olacağını söylüyor.
+↳ Bunu Anayasa'nın 15. maddesi düzenliyor. 13. maddede olağan döneme ilişkin kurallar var. 15. maddede ise olağanüstü hallerde bunun nasıl olacağını söylüyor.
 
-⇒ An. m. 15 - Savaş, seferberlik veya olağanüstü hallerde, milletlerarası hukuktan doğan yükümlülükler ihlal edilmemek kaydıyla, durumun gerektirdiği ölçüde temel hak ve hürriyetlerin kullanılması kısmen veya tamamen durdurulabilir veya bunlar için Anayasada öngörülen güvencelere aykırı tedbirler alınabilir.
+⇒ An. m. 15 - Savaş, seferberlik veya olağanüstü hallerde, milletlerarası hukuktan doğan yükümlülükler ihlal edilmemek kaydıyla, durumun gerektirdiği ölçüde temel hak ve hürriyetlerin kullanılması kısmen veya tamamen durdurulabilir veya bunlar için Anayasa'da öngörülen güvencelere aykırı tedbirler alınabilir.
 
 Birinci fıkrada belirlenen durumlarda da savaş hukukuna uygun fiiller sonucu meydana gelen ölümler dışında, kişinin yaşama hakkına, maddi ve manevi varlığının bütünlüğüne dokunulamaz; kimse din, vicdan, düşünce ve kanaatlerini açıklamaya zorlanamaz ve bunlardan dolayı suçlanamaz; suç ve cezalar geçmişe yürütülemez; suçluluğu mahkeme kararı ile saptanıncaya kadar kimse suçlu sayılamaz.
 
@@ -604,3 +604,40 @@ Yani idare kamu düzenini sağlama, bozulmasını önleme anlamındaki kolluk fa
 Ama ister istemez kamu güvenliğini sağlamaya dönük kolluk faaliyeti belli bir minimum standartı sağlamalı. Ancak maksimum bir güvenlik, herkese arzu ettiği bir güvenlik sağlama şansı yok.
 
 Bireyler kamu güvenliğinin o minimum standartına rağmen daha fazla koruma istiyorlarsa bunu karşılamalarına dönük bir durumdur özel güvenlik.
+
+.. admonition:: Karşılaştırma Tablosu — Kamu Hizmeti Yürütülme Usulleri ve İdari / Adli Kolluk
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 22 39 39
+
+      * - Ölçüt (Kamu Hizmeti)
+        - Emanet / İdari Yürütme
+        - İmtiyaz / Özel Kişiye Gördürülme
+      * - Yürüten Suje
+        - Kamu tüzel kişisi kendi araç ve personeliyle doğrudan yürütür.
+        - Özel hukuk kişisi kâr-zarar ve riski üstlenerek (imtiyaz sözleşmesiyle) yürütür.
+      * - Denetim ve Rejim
+        - Doğrudan idari hiyerarşi ve kamu hukuku kuralları geçerlidir.
+        - İdari sözleşme hükümleri, Danıştay incelemesi (An. m. 155) ve idarenin tek yanlı denetim/yaptırım yetkisi uygulanır.
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 22 39 39
+
+      * - Ölçüt (Kolluk Türü)
+        - İdari Kolluk
+        - Adli Kolluk
+      * - Amacı
+        - **Önleyicidir**; kamu düzenini (güvenlik, dirlik-esenlik, genel sağlık, genel ahlak) bozulmadan korur.
+        - **Bastırıcıdır**; işlenmiş bir suçun failini ve delillerini tespit eder.
+      * - Bağlı Olduğu Makam & Yargı
+        - İdari makamlara (Cumhurbaşkanı, İçişleri Bakanı, Vali, Kaymakam, Belediye) bağlıdır; uyuşmazlıklar **idari yargıda** görülür.
+        - Cumhuriyet savcısının emrinde hareket eder; uyuşmazlıklar **adli yargıda** görülür.
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   - **Kamu Düzeni Unsurları:** Güvenlik, dirlik ve esenlik (huzur-sükûn), genel sağlık ve genel ahlak kolluk faaliyetinin klasik konusunu oluşturur.
+   - **Kolluk Yetkisinin Sınırları:** An. m. 13 uyarınca temel haklara yönelik kolluk sınırlamaları kanunla yapılmalı, ölçülülük ilkesine ve hakkın özüne uygun olmalıdır.
+   - **Kolluk Usulleri:** Yasaklama, izin/ruhsat usulü, bildirim usulü ve zor kullanma (ölçülü olmak şartıyla).
+   - **Olağanüstü Hal (OHAL) Kolluğu:** An. m. 119 ve An. m. 15 kapsamında olağanüstü hal ilanı, OHAL CBK'ları ve çekirdek hakların korunması esasları uygulanır.

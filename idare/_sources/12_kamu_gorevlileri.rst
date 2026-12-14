@@ -23,7 +23,7 @@ Bu konuda öncelikle bir ayrım yapmak lazım. Hatta burada üçlü ayrımlar da
 
 Buna karşılık bir öğretim görevlisi dar anlamda kamu görevlisidir. Çünkü bir kadro ilişkisi içerisinde, statüter bir ilişki içerisinde idare hukuku kurallarına tabi olarak kamu kesiminde görev yapıyor.
 
-→ Biz tabi ki dar anlamda kamu görevlisinden yani idare hukuku kurallarına tabi olan kamu görevlisinden söz edeceğiz. Bunun özelliklerinden bahsedeceğiz.
+→ Biz tabii ki dar anlamda kamu görevlisinden yani idare hukuku kurallarına tabi olan kamu görevlisinden söz edeceğiz. Bunun özelliklerinden bahsedeceğiz.
 
 Burada genellikle kullandığımız bir araç anayasanın 128. maddesidir.
 
@@ -109,7 +109,7 @@ Bu sınıflar içerisinde görevlerini yerine getirirler.
 
 .. PDF sayfa 190 (Not s. 196)
 
-En geniş kamu görevlisi sınıfı tabi ki devlet memurları dediğimiz kategoridir ve Devlet Memurları Kanunu esas itibariyle devlet memurlarının hukuki rejimini düzenler.
+En geniş kamu görevlisi sınıfı tabii ki devlet memurları dediğimiz kategoridir ve Devlet Memurları Kanunu esas itibariyle devlet memurlarının hukuki rejimini düzenler.
 
 Dikkat edersek anayasada "diğer kamu görevlileri" sözü geçiyor. Buradaki diğer kamu görevlisi idare hukuku dışında geniş anlamda kamu görevlisi falan değil.
 
@@ -119,7 +119,7 @@ Söylediğimiz gibi memurlar Devlet Memurları Kanunu'nda düzenlenmiş. Diğer 
 
 ↳ Buna örnek olarak hakimler ve savcılar, silahlı kuvvetler personeli, üniversite öğretim elemanları verilebilir.
 
-Anayasanın 129. maddesinde devlet memurları ve diğer kamu görevlilerine ilişkin genel birtakım hükümler var. Bunların bir kısmından söz etmiştik. Mesela kamu görevlilerinden savunma alınmadan disiplin cezası verilemeyeceği.
+Anayasa'nın 129. maddesinde devlet memurları ve diğer kamu görevlilerine ilişkin genel birtakım hükümler var. Bunların bir kısmından söz etmiştik. Mesela kamu görevlilerinden savunma alınmadan disiplin cezası verilemeyeceği.
 
 Ama orada yer alan ve bahsetmemiz gereken bir şey daha var.
 
@@ -169,7 +169,7 @@ Yani kendisine bir kariyer oluşturabilme hakkını ifade ediyor. Ayrıca da kam
 
 \• Liyakat ilkesi bütün kamu görevlileri için geçerli olan bir ilkedir. Devlet Memurları Kanunu'nda şöyle ifade edilmiş:
 
-\- Devlet kamu hizmetleri görevlerine girmeyi, sınıflar içinde ilerleme ve yükselmeği, görevin sona erdirilmesini liyakat sistemine dayandırmak ve bu sistemin eşit imkanlarla uygulanmasında Devlet Memurlarını güvenliğe sahip kılmaktır.
+\- Devlet kamu hizmetleri görevlerine girmeyi, sınıflar içinde ilerleme ve yükselmeyi, görevin sona erdirilmesini liyakat sistemine dayandırmak ve bu sistemin eşit imkanlarla uygulanmasında Devlet Memurlarını güvenliğe sahip kılmaktır.
 
 Liyakattan kastımız layık olmadır. Yani o görevin gerektirdiği niteliklere sahip olmaktır.
 
@@ -178,3 +178,10 @@ Liyakat ilkesi hem kamu hizmetine girmeyi hem de ilerlemeyi, yükselmeyi ve gör
 \- Anayasa'nın 70. maddesinde de bunun bir yansımasını görebiliriz.
 
 An. md. 70 - Her Türk, kamu hizmetlerine girme hakkına sahiptir. Hizmete alınmada, görevin gerektirdiği niteliklerden başka hiçbir ayrım gözetilemez.
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   - **Dar Anlamda Kamu Görevlisi (An. m. 128/1):** Devletin, KİT'lerin ve diğer kamu tüzel kişilerinin genel idare esaslarına göre yürütmekle yükümlü oldukları kamu hizmetlerinin gerektirdiği asli ve sürekli görevleri ifa eden memurlar ve diğer kamu görevlileridir.
+   - **DMK İstihdam Türleri (657 s. K. m. 4):** Memurlar (4/A), sözleşmeli personel (4/B) ve işçiler (4/D) şeklinde temel ayrımlar yapılmıştır.
+   - **Memurluğun Temel İlkeleri:** Sınıflandırma, kariyer (hizmet içinde ilerleme ve yükselme) ve liyakat (ehliyet ve yarışma esaslı seçim) ilkeleridir.
+   - **Ödevler, Haklar ve Disiplin (An. m. 129):** Anayasa'ya ve kanunlara sadakat, tarafsızlık ve mal bildirimi ödevleri; güvenlik, izin, sendika ve sosyal haklar; disiplin cezalarında ise savunma hakkı ve yargı denetimi esastır.

@@ -84,6 +84,58 @@ pre {
   margin: 0.9em 0;
 }
 
+/* Study-aid Admonition Boxes */
+div.admonition {
+  background-color: #F4FBF2;
+  border: 1px solid #C8E6C0;
+  border-left: 4px solid #22B106;
+  padding: 0.75em 0.9em;
+  margin: 1.1em 0;
+}
+
+div.admonition p.admonition-title {
+  font-family: "Carlito", "DejaVu Sans", sans-serif;
+  font-size: 1em;
+  font-weight: 700;
+  color: #166D04;
+  margin: 0 0 0.5em 0;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid #C8E6C0;
+  text-align: left;
+}
+
+div.admonition ul {
+  margin: 0.3em 0 0.2em 0;
+  padding-left: 1.3em;
+}
+
+div.admonition li {
+  margin-bottom: 0.35em;
+  text-align: left;
+}
+
+div.admonition table.docutils {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88em;
+  margin: 0.5em 0;
+}
+
+div.admonition table.docutils th,
+div.admonition table.docutils td {
+  border: 1px solid #C8E6C0;
+  padding: 0.35em 0.5em;
+  text-align: left;
+  vertical-align: top;
+}
+
+div.admonition table.docutils thead th {
+  background-color: #E5F5E0;
+  color: #166D04;
+  font-family: "Carlito", "DejaVu Sans", sans-serif;
+  font-weight: 700;
+}
+
 /* Hide Sphinx footer noise on e-readers */
 div.footer {
   font-size: 0.75em;

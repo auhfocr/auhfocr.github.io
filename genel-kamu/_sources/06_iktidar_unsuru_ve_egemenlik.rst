@@ -24,7 +24,7 @@ Devletin iktidar unsuru diye anlatacağım. Egemenlik devlet iktidarının nitel
 İktidar Unsuru:
 ---------------
 
-Topluluklar bir arada yaşıyor. Hem bu topluluklar arasında hem de tabi ki bireyler arasında düzeni sağlayacak bir üstün otoriteye ihtiyaç var ya da olduğunu söyleyebilirim. O zaman bu toplumun çoğulcu yapısı üzerinde bunların hepsini kendi iktidarına tabi tutan bir üst otoriteye ihtiyaç var. İşte biz bugün bunun çaresi olarak devleti kurmuşuz. Devlete bu üstün iktidarı tanımışız ve size vereceğim notlarda çoğulcu yapı üzerinde devletin üstün iktidarı devletin kurumsal olma özelliği olarak ifade ediyoruz.
+Topluluklar bir arada yaşıyor. Hem bu topluluklar arasında hem de tabii ki bireyler arasında düzeni sağlayacak bir üstün otoriteye ihtiyaç var ya da olduğunu söyleyebilirim. O zaman bu toplumun çoğulcu yapısı üzerinde bunların hepsini kendi iktidarına tabi tutan bir üst otoriteye ihtiyaç var. İşte biz bugün bunun çaresi olarak devleti kurmuşuz. Devlete bu üstün iktidarı tanımışız ve size vereceğim notlarda çoğulcu yapı üzerinde devletin üstün iktidarı devletin kurumsal olma özelliği olarak ifade ediyoruz.
 
 (Hocamızın notlarını Cengiz Abiden alabilirsiniz.)
 
@@ -36,7 +36,7 @@ Devlet iktidarının gerekliliğini o zaman toplum içerisinde düzeni sağlamas
 
 ↳ İşte o zaman o kadar değil diyorsak siyasal iktidarın ya da egemenliğin sınırlandırılması kavramıyla karşı karşıya kalacağız. İşte Kamu Hukukunun son 300 yıldır en büyük meselesi de budur. Siyasal iktidarın sınırlandırılması. Mesela bunu İdare Hukuku dersinde alıyorsunuz. İdari yargıya en fazla ihtiyaç olmasının tek nedeni idarenin yargısal denetiminin mümkün kılmak konusunda bir tercih de bulunmak.
 
-∝ Mesela Anayasa Yargısında. Anayasa Mahkemesinde bireysel başvuru neden vardır? Çünkü Anayasa Yargısının asıl nedeni kanunların anayasaya aykırılığını denetlemek. Demek ki yasama organı zaman zaman yetkisini aşabiliyor. Anayasaya aykırı kanunlar kabul edilebiliyor veya bizim anayasamız açısından düşünün. Anayasa Mahkemesinin denetimi açısından başka işlemler de var CB kararnameleri veya TBMM iç tüzükleri. Bunlarda Anayasa Mahkemesi denetimine tabii. Demek ki yasama veya yürütme organı zaman zaman anayasaya aykırı işler yapabilir. Anayasaya aykırı iş yapması yetkisini aşması anlamına gelir. Zaten yasama, yürütme, yargı diye ayrı ayrı bahsetmemiz bile kuvvetler ayrılığı dediğimiz ilkeyi karşımıza çıkarıyor. Bunda da yine verdiğimiz siyasal iktidarın sınırlandırılması. İnsan Hakları bireylerle ilgili iktidara bir sınır getirir.
+∝ Mesela Anayasa Yargısında. Anayasa Mahkemesi'nde bireysel başvuru neden vardır? Çünkü Anayasa Yargısının asıl nedeni kanunların anayasaya aykırılığını denetlemek. Demek ki yasama organı zaman zaman yetkisini aşabiliyor. Anayasaya aykırı kanunlar kabul edilebiliyor veya bizim anayasamız açısından düşünün. Anayasa Mahkemesi'nin denetimi açısından başka işlemler de var CB kararnameleri veya TBMM iç tüzükleri. Bunlarda Anayasa Mahkemesi denetimine tabii. Demek ki yasama veya yürütme organı zaman zaman anayasaya aykırı işler yapabilir. Anayasaya aykırı iş yapması yetkisini aşması anlamına gelir. Zaten yasama, yürütme, yargı diye ayrı ayrı bahsetmemiz bile kuvvetler ayrılığı dediğimiz ilkeyi karşımıza çıkarıyor. Bunda da yine verdiğimiz siyasal iktidarın sınırlandırılması. İnsan Hakları bireylerle ilgili iktidara bir sınır getirir.
 
 ∝ Mesela 1789 Fransız Bildirgesinde direnme hakkından bahsediyor. Baskıya veya zulme karşı direnme hakkı. Demek ki iktidarın her istediğini yapamayacağını ve eğer ki yetkini arttırırsan ona karşı kullanılabilecek birtakım yollar olduğunu ileri sürer.
 
@@ -97,7 +97,7 @@ Egemenlik saf bir kurgu değildir hukuki bir kavramdır. Yani bir filozofun çı
 
 Egemenliğin klasik anlamıyla ortaya çıkışı 16. yy. Bu yüzyılın Avrupa açısından özelliği artık feodalitelerin büyük oranda ortadan kalkması ve kralların ülkelerin tamamı üzerinde güç sahibi olmaya başlamasıyla.
 
-Tabi ki bu birtakım bilimsel eserlere de yansımaya başlayacaktır. Hemen karşımıza iki tane düşünür çıkıyor: Birisi ilk defa ileri süren Jean Bodin. Diğeri de egemenlik kavramını anlatmak gibi bir derdi olmayan ama aslında egemenliği anlatmış olan Thomas Hobbes.
+Tabii ki bu birtakım bilimsel eserlere de yansımaya başlayacaktır. Hemen karşımıza iki tane düşünür çıkıyor: Birisi ilk defa ileri süren Jean Bodin. Diğeri de egemenlik kavramını anlatmak gibi bir derdi olmayan ama aslında egemenliği anlatmış olan Thomas Hobbes.
 
 Jean Bodin 1576 yılında Devletin 6 Kitabı'nı yazıyor. Egemenlik kavramından bahsediyor ve devleti tanımlarken onun içerisine egemen kavramını koyuyor. Amacı egemenliği bulmak değildi. O dönemde Fransa'da güncel bir siyasi tartışma var ve aslında o siyasi tartışmaya bir yanıt olarak kendi görüşünü ortaya koymak üzere ve onun bu söyledikleri çok tutuluyor ve arkasından adeta bir genel devlet kuramı haline dönüştürülüyor.
 
@@ -139,7 +139,7 @@ Dördüncü özellik egemenliğin bölünemezliği. Diyor ki egemenlik mademki m
 
 Şunu söylüyor son olarak da elbette ki kralın yaptığı anlaşmalar da onun iktidarını sınırlandırır. Çünkü bu herkesi sınırlandırır. Peki kral tanrısal yasalara, doğal yasalara, ahlak ilkelerine aykırı davranırsa yönetilenlerin direnme hakkı olabilir mi?
 
-↳ Ona da hayır diyor. Sonuç olarak kağıt üzerinde birtakım sınırları vardır ama onların gerçek hayatta geçerli olma ihtimali yoktur dediğimiz bir durum. Tabi ki şunu söyleyemez: Krallığın hiçbir kuralı olmaksızın her istediklerini yapmaları mümkündür diyemez. Ama söyledikleri aslında bunu mümkün kılıyor. Yani aslında egemenin hiçbir sınırı yok noktasına getirmiş oluyor Bodin.
+↳ Ona da hayır diyor. Sonuç olarak kağıt üzerinde birtakım sınırları vardır ama onların gerçek hayatta geçerli olma ihtimali yoktur dediğimiz bir durum. Tabii ki şunu söyleyemez: Krallığın hiçbir kuralı olmaksızın her istediklerini yapmaları mümkündür diyemez. Ama söyledikleri aslında bunu mümkün kılıyor. Yani aslında egemenin hiçbir sınırı yok noktasına getirmiş oluyor Bodin.
 
 .. PDF sayfa 108 (Not s. 108)
 
@@ -147,7 +147,7 @@ Bir diğer düşünürümüz Thomas Hobbes. Hobbes aslında doğru bir kuramın 
 
 ↳ Çok güçlü, sınırsız bir iktidara sahip olursak eğer o da bu güce dayanarak bizim güvenliğimizi sağlar. Peki bu güvenliği sağlamasının karşılığı olarak biz ona ne vereceğiz? Ona sınırsız bir vereceğiz ki o güçle bizi korusun. Şimdi bunu nasıl yapacak?
 
-↳ Birçok hukukçu aynı zamanda toplum sözleşmecisi öyle bir senaryo oluşturması lazım ki sonuçta insanlar çok güçlü sınırsız bir iktidara ihtiyacımız var desinler. Bunun içinde şunu yapması lazım: Devletten önceki durumu tam bir korkunç ortam olması lazım ki insanlar bundan kurtulup devlete kavuşmak istesinler. Ama o kadar kavuşmak istesinler ki yeter ki devlet olsun biz devletten hiçbir şey istemiyoruz sadece bizim güvenliğimizi sağlamaları yeterli. Bodin ne istiyor egemen, mutlak, sınırsız bir güç istiyor. O zaman tabiat halinin çok kötü bir ortam olması lazım ki insanlar bundan vazgeçip devlete kavuşsun. Zaten onu yapıyor ve şunu söylüyor: Eğer ortada bizim ilişkimizi düzenleyen üst otorite yoksa aramızdaki ilişkileri biz kendi aramızda çözeceğiz. Bodin'e göre insan güvenilmezdir. Dolayısıyla tabiat hali vahşidir, kötüdür o zaman tabi ki bu insanlar bundan kurtulmak isteyecek güvenlik ihtiyacı had safhada bunu tek başına karşılaması mümkün değil. Diyor ki insanlar bir araya gelerek kendi iradeleriyle devleti oluştururlar ve güvenliklerini sağlaması koşuluyla bütün yetkileri devlete devreder. Bu durumda karşımıza ne çıktı?
+↳ Birçok hukukçu aynı zamanda toplum sözleşmecisi öyle bir senaryo oluşturması lazım ki sonuçta insanlar çok güçlü sınırsız bir iktidara ihtiyacımız var desinler. Bunun içinde şunu yapması lazım: Devletten önceki durumu tam bir korkunç ortam olması lazım ki insanlar bundan kurtulup devlete kavuşmak istesinler. Ama o kadar kavuşmak istesinler ki yeter ki devlet olsun biz devletten hiçbir şey istemiyoruz sadece bizim güvenliğimizi sağlamaları yeterli. Bodin ne istiyor egemen, mutlak, sınırsız bir güç istiyor. O zaman tabiat halinin çok kötü bir ortam olması lazım ki insanlar bundan vazgeçip devlete kavuşsun. Zaten onu yapıyor ve şunu söylüyor: Eğer ortada bizim ilişkimizi düzenleyen üst otorite yoksa aramızdaki ilişkileri biz kendi aramızda çözeceğiz. Bodin'e göre insan güvenilmezdir. Dolayısıyla tabiat hali vahşidir, kötüdür o zaman tabii ki bu insanlar bundan kurtulmak isteyecek güvenlik ihtiyacı had safhada bunu tek başına karşılaması mümkün değil. Diyor ki insanlar bir araya gelerek kendi iradeleriyle devleti oluştururlar ve güvenliklerini sağlaması koşuluyla bütün yetkileri devlete devreder. Bu durumda karşımıza ne çıktı?
 
 ↳ Bireylerden aldığı o güçle yetkiyle muazzam bir güce erişen Leviathan (Thomas Hobbes'un kitabı) çıktı. Leviathan mutlak, sınırsız, kimseye hesap verilmesi düşünülmeyen bir yaratık olarak tarif edildi. Thomas Hobbes bunu ölümlü tanrı olarak nitelendirmiş. Ölümlü olduğu için tanrı olamaz ama ölümlü tanrı benzetmesi şunu ifade etmiş olmalı: Nasıl ki tanrı istediğini yaratır, istediğini ortadan kaldırır ve bundan dolayı kimseye hesap vermez.
 
@@ -273,4 +273,11 @@ SINAVA YÖNELİK
 
 Bülent Hoca buraya kadar sorumlu olduğumuzu, klasik bir sınav yapmayacağını, doğru/yanlış veya çoktan seçmeli bir sınav hazırlayacağını söyledi.
 
-Betacıdan Not : Arkadaşlar Bülent Hocanın dersini elimden geldiğince aktarmaya çalıştım. Notlarda bir eksiklik veya yanlışlık olmuşsa kusuruma bakmayın. Sınavlarda Herkese Başarılar :)
+Betacıdan Not: Arkadaşlar Bülent Hocanın dersini elimden geldiğince aktarmaya çalıştım. Notlarda bir eksiklik veya yanlışlık olmuşsa kusuruma bakmayın. Sınavlarda Herkese Başarılar :)
+
+.. admonition:: Editör Özeti — Anahtar Kavramlar
+
+   * **İktidar Unsuru:** Devleti diğer topluluklardan ayıran kurucu unsur, ülke ve insan topluluğu üzerinde hukuk yaratabilen ve uygulayabilen üstün iktidar örgütlenmesidir.
+   * **Egemenliğin İki Yüzü:** *İç egemenlik* (ülke içinde en üstün ve tek meşru otorite olma) ve *dış egemenlik* (uluslararası alanda başka bir devlete tabi olmama, bağımsızlık ve eşitlik).
+   * **Egemenlik Kuramının Gelişimi:** Jean Bodin'in mutlak, bölünmez ve sürekli egemenlik tanımı; mutlak monarşilerden *ulusal egemenlik* (temsili) ve *halk egemenliği* (doğrudan/katılımcı) anlayışlarına geçiş.
+   * **Anahtar Kavramlar ve Düşünürler:** Jean Bodin (*Devletin Altı Kitabı*), *iç–dış egemenlik*, *kurucu iktidar–kurulu iktidar*, *ulusal egemenlik*, *halk egemenliği*, anayasa yargısı.

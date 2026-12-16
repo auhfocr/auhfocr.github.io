@@ -1,0 +1,147 @@
+/* ==========================================================================
+   AÜHF 1925 — EPUB3 Stylesheet
+   Clean, e-reader friendly (respects Kindle/Kobo/Apple Books font & dark mode)
+   ========================================================================== */
+
+body {
+  font-family: "Caladea", Georgia, "Liberation Serif", serif;
+  line-height: 1.65;
+  margin: 0 4%;
+  text-rendering: optimizeLegibility;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 0.85em;
+  text-align: justify;
+  text-indent: 0;
+}
+
+/* Chapter & Section headings in AÜHF Blue */
+h1, h2, h3, h4 {
+  font-family: "Carlito", "DejaVu Sans", sans-serif;
+  color: #0057A3;
+  page-break-after: avoid;
+  break-after: avoid;
+  text-align: left;
+}
+
+h1 {
+  font-size: 1.65em;
+  font-weight: 700;
+  margin-top: 0.4em;
+  margin-bottom: 0.9em;
+  padding: 0.55em 0.7em;
+  background-color: #F0F7FF;
+  border-top: 3px solid #D61F0B;
+  border-left: 5px solid #0090FF;
+}
+
+h2 {
+  font-size: 1.3em;
+  font-weight: 700;
+  margin-top: 1.5em;
+  margin-bottom: 0.6em;
+  padding-bottom: 0.2em;
+  border-bottom: 1px solid #C7DFF5;
+}
+
+h3 {
+  font-size: 1.12em;
+  font-weight: 700;
+  margin-top: 1.2em;
+  margin-bottom: 0.45em;
+}
+
+/* Weekly header rubric */
+p.rubric {
+  font-family: "Carlito", "DejaVu Sans", sans-serif;
+  font-size: 0.88em;
+  font-weight: 700;
+  color: #0057A3;
+  background-color: #F0F7FF;
+  border-left: 4px solid #D61F0B;
+  padding: 0.4em 0.7em;
+  margin-bottom: 1.1em;
+  text-align: left;
+}
+
+a {
+  color: #0057A3;
+  text-decoration: none;
+}
+
+/* Code / Schema blocks (e.g., Page 478 Suç Yolu Şeması) */
+pre {
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 0.85em;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  background-color: #F0F7FF;
+  border: 1px solid #C7DFF5;
+  border-left: 4px solid #22B106;
+  padding: 0.65em 0.8em;
+  margin: 0.9em 0;
+}
+
+/* Study-aid Admonition Boxes */
+div.admonition {
+  background-color: #F4FBF2;
+  border: 1px solid #C8E6C0;
+  border-left: 4px solid #22B106;
+  padding: 0.75em 0.9em;
+  margin: 1.1em 0;
+}
+
+div.admonition p.admonition-title {
+  font-family: "Carlito", "DejaVu Sans", sans-serif;
+  font-size: 1em;
+  font-weight: 700;
+  color: #166D04;
+  margin: 0 0 0.5em 0;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid #C8E6C0;
+  text-align: left;
+}
+
+div.admonition ul {
+  margin: 0.3em 0 0.2em 0;
+  padding-left: 1.3em;
+}
+
+div.admonition li {
+  margin-bottom: 0.35em;
+  text-align: left;
+}
+
+div.admonition table.docutils {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88em;
+  margin: 0.5em 0;
+}
+
+div.admonition table.docutils th,
+div.admonition table.docutils td {
+  border: 1px solid #C8E6C0;
+  padding: 0.35em 0.5em;
+  text-align: left;
+  vertical-align: top;
+}
+
+div.admonition table.docutils thead th {
+  background-color: #E5F5E0;
+  color: #166D04;
+  font-family: "Carlito", "DejaVu Sans", sans-serif;
+  font-weight: 700;
+}
+
+/* Hide Sphinx footer noise on e-readers */
+div.footer {
+  font-size: 0.75em;
+  color: #52606D;
+  border-top: 1px solid #C7DFF5;
+  margin-top: 2em;
+  padding-top: 0.5em;
+  text-align: center;
+}

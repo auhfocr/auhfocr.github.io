@@ -2,7 +2,7 @@
 
 > **Ders:** Ankara Üniversitesi Hukuk Fakültesi (AÜHF 1925) — Ceza Hukuku Genel Hükümler (2/B, 1. ve 2. Dönem — Prof. Dr. Muharrem Özen & Ar. Gör. Eylem Baş, 2018–2019)\
 > **Kapsam:** 25 Bölüm Ders Notu (Toplam 515 Sayfa: 1. Dönem 1.–13. Hafta + 2. Dönem 1.–14. Hafta), 2019 Ara Sınavı (6 Gerçek Soru), 2018–2019 Güz Pratik Çalışması (6 Geçmiş Yıl Sınav Sorusu) ve 30 Olası Sınav Sorusu (*haksız tahrik hariç*)\
-> **İçerik:** Sınav DNA'sı & Puan Stratejisi • 1. ve 2. Dönem Yoğunlaştırılmış Ders Özeti • 10 Büyük Karşılaştırma Tablosu • 42 Gerekçeli Cevap Kutusu (12 Gerçek + 8 D1 Olası + 22 D2 Olası) • Kritik TCK/6706 SK Maddeleri Dizini • 25 Doğru/Yanlış Sınav Tuzağı\
+> **İçerik:** Sınav DNA'sı & Puan Stratejisi • 5 Öğrenme Tekniği (Feynman 30 sn Özeti, Akrostiş/Hafıza Kodları, Karar Ağaçları, Aktif Hatırlama, 7 Günlük Aralıklı Tekrar) • 1. ve 2. Dönem Yoğunlaştırılmış Ders Özeti • 10 Büyük Karşılaştırma Tablosu • 42 Gerekçeli Cevap Kutusu (12 Gerçek + 8 D1 Olası + 22 D2 Olası) • Kritik TCK/6706 SK Maddeleri Dizini • 25 Doğru/Yanlış Sınav Tuzağı\
 > **Biçimler:** Web / Yazdırılabilir A4 HTML • Tek Kaynak Markdown • EPUB3\
 > **Sorumluluk Notu:** Ham ders notlarındaki OCR, yazım ve konuşma dili sürçmeleri temizlenmiş; ders içi düzeltmeler ve İtalyan / Teknik Ceza Hukuku Okulu (Prof. Dr. Zeki Hafızoğulları & Prof. Dr. Muharrem Özen) sistematiği doğru haliyle yansıtılmıştır. Asıl kaynak [Tam Ders Notları](../../ceza/index.html) arşividir.
 
@@ -42,11 +42,65 @@ Ankara Üniversitesi Hukuk Fakültesi (AÜHF) 2/B şubesi 2018–2019 *Ceza Huku
 * **Ara Sınav Soru 5 (10 puan — TCK m. 109):** *“Kişiyi hürriyetinden yoksun kılma”* suçunun harekete göre tasnifi. *Cevap ekseni:* **Kesintisiz (mütemadi) suç** (iki şart + birden çok evlilik karşılaştırması) ve **serbest hareketli suç** (Not s. 195).
 * **Hoca tarafından ayrıca “sınavda çıkabilir” diye işaretlenen 1. dönem başlıkları:** *Örf ve âdetin kaynaklık değeri* (Not s. 15, 38), *5 Haziran 2005 tarihli öldürme / olmayan sonraki kanunu uygulama tuzağı* (Not s. 33–34), *Teknik Okulun Klasik ve Pozitivist Okullara eleştirileri* (Not s. 75), *siyasi suç tanımı ve* **Belçika şartı** (Not s. 94–96), *suçun kurucu vs. tali unsurları* (Not s. 172–173), *serbest/bağlı/seçimlik hareketli suçlar* (Not s. 181, 188) ve *ihmal suretiyle icrada m. 83/2-b* (Not s. 151–159).
 
+### Öğrenme Teknikleri Rehberi ve 7 Günlük Aralıklı Tekrar Çizelgesi
+
+Bu çalışma kağıdı, finalin **%20 1. Dönem / %80 2. Dönem** ağırlığını ve tek pratikte en fazla 1–2 odaklı kurum sorulması yapısını dikkate alarak 9 tematik modüle ayrılmıştır (*haksız tahrik sınav dışıdır*). Her modülün başındaki ve sonundaki öğrenme araçlarını aşağıdaki yöntemle kullanın:
+
+| Teknik | Nasıl Kullanılır? | Ceza Genel'de (%20 D1 / %80 D2) Neden İşe Yarar? |
+| :--- | :--- | :--- |
+| **1. Feynman Özeti (30 sn)** | Her modülün başındaki ipucu kutusunu kapatıp konuyu hukuk bilmeyen birine 3–4 cümlede anlatın. | İtalyan/Teknik ekolün kritik ayrımlarını (*beşeri nedensellik*, *isnat yeteneğinin fail niteliği olması*, *TCK m. 25/2 zorunluluk hali*) ezberden çıkarıp sezgiye oturtur. |
+| **2. Akrostiş / Hafıza Kodları** | Çok şartlı kurumları her modülün ikinci ipucu kutusundaki kısa harf kodlarıyla zihinde çağırın. | Klasik sınavda 6706 SK şartları, meşru savunma–zorunluluk farkları, zincirleme suç istisnaları veya teşebbüs unsurlarından tekini bile atlamayı önler. |
+| **3. Karar Ağaçları** | Olay okurken karar ağacı kutularındaki dalları yukarıdan aşağıya sırayla izleyin. | *TCK m. 11–12 vs. 6706 SK m. 22*, *gerçek vs. fikri içtima*, *hata vs. sapma* ve *teşebbüs vs. gönüllü vazgeçme* teşhisini hızlandırır. |
+| **4. Aktif Hatırlama** | Modül sonundaki 4 soruyu nota bakmadan yanıtlayıp kısa kontrol anahtarıyla karşılaştırın. | 2019 Ara Sınavındaki *“lehte kıyas”* ve *genişletici yorum–genişletici norm* karışıklığı gibi klasik puan tuzaklarını önceden kırar. |
+| **5. Aralıklı Tekrar** | Aşağıdaki 7 günlük çizelgeyle %20 D1 / %80 D2 dengesini koruyarak modül, tablo ve açılır cevap kutusu pratiklerini tekrar edin. | 515 sayfalık birikimi son gece ezberinden çıkarır; madde atıflarını ve ekol kırmızı çizgilerini kalıcı hafızaya taşır. |
+
+#### 7 Günlük Aralıklı Tekrar Çizelgesi
+
+| Gün | Ana Odak | Aktif Görev | Süre |
+| :--- | :--- | :--- | :--- |
+| **1. Gün** | Modül 1–2 (1. Dönem H1–6) + Tablo 1–2 | Kanunilik, kaynaklar ve *TCK m. 5, 7–14* karar ağacını kapatıp çiz; *5 Haziran 2005* tuzağını ve *5252 SK m. 9* bütün karşılaştırmasını kendi cümlelerinle anlat. | 90 dk |
+| **2. Gün** | Modül 3–4 (1. Dönem H7–13) + Tablo 3 + 8 D1 Olası Soru | İlk günü 10 dk hızlı tekrar et; *okullar*, *6706 SK m. 10–11–22*, *Belçika şartı*, *açık vs. eksik norm*, *yorum–kıyas* ve *beşeri nedensellik* çalış; **8 D1 Olası Soruyu** çöz. | 90 dk |
+| **3. Gün** | Modül 5–6 (2. Dönem K1–5) + Tablo 4–5 | 3 kurucu unsuru ve *isnat yeteneği* uyarısını yaz; dava/ceza zamanaşımı farkı ile *TCK m. 24–27* ve *m. 25/2 hukuka uygunluk nedeni* karar ağacını doğrula. | 100 dk |
+| **4. Gün** | Modül 7 (2. Dönem K6–7) + Tablo 6–7 + 7 D2 Olası Soru | İçtima altın kuralını (neticeli/neticesiz) ezberden yaz; *bileşik–zincirleme–fikri içtima*, *TCK m. 50–51–58–61* ve *HAGB* ayrımını çalış; ilk **7 D2 Olası Soruyu** çöz. | 100 dk |
+| **5. Gün** | Modül 8 (2. Dönem K8–9) + Tablo 8–9 + 8 D2 Olası Soru | Kast–olası kast–bilinçli taksir–basit taksir basamaklarını, *m. 87/4* açığını, *m. 30* hata türlerini ve çift neticeli *sapma* 4 ihtimalini çiz; sonraki **8 D2 Olası Soruyu** çöz. | 100 dk |
+| **6. Gün** | Modül 9 (2. Dönem K10) + Tablo 10 + 7 D2 Olası Soru | Teşebbüs, işlenemez/sözde suç, gönüllü vazgeçme ve *iştirak bağlılık kuralı (m. 40–41)* ağacını kapatıp çiz; kalan **7 D2 Olası Soruyu** çöz (toplam **30 Olası Soru** tamam). | 100 dk |
+| **7. Gün** | Tam Prova: 12 Gerçek Soru + 25 D/Y + TCK/6706 SK Dizini | **12 Gerçek Sınav Sorusunu** açılır cevap kutusuna bakmadan süre tutarak yaz; **25 Doğru/Yanlış** tuzağını çöz; eksik madde ve kırmızı çizgileri **TCK/6706 SK Dizini** üzerinden kapat. | 110–120 dk |
+
 ---
 
 ## 2. 1. ve 2. Dönem Yoğunlaştırılmış Ders Özeti (515 Sayfa) {#ders-ozeti}
 
-### 1. Dönem (1.–13. Hafta): Temel İlkeler, Uygulama Alanı, Ceza Normu ve Suçun Maddi Unsuru
+### Modül 1 (1. Dönem, Hafta 1–3): Ceza Hukukunun Özellikleri, Kaynaklar ve Kanunilik İlkesi
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+Ceza hukuku, devletin toplumun hem güvenliği hem gelişmesi için emir ve yasaklarla kurduğu bir değerler sistemidir. Temel güvencesi *“kanunsuz suç ve ceza olmaz”* ilkesidir: Türkiye **biçimsel kanuniliği** benimsediğinden yalnızca yürürlükteki kanun suç ve ceza yaratabilir; yürütme düzenleyici işlemle, hâkim ise aleyhe kıyasla bu alanı genişletemez. Bu yüzden suç yaratmayan veya sorumluluğu azaltan normlarda **lehe kıyas** mümkündür; ayrıca kabahatlerde yaptırım kanunda kalmak şartıyla çerçeve içi ayrıntıyı idare doldurabilir.
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **Kanuniliğin 3 Yansıması — `A-Y-B`:** Kanunda **A**çıkça suç sayılma · **Y**alnız o suç için öngörülen yaptırım · **B**elirlilik (sarih olma).
+- **3 Doğrudan (Asli) Kaynak — `A-U-K`:** **A**nayasa · **U**luslararası sözleşmeler (temel haklara ilişkin, AY m. 90/5) · **K**anunlar (+ tek bağlayıcı içtihat istisnası: Yargıtay İBK, Yargıtay K. m. 45/5).
+- **6 Dolaylı Kaynak — `Ö-İ-U-M-D-Y`:** **Ö**rf-âdet · **İ**dari düzenleyici işlemler · **U**luslararası teamül · **M**ahkeme içtihatları (İBK hariç) · **D**oktrin · **Y**abancı ülke hukuku.
+- **Açık Norm İstisnaları — `K-195`:** **K**abahatler K. m. 4 (yaptırım kanunda, içerik idarede) · TCK m. **195** (bulaşıcı hastalık tedbirleri).
+:::
+
+#### Karar Ağacı
+
+```text
+BİR KURAL SUÇ, CEZA VEYA SORUMLULUK ALANINA MÜDAHALE EDİYOR
+│
+├─► 1. Suç veya ceza YARATAN bir kural mı?
+│     ├─ İdare / yönetmelik / KHK mı koymuş?
+│     │    ├─ Çerçevesi kanunda çizili kabahat mi? → 5326 SK m. 4 (UYGUN)
+│     │    ├─ TCK m. 195 karantina tedbiri mi? → İSTİSNAİ AÇIK NORM (UYGUN)
+│     │    └─ Diğer hâller → TCK m. 2/2 GEREĞİ YASAK
+│     ├─ Örf-âdet veya içtihat (İBK dışı) mı?
+│     │    └─ Suç/ceza yaratamaz; yalnız kanun atıf yapmışsa dolaylı etki
+│     └─ Kanun veya AY m. 90/5 kapsamındaki sözleşme mi? → DOĞRUDAN KAYNAK
+│
+└─► 2. Hâkim bir boşluğu KIYASLA mı dolduruyor?
+      ├─ Suç/ceza yaratıyor veya artırıyor mu? → ALEYHE KIYAS YASAK (TCK m. 2/3)
+      └─ Sorumluluğu kaldırıyor/azaltıyor mu? → LEHE KIYAS MÜMKÜN
+```
 
 #### Hafta 1–2 (Not s. 1–8): Ceza Hukukunun Özellikleri, Kaynaklar ve Kanunilik İlkesi
 
@@ -76,6 +130,55 @@ Ankara Üniversitesi Hukuk Fakültesi (AÜHF) 2/B şubesi 2018–2019 *Ceza Huku
   6. **Yabancı ülke hukuku:** Doğrudan atıf veya kavram belirleme hâllerinde yol göstericidir (ör. TCK m. 188 uyuşturucu: Hollanda'da ithal suçundan yatıp çıkmak, Türkiye'de ihraç suçundan yargılanmaya engel değildir — *aynı fiil* sayılmaz).
 * **Yargısal denetim (Not s. 20):** Soyut ve somut norm denetimi. Somut norm denetiminde mahkeme AYM'ye gider; **5 ay içinde** karar gelmezse hâkim 1961 Anayasasındaki gibi normu uygulamakla geri duramaz, yürürlükteki normu uygulamak zorundadır. AYM iptal kararlarının geriye yürüme ve kaynaklık değeri tartışmalıdır.
 * **Sınırlar ve teselsül (Not s. 21):** Ceza normları **zaman**, **yer** ve **kişi** bakımından sınırlıdır. Normların açık veya zımni ilga ile birbirini izlemesine **kanunların teselsülü** denir.
+
+#### Aktif Hatırlama — Kendini Sına
+
+1. Geçerli fakat etkin olmayan bir ceza normuna örnek verin; dogmatik ceza hukuku hangisiyle ilgilenir?
+2. Biçimsel kanunilik ile öze ilişkin kanunilik arasındaki temel özgürlük farkı nedir; AY m. 38 ve TCK m. 2 hangisini benimser?
+3. Yargı kararları Kıta Avrupası sisteminde neden dolaylı kaynaktır ve bunun tek bağlayıcı istisnası hangisidir?
+4. Örf ve âdet doğrudan suç veya ceza yaratabilir mi? Hangi örneklerde dolaylı kaynak olarak devreye girer?
+
+- **Kısa ipucu / kontrol anahtarı:** (1) I. Dünya Savaşı düğün masrafı yasağı veya *Şapka Kanunu*; etkin olmama geçersizlik doğurmaz, dogmatik ceza hukuku **geçerli** normla ilgilenir. (2) Biçimsel kanunilik hukuki güvenliği korur, öze ilişkin kanunilik anti-sosyal fiil ölçütüyle haklar için tehlike doğurur; Türkiye **biçimsel kanuniliği** benimser. (3) Bağlayıcı olmama ilkesi; tek istisna **Yargıtay K. m. 45/5** uyarınca **İçtihadı Birleştirme Kararları (İBK)**. (4) Hayır; yalnız kanunun gönderme yaptığı alanlarda (*göz hakkı*, *müsamaha edilen zimmet*, yöresel hakaret/müstehcenlik ölçütü) dolaylı etkilidir.
+
+---
+
+### Modül 2 (1. Dönem, Hafta 4–6): Zaman, Yer ve Kişi Bakımından Uygulama (TCK m. 5, 7–14)
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+Bir ceza kanununun uygulanması için fiilin **zaman**, **yer** ve **kişi** sınırları içine girmesi gerekir. Zamanda maddi ceza normları lehe ise geriye yürürken, muhakeme normları (ör. şikâyet) tamamlanmamış işlemlerde **derhal** uygulanır ve suçun işlendiği an olarak Prof. Özen **hareketin yapıldığı anı** esas alır. Yerde ana ilke ülkeselliktir (hareketin bir kısmının **veya** neticenin Türkiye'de olması yeterlidir); yurt dışı suçlarda fail/mağdur ve suç tipine göre TCK m. 10–14 işletilir, kişide ise yasama sorumsuzluğu, dokunulmazlığı ve Cumhurbaşkanı usulü gözetilir.
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **İnfazda Derhal Uygulanırlığın 3 İstisnası (m. 7/3) — `E-K-T`:** **E**rteleme · **K**oşullu salıverme · **T**ekerrür (lehe kanun uygulanır!).
+- **Yer Bakımından 4 İlke — `M-Ş-K-E`:** **M**ülkilik (m. 8) · **Ş**ahsilik (faile m. 11, mağdura m. 12/2) · **K**oruma (m. 12/1, m. 13/1-b) · **E**vrensellik (m. 13, sınırlı m. 12/3).
+- **Yurt Dışı Maddeleri — `10-11-12-13-14`:** m. **10** görevli (yeniden yargılama) · m. **11** vatandaş · m. **12** yabancı · m. **13** katalog suçlar · m. **14** seçimlik hapis/adli parada dava yok.
+- **Yasama Korumaları (AY m. 83) — `S-D`:** **S**orumsuzluk (mutlak, sürekli, kaldırılamaz) · **D**okunulmazlık (nispi, geçici, kaldırılabilir).
+- **Cumhurbaşkanı Eşikleri (AY m. 105) — `301-360-400`:** **301** önerge · **360** soruşturma · **400** Yüce Divana sevk.
+:::
+
+#### Karar Ağacı
+
+```text
+ZAMAN VE YER BAKIMINDAN UYGULAMA KONTROLÜ
+│
+├─► A. ZAMAN: Normun türü nedir?
+│     ├─ Muhakeme normu (şikâyet, izin) → Bitmemiş işlemde DERHAL (ölmüş hak canlanmaz)
+│     ├─ İnfaz normu → DERHAL; istisna E-K-T (erteleme, koşullu salıverme, tekerrür)
+│     └─ Maddi ceza normu (zamanaşımı dâhil) → Suçun zamanı = HAREKETİN yapıldığı an
+│          ├─ Suç olmaktan çıktı → KYOK / düşme / infazda re'sen tahliye
+│          ├─ Yeni suç oldu → GERİYE YÜRÜMEZ (TCK m. 7/1)
+│          └─ İkisinde de suç → TCK m. 7/2 LEHE KANUN + 5252 SK m. 9 BÜTÜN karşılaştır
+│               (DİKKAT: Suçtan önce kalkmış mülga kanun uygulanmaz — 5 Haziran 2005!)
+│
+└─► B. YER: Suç nerede işlendi?
+      ├─ Hareket kısmen/tamamen VEYA netice Türkiye'de (farazi ülke dâhil) → TCK m. 8
+      └─ Tamamen yurt dışında işlendi:
+           ├─ Katalog suç mu? → TCK m. 13 (m. 13/2 Bakan talebi kontrolü)
+           ├─ Görevli mi? → TCK m. 10 (yabancı mahkûmiyet olsa da yeniden yargılama)
+           └─ Seçimlik hapis veya adli para mı? → TCK m. 14 (dava AÇILAMAZ!)
+                ├─ Vatandaş → m. 11 (hüküm yok; >=1 yıl re'sen, <1 yıl 6 ay şikâyet)
+                └─ Yabancı → m. 12 (TR zarar >=1 yıl istem; vatandaş >=1 yıl şikâyet)
+```
 
 #### Hafta 4 (Not s. 22–38): Zaman Bakımından Uygulama (TCK m. 7, m. 5 ve 5252 SK m. 9)
 
@@ -114,6 +217,49 @@ Ankara Üniversitesi Hukuk Fakültesi (AÜHF) 2/B şubesi 2018–2019 *Ceza Huku
   * **Yasama dokunulmazlığı (AY m. 83/2–5):** Meclis kararı olmadan tutulamaz, sorguya çekilemez, tutuklanamaz, yargılanamaz; **nispi, geçici ve kaldırılabilir**dir (üyelik süresince zamanaşımı işlemez). **2 istisna:** ağır cezayı gerektiren suçüstü hâli + seçimden önce soruşturmasına başlanılmış olmak kaydıyla **AY m. 14** kapsamındaki durumlar (ayrıca 2016 Geçici m. 20 istisnası). Prof. Özen koruma tedbiri yasağı şartıyla görevdeyken yargılanabilmelerini önerir.
   * **Cumhurbaşkanı (AY m. 105):** 2017 öncesinde görev suçlarında *vatana ihanet* dışında sorumsuzluk (*“kral suç işlemez”*), kişisel suçlarda hukuk devleti gereği sorumluluk (görev sonu yargılama) tartışması vardı. **2017 değişikliği sonrası** hem görev hem kişisel suçlar için: **301** MV önerge → **360** MV gizli oyla soruşturma açılması → 15 kişilik komisyon (2+1 ay) → **400** MV gizli oyla **Yüce Divana sevk** (3+3 ay); seçilmeye engel suçtan mahkûmiyette görev biter.
 
+#### Aktif Hatırlama — Kendini Sına
+
+1. 01.01.2018 tarihli hafif yaralama suçunda 01.04.2018'de şikâyet süresi 4 aya inerse, 20.06.2018 başvurusu ne olur? 10.07.2018'de süre 9 aya çıkarsa sonuç değişir mi?
+2. 05.06.2005'te işlenen öldürme suçunda müdafi mülga 765 SK m. 448'in lehe uygulanmasını isteyebilir mi? Neden?
+3. Türk vatandaşı yurt dışında sahte Euro (TCK m. 197) bastı; hangi madde ve ek koşul uygulanır? Peki yurt dışındaki suç m. 105 cinsel taciz olsaydı şikâyetle dava açılır mıydı?
+4. TCK m. 8/1'deki *“veya”* bağlacı mesafe suçlarında ne sağlar? Bu durum suçun işlendiği anda hareketin esas alınmasıyla çelişir mi?
+
+- **Kısa ipucu / kontrol anahtarı:** (1) Muhakeme normu derhal uygulanır: 01.05.2018'de dolduğundan 20.06 reddedilir; 10.07'de süre zaten dolduğu için *ölmüş hak canlanmaz*, yine reddedilir. (2) Hayır; lehe kanun suçtan *sonra* yürürlüğe giren kanunla kıyaslanır, suçtan önce ilga edilmiş kanun diriltilemez. (3) m. 11 değil **TCK m. 13/1-f** + **m. 13/2 Adalet Bakanı talebi**; m. 105'te hapis/adli para seçimlik olduğundan **TCK m. 14** gereği dava açılamaz. (4) Hareketin bir kısmı **veya** yalnız netice Türkiye'de olsa bile yetki doğar (ikisi birden aranmaz); çelişmez çünkü amaç egemenlik ve cezasızlığı önlemektir.
+
+---
+
+### Modül 3 (1. Dönem, Hafta 7–8): Ceza Hukuku Okulları, Uluslararası Bağışıklıklar ve Geri Verme (6706 SK)
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+Ceza hukuku okulları suç ve yaptırımı üç farklı mercekten okur: **Klasik okul** irade serbestisi ve kanuniliği, **Pozitivist okul** determinizm ve güvenlik tedbirlerini öne çıkarırken, Özen–Hafızoğulları'nın izlediği **Teknik Okul** yürürlükteki pozitif norma ve *suçun hukuki konusuna* odaklanır. Uluslararası alanda diplomatik bağışıklık ve antlaşmalar yargı yetkisini sınırlar; yabancı hükümler ise TCK m. 9, 16, 17 ve 19 ile sınırlı sonuç doğurur. Türkiye'ye sığınan veya yurt dışına kaçan failler için TCK m. 11–12 değil, **6706 SK** geri verme mekanizması (*“ya iade et ya yargıla”*) çalıştırılır.
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **3 Büyük Okul — `K-P-T`:** **K**lasik (irade serbestisi, doğal hukuk, orantılılık) · **P**ozitivist (determinizm, güvenlik tedbiri) · **T**eknik (pozitif norm, hukuki konu, unsurlara ayırma).
+- **Geri Vermede 3 Olumlu Şart (6706 SK m. 10) — `Ç-1-4`:** **Ç**ifte cezalandırılabilirlik · Soruşturmada en az **1** yıl hapis · Mahkûmiyette en az **4** ay hapis.
+- **Geri Vermede 4 Engel (6706 SK m. 11) — `D-G-Y-Z`:** **D**üşünce/siyasi/askeri suç · **G**üvenlik/devlet/vatandaş/tüzel kişi zararı · **Y**argılama yetkisi TR'de · **Z**amanaşımı veya af (+ vatandaşlık & m. 11/4 orantısızlık).
+- **Yabancı Karar Kuralları — `9-16-17-19`:** m. **9** TR suçunda yeniden yargılama · m. **16** dışarıdaki sürenin mahsubu · m. **17** hak yoksunluğu tanıma · m. **19** yabancı üst sınır (m. 19/2 istisna).
+:::
+
+#### Karar Ağacı
+
+```text
+YABANCI UNSUR / SUÇLULARIN GERİ VERİLMESİ (6706 SK) KONTROLÜ
+│
+├─► 1. Türkiye'de işlenen suçta fail yurt dışına mı kaçtı?
+│     └─ EVET → TCK m. 8 yetkili; m. 11/12 DEĞİL → 6706 SK m. 22 (dışarıdan iade talebi)
+│
+├─► 2. Yabancı devlet Türkiye'den iade mi istiyor? (Karma Sistem)
+│     ├─ İstenen kişi Türk vatandaşı mı? → AY m. 38/son: İADE EDİLMEZ (UCD hariç)
+│     ├─ Olumlu 3 şart tam mı (6706 SK m. 10)? → Çifte suç + >=1 yıl / >=4 ay
+│     ├─ Engel var mı (6706 SK m. 11)? → Siyasi suç mu?
+│     │    ├─ Devlet başkanına suikast mi? → BELÇİKA ŞARTI (adi suç sayılır, iade edilir)
+│     │    └─ Diğer engeller / orantısızlık → İADE YOK
+│     └─ Ağır Ceza Mahkemesi kararı → "Hayır": İade yasak | "Evet": Siyasi makam takdiri
+│
+└─► 3. Diplomatik bağışıklık (1961 Viyana) → Yargılanamaz; persona non grata ilan edilir
+```
+
 #### Hafta 7 (Not s. 69–82): Ceza Hukuku Okulları ve 1. Dönem Pratik Çalışması *(Ar. Gör. Eylem Baş)*
 
 * **Klasik Ceza Hukuku Okulu (Not s. 69–70):** Aydınlanma, hümanizm; kurucular *Cesare Beccaria* (*Suçlar ve Cezalar Hakkında*) ve *Francesco Carrara*. Temel kavramlar: akılcılık, **irade serbestisi**, doğal/olması gereken hukuk, **kanunilik**, **suç ve cezada orantılılık**, *fiilsiz suç olmaz*, *cürüm–kabahat* ayrımı.
@@ -135,6 +281,52 @@ Ankara Üniversitesi Hukuk Fakültesi (AÜHF) 2/B şubesi 2018–2019 *Ceza Huku
   * **4 Olumsuz koşul / engel (6706 SK m. 11):** (1) *Düşünce suçu, siyasi suç veya askeri suç* (mali suçlar kural olarak hariç, antlaşmayla eklenebilir); (2) Türkiye devletinin güvenliğine, devlet/vatandaş/Türk tüzel kişisi zararına suç; (3) Türkiye'nin yargılama yetkisine giren suç; (4) Zamanaşımı veya af. Ayrıca **m. 11/4** orantısızlık engeli (18 yaş altı, uzun süredir Türkiye'de bulunma, evli olma vb.).
   * **Vatandaşın geri verilmezliği (AY m. 38/son; 6706 SK m. 11):** Uluslararası Ceza Divanı (UCD) yükümlülükleri hariç vatandaş iade edilmez (Türkiye UCD'ye taraf değildir). *Prof. Özen eleştirisi:* TCK m. 6 vatandaşlığı *suçun işlendiği ana* bağlar; doğrusu **iade anındaki** vatandaşlıktır. Çifte vatandaşlıkta Türk vatandaşlığı esastır.
   * **Siyasi suç tanımı ve Belçika şartı (Not s. 94–96):** İtalyan CK m. 8'e göre siyasi suç, devletin siyasi çıkarlarını veya vatandaşın siyasi hakkını ihlal eden (veya tamamen/kısmen siyasi maksatla işlenen bağlantılı adi) suçtur. **Belçika şartı (suikast klozu):** devlet başkanı, eş ve çocuklarına karşı suikast, öldürme veya öldürmeye teşebbüs fiillerinin **siyasi suç sayılmayıp adi suç gibi iadeye konu edilmesi** kuralıdır. (*Sabancı suikastı* terör suçlarının iadesinde gri alanı gösterir.)
+
+#### Aktif Hatırlama — Kendini Sına
+
+1. Teknik Ceza Hukuku Okulu, Klasik ve Pozitivist okulları hangi noktalarda eleştirmiş ve alana hangi özgün kavramı kazandırmıştır?
+2. Türk vatandaşı (A), Ankara'da (B) ve (C)'yi öldürüp Ukrayna'ya kaçarsa neden TCK m. 11 veya m. 12 değil 6706 SK m. 22 uygulanır?
+3. *Belçika şartı (suikast klozu)* siyasi suç yasağına nasıl bir istisna getirir?
+4. TCK m. 19 uyarınca yurt dışı suçtan Türkiye'de verilen cezanın yabancı üst sınırı aşamaması kuralının istisnaları (m. 19/2) nelerdir?
+
+- **Kısa ipucu / kontrol anahtarı:** (1) Klasiği *doğal hukuk* yerine pozitif norma dönmediği için; Pozitivisti ise suçun sosyolojik/psikolojik nedenlerini hukukçunun görevi saydığı için eleştirir. Özgün katkısı **suçun hukuki konusu** ve unsurlara ayırmadır. (2) Suç Türkiye'de işlendiği için **TCK m. 8** uygulanır (m. 11 yurt dışı vatandaş, m. 12 yabancı fail içindir); kaçan faili istemek **6706 SK m. 22** kapsamındadır. (3) Devlet başkanı, eş ve çocuklarına karşı suikast, öldürme veya teşebbüs siyasi suç sayılmaz, adi suç gibi iadeye konu olur. (4) Türkiye'nin güvenliği/zararına, Türk vatandaşına veya Türk özel hukuk tüzel kişisi zararına işlenen suçlar.
+
+---
+
+### Modül 4 (1. Dönem, Hafta 9–13): Ceza Normu, Yorum–Kıyas ve Suçun Maddi Unsuru
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+Ceza normu *davranış kuralı* ve *müeyyideden* oluşur: bağımsız normlar (tam, eksik, açık) suç yaratırken, bağımlı normlar bunları tamamlar, daraltır veya genişletir. **Yorum** normun lafzı içinde anlam aramaktır; **kıyas** ise kanunda olmayan boşluğu benzer normla doldurmaktır ve suç/ceza yaratan alanda yasaktır. Suçun ilk kurucu unsuru olan **maddi unsur** hareket (icrai veya ihmali), tabiatçı anlamda netice ve **beşeri/insani nedensellik bağından** kurulur; ihmal bir kusurluluk türü değil, hareketin biçimidir.
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **3 Bağımsız Norm — `T-E-A`:** **T**am (m. 81) · **E**ksik (farklı madde/kanun, m. 257) · **A**çık/beyaz (idare doldurur, m. 195).
+- **3 Yorum Türü — `D-G-İ`:** **D**araltıcı (m. 6/1-c kamu görevlisi) · **G**enişletici (m. 26/2 örtülü rıza) · **İ**lerletici (eski TCK elektrik enerjisi).
+- **Garantörlük Kaynakları (TCK m. 83/2) — `K-S-Ö`:** **K**anun · **S**özleşme (bakıcı, cankurtaran) · **Ö**nceden tehlikeli davranış.
+- **Kesintisiz Suç 2 Şartı — `S-İ`:** **S**üreklilik (ihlal devam eder) · **İ**rade (fail kendi iradesiyle bitirebilir; çok evlilik kesintisiz değildir!).
+- **3 Nedensellik Teorisi — `Ş-U-B`:** **Ş**artların eşitliği (çok geniş) · **U**ygun (çok dar, *zeki eczacı*) · **B**eşeri/insani (Özen–Hafızoğulları tercihi).
+:::
+
+#### Karar Ağacı
+
+```text
+NORM TÜRÜ, YORUM–KIYAS VE MADDİ UNSUR KONTROLÜ
+│
+├─► 1. Norm ve yorum ayrımı:
+│     ├─ Kural ve ceza aynı maddede eksiksiz → TAM | Farklı maddede → EKSİK (m. 257)
+│     ├─ Kuralın içeriğini idare dolduruyor → AÇIK/BEYAZ NORM (TCK m. 195)
+│     └─ Lafız içi anlam arama → YORUM | Boşluk doldurma → KIYAS (m. 2/3 aleyhe yasak)
+│
+└─► 2. Maddi unsur (hareket → netice → nedensellik):
+      ├─ İradi insan hareketi var mı? (Refleks/uyurgezerlik/habersiz uyuşturucu = YOK)
+      ├─ Hareket yapmama mı? → Garantörlük var mı (K-S-Ö)?
+      │    ├─ EVET → İhmal suretiyle icra (TCK m. 83, 88)
+      │    └─ HAYIR → Sırf ihmal (TCK m. 98, 257/2, 278–280)
+      ├─ Tabiatçı netice (dış dünyada ayrı değişiklik) var mı?
+      │    ├─ HAYIR → Neticesiz suç | EVET → Zarar / Somut tehlike / Soyut tehlike
+      └─ Beşeri nedensellik: (1) Olmazsa olmaz şart + (2) İstisnai değil mi?
+           └─ Yangın, yıldırım, hastane mikrobu, ambulans kazası → BAĞ KESİLİR
+```
 
 #### Hafta 9 (Not s. 99–114): Ceza Normu ve Tasnifleri
 
@@ -184,7 +376,50 @@ Ankara Üniversitesi Hukuk Fakültesi (AÜHF) 2/B şubesi 2018–2019 *Ceza Huku
   * *Sürekliliğine göre:* **Ani suç** (işlenmekle tükenir; neticenin gecikmesi ani olma niteliğini değiştirmez — m. 81, 86, 141; kaçak elektrik saplaması = *arizi kesintisiz suç* örneği), **kesintisiz (mütemadi) suç** (2 şart: ihlal belli süre devam eder **ve** fail kendi iradesiyle son verebilir — m. 109, örgüt üyeliği; *fiili kesinti* [yakalanma] vs. *hukuki kesinti* [mahkeme kararı]; birden çok evlilik iradeyle bitirilemediğinden kesintisiz değildir — Not s. 195), **itiyadi suç** (TCK m. 6/1-h: 1 yılda farklı zamanlarda ikiden fazla kasıtlı suç; eski tefecilik itiyadiydi, yeni TCK m. 241 tek hareketle oluşur).
   * *Neticeye göre:* **Neticeli (maddi)** vs. **neticesiz (şekli/hareket)**. Neticeli suçlar: **zarar suçu** (hukuki değerin fiilen zedelenmesi) vs. **tehlike suçu** — *somut tehlike suçu* (**zarar tehlikesi suçu**) ve *soyut tehlike suçu* (**salt tehlike suçu**).
 
-### 2. Dönem (2.–14. Hafta): Hukuka Aykırılık, Kusurluluk, Yaptırımlar ve Suçun Özel Görünüş Biçimleri
+#### Aktif Hatırlama — Kendini Sına
+
+1. TCK m. 195 neden açık ceza normudur, TCK m. 257 neden eksik ceza normudur? Genişletici yorum ile genişletici ceza normunu birer örnekle ayırın.
+2. Ehliyetsiz sürücünün çarpma anında ölümüne yol açması ile yaralıyı bırakıp gitmesi sonucu iç kanamadan ölüm hangi maddelere girer?
+3. *Zeki eczacı* bilinmeyen bir zehirle mağduru öldürse *uygun nedensellik* ile *beşeri nedensellik* nasıl farklı sonuca ulaşır?
+4. Kişiyi hürriyetinden yoksun kılma (TCK m. 109) neden kesintisiz ve serbest hareketlidir? Birden çok evlilik neden kesintisiz suç sayılmaz?
+
+- **Kısa ipucu / kontrol anahtarı:** (1) m. 195'te içeriği idare doldurur; m. 257'de kural/müeyyide farklı madde/kanunlardadır. Genişletici yorum: **TCK m. 26/2** örtülü rıza; genişletici norm: **teşebbüs (m. 35)** veya **iştirak (m. 37–39)**. (2) Çarpma anında ölüm **m. 85 taksir**, hastaneye götürmeme sonucu ölüm **m. 83/2-b** (*önceden tehlikeli davranış*). (3) Uygun nedensellik *olağan akışa* bakıp eczacıyı kurtarır; beşeri nedensellik *en ileri bilim/teknik* gereği istisnai saymayıp sorumlu tutar. (4) İhlal sürer, fail iradesiyle bitirebilir ve her vasıtayla işlenebilir; çok evlilikte fail tek iradeyle evliliği bitiremediğinden kesintisiz değildir.
+
+---
+
+### Modül 5 (2. Dönem, Konu 1–3): Suçun Kurucu Unsurları, Hukuka Aykırılık, Fail ve İsnat Yeteneği
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+Hafızoğulları–Özen ekolünde suçun yalnızca **3 kurucu unsuru** vardır: maddi unsur (fiil), hukuka aykırılık ve manevi unsur (kusurluluk); *tipiklik* ve *cezalandırılabilirlik* ayrı kurucu unsur değildir. Hukuka aykırılık tüm hukuk düzeniyle çatışmayı ifade eder; korunan değer (*hukuki konu*) ile üzerinde işlenen varlık (*maddi konu*) birbirinden ayrılır. Fail yalnızca **gerçek kişidir**; **isnat yeteneği** kusurluluğun ön şartı veya unsuru DEĞİL, yalnız failin anlama ve isteme niteliğidir — 11 yaşındaki çocuk veya tam akıl hastası da kasten/taksirle suç işleyebilir ama cezalandırılmaz.
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **3 Kurucu Unsur — `F-İ-K`:** **F**iil (fiilsiz suç olmaz) · **İ**hlal/hukuka aykırılık (ihlalsiz suç olmaz) · **K**usurluluk/manevi unsur (kusursuz suç olmaz).
+- **İtalyan Ekolünde 5 Mağdur — `G-T-A-D-U`:** **G**erçek/tüzel kişi · **A**ile · **T**oplum · **D**evlet · **U**luslararası kuruluşlar (hayvan süje değil objedir).
+- **Özel Hukuk Tüzel Kişilerine 2 Tedbir (m. 60) — `F-M`:** **F**aaliyet izninin iptali · **M**üsadere (kamu hukuku tüzel kişilerine uygulanmaz).
+- **İsnat Yeteneğini Etkileyen 4 Hâl — `Y-S-A-G`:** **Y**aş (m. 31) · **S**ağır-dilsizlik (m. 33: **+3 yaş!**) · **A**kıl hastalığı (m. 32) · **G**eçici neden/alkol-uyuşturucu (m. 34, irade dışı).
+:::
+
+#### Karar Ağacı
+
+```text
+FAİL, 3 KURUCU UNSUR VE İSNAT YETENEĞİ KONTROLÜ
+│
+├─► 1. Fiili yapan kim?
+│     ├─ Hayvan → Süje değil obje (ceza hukuku faili/mağduru olamaz)
+│     ├─ Tüzel kişi → Fail olamaz (TCK m. 20/2); özel hukuksa yalnız m. 60 (F-M)
+│     └─ Gerçek kişi → 3 kurucu unsur var mı? (Fiil + Hukuka aykırılık + Kusurluluk)
+│
+└─► 2. İsnat yeteneği var mı? (UYARI: Failin niteliğidir, kusurluluk unsuru DEĞİLDİR!)
+      ├─ Yaş (m. 31; sağır-dilsizde m. 33 ile +3 yaş → 0–15 / 15–18 / 18–21):
+      │    ├─ 0–12 yaş → Ceza/kovuşturma yok; tedbir TAKDİRİ (suç yoksa tedbir de yok)
+      │    ├─ 12–15 yaş → Kural yetenek yok (tedbir ZORUNLU); varsa indirimli ceza
+      │    └─ 15–18 yaş → Kural yetenek var (indirimli ceza)
+      ├─ Akıl hastalığı (m. 32): Nedensel bağ şart (tam → tedbir zorunlu; kısmi → indirim)
+      └─ Alkol/uyuşturucu/geçici neden (m. 34): İrade dışı mı?
+           ├─ EVET (taksir dahi yok) → Ceza yok
+           └─ İradi / bilerek alındı → TAM SORUMLULUK (sebebinde serbest hareket!)
+```
 
 > **Kaynak ve Ekol Notu:** Bu özet, AÜHF 2/B *Ceza Hukuku Genel Hükümler* (2018–2019, Prof. Dr. Muharrem Özen & Ar. Gör. Eylem Baş) 2. dönem 2.–14. hafta ders notlarına (*Not s. 198–516*) ve *Hafızoğulları–Özen* sistematiğine dayanır. Notlardaki tekrarlar ve OCR/yazım hataları temizlenmiş; ham notların editör özetlerinde ekolle çelişen ifadeler (özellikle *isnat yeteneği*, *zorunluluk hali*, *fikri içtima*) ders anlatımına göre düzeltilmiştir.
 
@@ -235,7 +470,50 @@ Ar. Gör. Eylem Baş ve Prof. Dr. Muharrem Özen’in ısrarla vurguladığı ü
 - **Akıl Hastalığı** (TCK m. 32; *Not s. 228–229*): Fiil ile hastalık arasında **nedensel bağ** şarttır (*kleptoman* hırsızlıkta sorumsuz, yaralamada sorumlu; *pedofili* türüne göre tartışmalı). *Tam akıl hastalığı (m. 32/1):* ceza yok, güvenlik tedbiri zorunlu *(“veya” bağlacı Prof. Özen tarafından eleştirilir)*. *Kısmi akıl hastalığı (m. 32/2):* indirimli ceza (ağır. müebbet → 25, müebbet → 20, diğerleri 1/6’ya kadar indirim); süresi aynı kalmak üzere kısmen/tamamen güvenlik tedbiri olarak uygulanabilir.
 - **Geçici Nedenler, Alkol ve Uyuşturucu** (TCK m. 34; *Not s. 230–232*): Yalnızca **irade dışı** (taksir dahi bulunmamalı) alım ve geçici nedenlerde (ağır şeker krizi, istisnai hormonal bozukluk) ceza verilmez. İradi alım sorumluluğu kaldırmaz. **Sebebinde serbest hareketler** (*actio libera in causa*): Kişinin suç işlemek için bilerek kendisini isnat yeteneğinden yoksun bırakıp kendisini araç olarak kullanması (gerekçe: m. 37/2 ve m. 28; ör. makinist, bebeğini yanına alıp üstüne yatan anne → m. 82) hâlinde tam sorumluluk doğar.
 
+#### Aktif Hatırlama — Kendini Sına
+
+1. *“İsnat yeteneği kusurluluğun ön şartıdır”* önermesi Hafızoğulları–Özen ekolüne göre neden yanlıştır? İki kanıt gösterin.
+2. Suçun *hukuki konusu* ile *maddi konusu* arasındaki farkı kalp krizinden ölmüş kimseye ateş etme örneğiyle açıklayın.
+3. Sağır ve dilsiz bir failde TCK m. 33 yaş dilimleri nedir? 0–12 yaş diliminde çocuklara özgü güvenlik tedbiri zorunlu mudur, takdiri midir?
+4. Suç işlemek için bilerek kendini sarhoş eden fail TCK m. 34'ten yararlanır mı? Bu durum hangi kavramla açıklanır?
+
+- **Kısa ipucu / kontrol anahtarı:** (1) İsnat yeteneği yalnız **failin niteliğidir**; 11 yaşındaki çocuk/tam akıl hastası da kasten/taksirle suç işleyebilir. Kanıt: yaş sınırının 11→12 çıkması, TCK m. 4 ayrımı ve *“fail, faili olduğu suçun unsuru olamaz”* ilkesi. (2) Hukuki konu korunan değer (yaşam hakkı), maddi konu suçun üzerinde işlendiği şey/kişidir; ölüde maddi konu yoktur. (3) **0–15, 15–18 ve 18–21** yaş; 0–12 yaşta tedbir **takdiridir** (12–15 yeteneksizlikte zorunlu). (4) Hayır; tam sorumluluk doğar — **sebebinde serbest hareketler** (*actio libera in causa*, m. 37/2 ve m. 28).
+
 ---
+
+### Modül 6 (2. Dönem, Konu 4–5): Cezalandırma İlişkisini Sona Erdiren Nedenler ve Hukuka Uygunluk Nedenleri
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+Suç işlendiğinde fail ile devlet arasında **cezalandırma hukuki ilişkisi** kurulur; ölüm, af, zamanaşımı, şikâyet, uzlaşma ve önödeme bu ilişkiyi bitirebilir. Öte yandan **hukuka uygunluk nedenleri** (TCK m. 24–26) fiili en baştan tüm hukuk düzeninde hukuka uygun kılar ve objektif etki doğurur. Hafızoğulları–Özen ekolünde **TCK m. 25/2 zorunluluk hali de bir hukuka uygunluk nedenidir** (karar: beraat, CMK m. 223/2-d); özel hükümlerdeki m. 92 ve m. 147 ise kusurluluğa etki eder.
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **İlişkiyi Bitiren 6 Neden — `Ö-A-Z-Ş-U-Ö`:** **Ö**lüm (m. 64) · **A**f (m. 65, TBMM 3/5) · **Z**amanaşımı (m. 66–72) · **Ş**ikâyet (m. 73) · **U**zlaşma (CMK m. 253) · **Ö**nödeme (m. 75).
+- **6 Genel Hukuka Uygunluk Nedeni (m. 24–26) — `K-A-M-Z-H-R`:** **K**anun hükmü · **A**mirin emri · **M**eşru savunma · **Z**orunluluk hali (m. 25/2!) · **H**akkın kullanımı · **R**ıza.
+- **Meşru Savunma vs. Zorunluluk — `H-K-T`:** **H**aksız insan fiili vs. insan/hayvan/doğa · **K**açma yükümlülüğü yok vs. var · **T**azminat yok vs. TBK m. 64 hakkaniyet tazminatı.
+- **Basın Haber Verme 4 Şartı — `G-G-K-D`:** **G**erçeklik (görünen) · **G**üncellik · **K**amusal ilgi/yarar · **D**üşünsel bağ.
+:::
+
+#### Karar Ağacı
+
+```text
+CEZALANDIRMA İLİŞKİSİ VE HUKUKA UYGUNLUK KONTROLÜ
+│
+├─► 1. İlişkiyi sona erdiren neden var mı?
+│     ├─ Ölüm (m. 64): Kesinleşmiş müsadere ve yargılama gideri sürer
+│     ├─ Af (m. 65): Genel (hepsi kalkar) | Özel (yalnız hapis; hak yoksunluğu sürer)
+│     ├─ Zamanaşımı: Dava (durma + kesilme var) | Ceza (DURMA YOK, yalnız kesilme var!)
+│     └─ Şikâyet (m. 73, 6 ay, sirayet) / Uzlaşma (cinsel suç hariç) / Önödeme (m. 75)
+│
+├─► 2. Hukuka uygunluk nedeni var mı? (Objektif etki + lehe kıyas mümkün)
+│     ├─ Emir (m. 24/2–4): Uygun | Aykırı-suçsuz (yazılı ısrar→amir) | SUÇ EMİR YASAK
+│     ├─ Meşru savunma (m. 25/1): Haksız insan saldırısı + kaçma yok + orantı (beraat)
+│     ├─ Zorunluluk (m. 25/2): İnsan/hayvan/doğa + bilerek değil + kaçma var → BERAAT!
+│     │    (Özel hâller: m. 92 ve m. 147 kusurluluğa etki eder → CVYO, CMK m. 223/3-b)
+│     └─ Hakkın kullanımı (m. 26/1) veya İlgilinin rızası (m. 26/2; ötenazi geçersiz!)
+│
+└─► 3. Sınır aşımı (m. 27): Tümü m. 27/1 (taksir 1/6–1/3) | m. 27/2: YALNIZ MEŞRU!
+```
 
 #### 4. Cezalandırma Hukuki İlişkisi ve Sona Erdiren Nedenler (*Not s. 233–264; 4. Hafta*)
 
@@ -279,7 +557,50 @@ Ham notlarda (*Not s. 475 tablosu*) ve doktrindeki ağırlıklı görüşte CMK 
   - *m. 27/1 (Tüm hukuka uygunluk nedenleri):* Kasıtlı aşım → tam ceza; **kast olmaksızın (taksirle)** aşım → taksirli şekil kanunda varsa taksirli suç cezası **1/6–1/3 indirilir** (yoksa ceza yok); mücbir sebeple aşım → ceza yok.
   - *m. 27/2 (Yalnızca meşru savunma):* Sınırın mazur görülebilecek **heyecan, korku veya telaş**tan aşılması hâlinde ceza verilmez *(Alman K.’da tüm hukuka uygunluk nedenlerini kapsarken TCK’da yalnız meşru savunmaya özgüdür; Prof. Özen saldırı karşısında korku/heyecan duymayan insan düşünülemeyeceğini vurgular)*.
 
+#### Aktif Hatırlama — Kendini Sına
+
+1. Dava zamanaşımı ile ceza zamanaşımı arasındaki *durma nedeni* farkı ve genel af ile özel af arasındaki *hak yoksunluğu* farkı nedir?
+2. Hafızoğulları–Özen ekolüne göre TCK m. 25/2 zorunluluk hali ile TCK m. 92 ve m. 147 arasındaki sistematik ve hüküm (CMK m. 223) farkı nedir?
+3. Yaban domuzu saldırısından kaçarken başkasının kapısını kırmakta neden meşru savunma değil zorunluluk hali uygulanır? Tehlikeye basit taksirle neden olan yararlanabilir mi?
+4. TCK m. 27/1 ile m. 27/2'nin kapsam farkı nedir? Amirin konusu suç teşkil eden yazılı emri yerine getirilirse kim sorumlu olur?
+
+- **Kısa ipucu / kontrol anahtarı:** (1) Dava zamanaşımında durma ve kesilme vardır; **ceza zamanaşımında durma yoktur**, yalnız kesilme vardır. Genel af hak yoksunluklarını kaldırır; özel af yalnız hapis cezasını etkiler, hak yoksunluğu sürer. (2) **m. 25/2 hukuka uygunluk nedenidir** (*beraat*, CMK m. 223/2-d); **m. 92 ve m. 147** kusurluluğa etki eder (*CVYO*, CMK m. 223/3-b). (3) Meşru savunma yalnız *insan fiiline* karşıdır, hayvan saldırısı zorunluluk halidir; **kasıt ve bilinçli taksir** engeller ama **basit taksir** engellemez. (4) m. 27/1 tüm hukuka uygunluk nedenlerini, m. 27/2 yalnız **meşru savunmayı** kapsar; suç teşkil eden emir yerine getirilirse **hem amir hem memur** sorumludur.
+
 ---
+
+### Modül 7 (2. Dönem, Konu 6–7): Suçların İçtimaı, Ceza Yaptırımları ve Bireyselleştirme (TCK m. 42–63)
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+Ceza hukukunda kural **gerçek içtimadır** (her suçun cezası toplanır); suçların içtimaı (TCK m. 42–44) istisnadır. Suç sayısını tek altın kural belirler: **neticeli suçta netice sayısı, neticesiz suçta hareket sayısı** fiil ve suç sayısını verir (tek kurşunla A ölü B yaralı = gerçek içtima!). Yaptırım alanında ise cezaların yanında önleyici güvenlik tedbirleri bulunur; TCK m. 50, 51, 58 ve 61 bireyselleştirme, erteleme, tekerrür ve indirim–artırım sırasını kurar.
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **Altın Kural — `N=F=S / H=F=S`:** **N**eticeli suçta netice sayısı = fiil = suç · Neticesizde **H**areket sayısı = fiil = suç.
+- **3 İstisnai İçtima — `B-Z-F`:** **B**ileşik (m. 42, bölünmez kanuni birlik) · **Z**incirleme (m. 43, 3 yerde farazi birlik) · **F**ikri (m. 44, tek fiil + farklı suçlar, en ağır ceza).
+- **Zincirleme Suç 4 İstisnası (m. 43/3) — `Ö-Y-İ-Y`:** Kasten **Ö**ldürme · Kasten **Y**aralama · **İ**şkence · **Y**ağma (+ taksirli suçlarda olmaz!).
+- **TCK m. 61/5 Sırası — `T-İ-Z-H-Y-A-Ş-T`:** **T**eşebbüs → **İ**ştirak → **Z**incirleme → **H**aksız tahrik (sınav dışı) → **Y**aş → **A**kıl hastalığı → **Ş**ahsi indirim → **T**akdiri indirim (m. 62).
+- **Erteleme vs. HAGB — `2/3 vs 5`:** Erteleme ≤**2** yıl (18 altı/65 üstü ≤**3** yıl), denetim 1–3 yıl, kabul şart değil, sabıka görünür; HAGB denetim **5** yıl, kabul şart, sonunda düşme.
+:::
+
+#### Karar Ağacı
+
+```text
+İÇTİMA VE YAPTIRIM BİREYSELLEŞTİRME KONTROLÜ
+│
+├─► 1. Kaç suç var? (Neticeli → netice sayısı | Neticesiz → hareket sayısı)
+│     ├─ Unsur/ağırlaştırıcı → BİLEŞİK (m. 42; m. 82/h ve m. 142/2-h DEĞİL)
+│     ├─ Tek karar + aynı kişi + aynı suç → ZİNCİRLEME (m. 43; Ö-Y-İ-Y hariç)
+│     ├─ Tek fiille birden çok FARKLI suç → FİKRİ İÇTİMA (m. 44; en ağır ceza)
+│     └─ Diğerleri (ör. tek kurşun A ölü + B yaralı) → GERÇEK İÇTİMA (her biri ayrı)
+│
+└─► 2. Hapis cezası bireyselleştirme (m. 50–51, m. 58):
+      ├─ <=1 yıl (kısa süreli): Seçenek yaptırım m. 50
+      │    ├─ Seçenekli suçta hapis verildi → m. 50/2 PARA CEZASINA ÇEVRİLMEZ
+      │    ├─ 18 altı / 65 üstü (<=1 yıl) veya sabıkasız (<=30 gün) → m. 50/3 ZORUNLU
+      │    └─ Uzun süreli taksirli suç → m. 50/4 (BİLİNÇLİ TAKSİRDE UYGULANMAZ!)
+      ├─ Erteleme (m. 51): <=2 yıl (18-/65+: <=3) | HAGB (CMK m. 231): Kabul + 5 yıl
+      └─ Tekerrür (m. 58): Cezayı artırmaz, yalnız İNFAZ ŞEKLİNİ değiştirir!
+```
 
 #### 6. Suçların İçtimaı (*Not s. 310–332; 7. Hafta; düzeltme: 8. Hafta s. 366*)
 
@@ -322,7 +643,52 @@ Kural **gerçek içtima**dır (cezaların toplanması); suçların içtimaı (m.
   - **m. 60** (Tüzel kişiler): Yalnızca **özel hukuk** tüzel kişileri, 2 tedbir (**faaliyet izninin iptali** ve **müsadere**), kanunda özel hüküm şartı (m. 60/4).
 - **Cezanın Belirlenmesi ve Bireyselleştirilmesi** (TCK m. 61–63; *Not s. 411–415*): m. 61/1’deki 7 ölçüt *(amaç = geleceğe, saik = geçmişe dönük)*; m. 61/2 olası kast/bilinçli taksir; m. 61/3 çifte değerlendirme yasağı; m. 61/4 **önce artırma sonra indirme**; m. 61/5 sıra *(teşebbüs → iştirak → zincirleme → haksız tahrik → yaş → akıl → şahsi indirim → takdiri indirim [m. 62])*; m. 61/7 sonuç süreli hapis üst sınırı **30 yıl**; m. 61/10 kanunda yazmadıkça değiştirilemez. **Mahsup (m. 63):** hüküm öncesi hürriyeti sınırlayan her süre indirilir (adli parada **1 gün = 100 TL**). *(Not: m. 62 derste ayrıca işlenmemiştir.)*
 
+#### Aktif Hatırlama — Kendini Sına
+
+1. Tek kurşunla A'nın öldürülmesi ve B'nin yaralanması hâlinde Özen–Hafızoğulları ekolüne göre neden fikri içtima değil gerçek içtima uygulanır?
+2. Zincirleme suçun (m. 43) *farazi birlik* olması ne demektir? Hangi 3 yerde birleşir ve m. 43/3 hangi suçları kapsam dışı bırakır?
+3. Hâkim seçenek yaptırımlı bir suçta (ör. m. 125 hakaret) 6 ay hapis verdiğinde bunu adli para cezasına çevirebilir mi? Bilinçli taksirde m. 50/4 uygulanır mı?
+4. TCK m. 58 tekerrürün 765 SK'ya göre değişen niteliği nedir? Hapis cezasının ertelenmesinde 18 yaş altı / 65 yaş üstü üst sınırı kaç yıldır?
+
+- **Kısa ipucu / kontrol anahtarı:** (1) Neticeli suçta **2 netice = 2 fiil = 2 suç** vardır; m. 44 hem tek fiil hem *farklı* suç aradığından uygulanmaz, sonuç **gerçek içtimadır**. (2) Yalnız **cezanın belirlenmesi**, **dava zamanaşımı başlangıcı (m. 66/6)** ve **yetkili mahkemede (CMK m. 12/2)** birleşir; af/şikâyet/teşebbüs ayrıdır. m. 43/3 istisnaları: kasten öldürme, yaralama, işkence, yağma. (3) Hayır (**TCK m. 50/2** yasağı); bilinçli taksirde **m. 50/4 uygulanmaz**. (4) Cezayı artıran neden olmaktan çıkıp **infaz şeklini değiştiren** neden olmuştur; m. 51/1 sınırı 2 yıl yerine **3 yıldır**.
+
 ---
+
+### Modül 8 (2. Dönem, Konu 8–9): Kusurluluk (Kast–Taksir–m. 23), Hata ve Sapma
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+*“Kusursuz suç olmaz”* ilkesi fiilin bilme–isteme (**kast**) ya da özen ihlali ve öngörülebilirlik (**taksir**) üzerinden faile bağlanmasını gerektirir. Doğrudan kastta sonuç istenir, olası kastta öngörülüp kabullenilir, bilinçli taksirde öngörülüp maharete güvenilerek istenmez; taksirli suçlara **teşebbüs ve iştirak (m. 22/5) olmaz**. Hata iradenin oluşumunda (m. 4, m. 30), **sapma** ise icra aşamasında çıkar; 5237 SK sapmayı düzenlemediğinden tek ve çift neticeli sapmada genel kurallar uygulanır ve çift neticede diğer mağdur yönünden **4 ihtimalin tümü** tartışılır.
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **Kast–Taksir 4 Basamağı — `İ-K-G-Ö`:** **İ**stiyor (doğrudan kast) · **K**abulleniyor (olası kast) · **G**üvenip istemiyor (bilinçli taksir, +1/3–1/2) · **Ö**ngörmüyor (basit taksir).
+- **Taksirin 5 Unsuru (m. 22) — `K-İ-D-Ö-N`:** **K**anunda taksirli suç · **İ**radi hareket + istenmeyen netice · **D**avranış kuralı ihlali · **Ö**ngörülebilirlik (model-ajan) · **N**edensellik.
+- **TCK m. 30 Fiili Hata — `M-N-H-K`:** m. 30/1 **M**addi unsur · m. 30/2 **N**itelikli hâl (lehe) · m. 30/3 **H**ukuka uygunluk koşulu · m. 30/4 **K**açınılmaz haksızlık hatası.
+- **Çift Neticeli Sapmada 4 İhtimal (C için) — `O-B-B-K`:** **O**lası kast · **B**ilinçli taksir · **B**asit taksir · **K**usursuzluk.
+:::
+
+#### Karar Ağacı
+
+```text
+KUSURLULUK, TCK m. 23/m. 87-4, HATA VE SAPMA KONTROLÜ
+│
+├─► 1. Sonuç istendi mi?
+│     ├─ EVET → Doğrudan kast (m. 21/1) | Öngörüp kabullenme → Olası kast (m. 21/2)
+│     └─ HAYIR → Öngördü + maharete güvendi → Bilinçli taksir | Öngörmedi → Basit taksir
+│          (Taksirde: Teşebbüs YOK, İştirak YOK [m. 22/5]! m. 86/2 → ölüm = m. 85!)
+│
+├─► 2. İradenin OLUŞUMUNDA yanılma mı?
+│     ├─ Ceza kanunu kuralı → TCK m. 4 (mazeret değil; özel hukuk normu hatası fiilidir)
+│     └─ Maddi/nitelikli/hukuka uygunluk/haksızlık → TCK m. 30/1–4
+│
+└─► 3. İradenin İCRASINDA sapma mı? (5237 SK'da açık hüküm YOK!)
+      ├─ Kimlikte yanılma (tek kişi) → ŞAHISTA HATA
+      ├─ Nedensellik bağında sapma → SORUMLULUĞA ETKİSİ YOK
+      ├─ Suçta sapma (baston→cam) → Kastettiğine teşebbüs + diğerine kusuruna göre
+      ├─ Tek neticeli hedefte sapma (B'siz, C ölü) → B'ye teşebbüs + C'ye kusuruna göre
+      └─ Çift neticeli hedefte sapma (B yaralı/ölü + C ölü):
+           └─ B: kast yaralamaya çevrilmez | C: 4 ihtimalin TÜMÜ tartışılır (O-B-B-K)
+```
 
 #### 8. Kusurluluk: “Kusursuz Suç Olmaz”, Kast, Taksir ve Objektif Sorumluluk (*Not s. 367–381, 417–458; 9., 11.–12. ve 13. Hafta*)
 
@@ -361,7 +727,52 @@ Kural **gerçek içtima**dır (cezaların toplanması); suçların içtimaı (m.
   - **Suçta sapma** *(baston→cam; meşale→ev sahibi)*: Kastettiği suça teşebbüs + gerçekleşen suçtan (taksirli hâli kanunda varsa!) kusuruna göre sorumluluk.
   - **Nedensellik bağında sapma** *(boğmak için dereye attı, taşa çarpıp öldü)*: **Cezai sorumluluğa etkisi yoktur** → kasten öldürme!
 
+#### Aktif Hatırlama — Kendini Sına
+
+1. Taksirli suçlarda neden teşebbüs ve iştirak (TCK m. 22/5) mümkün değildir? 765 SK'dan hangi kural değişmiştir?
+2. Basit tokat (TCK m. 86/2) sonucu düşüp ölme hâlinde neden TCK m. 87/4 değil m. 85 uygulanır? Hemofili/kalp rahatsızlığı biliniyorsa kusur türü ne olur?
+3. A, B'yi öldürmek için ateş ederken B yaralanıyor ve yanındaki C ölüyorsa B ve C bakımından sorumluluk nasıl belirlenir?
+4. *Şahısta hata*, *tek neticeli hedefte sapma* ve *nedensellik bağında sapma* arasındaki temel fark nedir?
+
+- **Kısa ipucu / kontrol anahtarı:** (1) Teşebbüs doğrudan kast ister (mantıksal bağdaşmazlık); 765 SK'da taksire iştirak varken 5237 SK **m. 22/5** herkesi kendi kusurundan sorumlu tutup iştiraki kaldırmıştır. (2) **m. 87/4 yalnız m. 86/1 ve m. 86/3**'e atıf yapar, **m. 86/2'yi atlar**; bünyesel durum biliniyorsa *bilinçli taksir*, bilinmiyorsa *basit taksir* olur. (3) B'ye kast yaralamaya çevrilemez (**öldürmeye teşebbüs**); C için peşinen olası kast denmez, **O-B-B-K** dört ihtimali tartışılır. (4) Şahısta hata tek hedefte kimlik yanılmasıdır; tek neticeli sapmada hedef şaşar (B'ye teşebbüs + C'ye kusuruna göre); nedensellik bağında sapmanın **cezai sorumluluğa etkisi yoktur**.
+
 ---
+
+### Modül 9 (2. Dönem, Konu 10): Suçun Özel Görünüş Biçimleri — Teşebbüs, Gönüllü Vazgeçme ve İştirak
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+**Teşebbüs** ve **iştirak**, ceza sorumluluğunu tamamlanmadan önceki aşamaya veya diğer katılanlara genişleten bağımlı ceza normlarıdır. Teşebbüs için doğrudan kast, *iltibasa yer vermeyen* icra hareketi, elverişli hareket ve elde olmayan neden gerekir; bu yüzden **taksire ve olası kasta teşebbüs olmaz**, mutlak elverişsizlikte işlenemez suç doğar ve gönüllü vazgeçme (m. 36) teşebbüsten cezayı kaldırır. İştirakte ise bağlılık kuralı (m. 40) uyarınca en az iki isnat yetenekli kişi, en az teşebbüs aşamasındaki kasten/hukuka aykırı fiil, nedensel katkı ve ortak irade aranır; özgü suçlarda niteliği taşımayan yalnız şerik olabilir.
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **Teşebbüsün 4 Unsuru (m. 35) — `D-İ-E-E`:** **D**oğrudan kast · **İ**craya başlama (iltibasa yer vermeme) · **E**lverişli hareket (yeterlilik değil!) · **E**lde olmayan neden.
+- **Teşebbüs Olmayan Hâller — `T-O-S-İ`:** **T**aksir · **O**lası kast · **S**ırf ihmal (ve bölünemeyen sırf hareket/tehlike) · **İ**şlenemez ve sözde suç.
+- **İştirakin 4 Koşulu (m. 40) — `2-T-N-İ`:** En az **2** isnat yetenekli fail · en az **T**eşebbüs (kasten+hukuka aykırı) · **N**edensel katkı · **İ**ştirak iradesi.
+- **3 İştirak Türü (m. 37–39) — `F-A-Y`:** **F**aillik (müstakil, müşterek, dolaylı) · **A**zmettirme (m. 38) · **Y**ardım etme (m. 39).
+:::
+
+#### Karar Ağacı
+
+```text
+TEŞEBBÜS, İŞLENEMEZ/SÖZDE SUÇ VE İŞTİRAK KONTROLÜ
+│
+├─► 1. Suç tamamlanmadı mı?
+│     ├─ Taksir veya olası kast mı? → TEŞEBBÜS OLMAZ!
+│     ├─ Suçun unsurları zaten yok ama fail suç sandı → SÖZDE SUÇ (ceza yok)
+│     ├─ İcra başladı mı (iltibasa yer vermeme)? → HAYIR: Hazırlık (ceza yok)
+│     ├─ Hareket/konu elverişsiz mi?
+│     │    ├─ Mutlak (tebeşir tozu, ölüye ateş) → İŞLENEMEZ SUÇ (ceza yok)
+│     │    └─ Nispi (çelik yelek, boş cep, az zehir) → Elverişli!
+│     └─ Neden tamamlanmadı?
+│          ├─ Elde olmayan neden → TEŞEBBÜS (TCK m. 35)
+│          └─ Gönüllü vazgeçme/önleme → TCK m. 36 (yalnız tamam olan kısım cezalanır)
+│
+└─► 2. Birden çok kişi mi var?
+      ├─ Taksirli suç mu? → TCK m. 22/5: İŞTİRAK OLMAZ!
+      ├─ Araç kişi isnat yeteneksiz mi? → İştirak değil, m. 37/2 DOLAYLI FAİLLİK
+      └─ 4 koşul (m. 40) → Özgü suçta (m. 40/2) niteliği yok: azmettiren/yardım
+           └─ Vazgeçme (m. 41): Katkı kalkmalı / tüm gayrete rağmen sonuç doğmalı
+```
 
 #### 10. Suçun Özel Görünüş Biçimleri: Teşebbüs, Gönüllü Vazgeçme, İşlenemez/Sözde Suç ve İştirak (*Not s. 477–516; 14. Hafta*)
 
@@ -379,6 +790,15 @@ Kural **gerçek içtima**dır (cezaların toplanması); suçların içtimaı (m.
   - *İştirakten gönüllü vazgeçme (m. 41):* Yalnız vazgeçen yararlanır; nedensel katkısının kalkması veya bütün gayretine rağmen suçun işlenmesi / başka sebeple işlenmemesi gerekir (*defalarca 155’e ulaşılamaması vs. 100 m ilerideki karakola gitmeme*).
 
 > **Final Sınavı Notu** (*Not s. 514–515*): Final klasik (%20 1. dönem, %80 2. dönem), bütünleme büyük olasılıkla testtir. *Haksız tahrik* dışında kitabın tamamından sorumluluk vardır (*Suçu Etkileyen Haller* ve *kastın bilme–isteme unsurları* kitaptan okunmalıdır). Bir pratikte genellikle en fazla 1–2 kurum sorulur.
+
+#### Aktif Hatırlama — Kendini Sına
+
+1. Olası kasta neden teşebbüs olmaz? *Elverişli hareket* ile *yeterli hareket* farkını az zehir ve çelik yelek/tebeşir tozu örnekleriyle açıklayın.
+2. Gönüllü vazgeçme (TCK m. 36) ile etkin pişmanlık arasındaki temel fark nedir? Prof. Özen m. 36'ya hangi eleştiriyi getirir?
+3. İştirakte isnat yeteneği olmayan bir çocuk araç olarak kullanılırsa neden dolaylı faillik (m. 37/2) uygulanır? Özgü suçlarda (m. 40/2) niteliği taşımayan kişi fail olabilir mi?
+4. Kararlaştırılandan farklı suç işlendiğinde (*metruk olmayan evde yağma* vs. *hürriyeti tahdit sırasında cinsel saldırı*) diğer şeriklerin sorumluluğu nasıl değişir?
+
+- **Kısa ipucu / kontrol anahtarı:** (1) *“Netice kastı belirler”*: olası kastta kabullenilen netice yoksa sorumluluk da doğmaz. Az zehir veya çelik yelek **nispi elverişsizlik/elverişli hareket** → teşebbüs; tebeşir tozu **mutlak elverişsizlik** → işlenemez suç. (2) Gönüllü vazgeçme tamamlanmadan önce, etkin pişmanlık tamamlandıktan sonra (özel hükümlerde) uygulanır; Özen, öldürme kastıyla ateş edip kurtaranın yaralamadan sorumlu tutulmasını *kastın değiştirilmesi* olarak eleştirir. (3) m. 40 gereği isnat yeteneği olmayanlar fail sayısına katılmaz (**m. 37/2 +1/3–1/2**); özgü suçta niteliği olmayan yalnız **azmettiren veya yardım eden** olabilir. (4) Kararlaştırılan suçun sınırı içindeyse (*metruk olmayan ev*) hepsi sorumludur; sınırı aşıyorsa (*cinsel saldırı*) **yalnız işleyen** sorumludur.
 
 ## 3. Sınavlık 10 Büyük Karşılaştırma Tablosu {#karsilastirma-tablolari}
 

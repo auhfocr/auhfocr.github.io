@@ -2,7 +2,7 @@
 
 > **Ders:** Ankara Üniversitesi Hukuk Fakültesi (AÜHF 1925) — Anayasa Hukuku (1/B, 1. Dönem — Arş. Gör. Ali Erdem Doğan & Selin Hoca, 2018–2019)  
 > **Kapsam:** 6 Bölüm Ders Notu (Not s. 7–194), 24 Olası Klasik Soru ve 8 Kurgusal Olay / Pratik Çalışma Sorusu  
-> **İçerik:** Sınav Rehberi & Kapsam Haritası • 6 Bölümlük Yoğunlaştırılmış Özet • 10 Karşılaştırma Tablosu & Altın Nisaplar • 32 Gerekçeli Cevap Kutusu • Kritik Madde/Karar Dizini • 25 D/Y Tuzağı  
+> **İçerik:** Sınav Rehberi & Kapsam Haritası • 5 Öğrenme Tekniği (Feynman 30 sn Özeti, Akrostiş/Hafıza Kodları, Karar Ağaçları, Aktif Hatırlama, 7 Günlük Aralıklı Tekrar) • 6 Bölümlük Yoğunlaştırılmış Özet • 10 Karşılaştırma Tablosu & Altın Nisaplar • 32 Gerekçeli Cevap Kutusu • Kritik Madde/Karar Dizini • 25 D/Y Tuzağı  
 > **Biçimler:** Web / Yazdırılabilir A4 HTML • Tek Kaynak Markdown • EPUB3  
 > **Sorumluluk Notu:** Ham ders notlarındaki OCR/yazım hataları temizlenmiş, ders içi düzeltmeler (DUYURU 2: halk egemenliği bölünebilir fakat devredilemez; `06` CBK münhasır alan düzeltmesi) doğru haliyle yansıtılmıştır. Asıl kaynak [Tam Ders Notları](../../anayasa/index.html) arşividir.
 
@@ -54,11 +54,73 @@ Ezber cümleleri yerine hukuki akıl yürütme puan getirir. Her kurgusal olay v
 | **Bölüm 6** *(s. 170–172)* | **md. 104/17 münhasır alan düzeltmesi**; CBK ile düzenleneceği yazan 4 madde (md. 104/9, 106/11, 108/son, 118/son) münhasır mı?; sadece *“kanunla düzenlenir”* yazan maddeler (md. 123/1, 131/son, 133/1) CBK ile düzenlenebilir mi? *(cevapsız)* | md. 7 ve 87 (yasamanın genelliği) ile md. 104/17’de CBK lehine istisna olmadığından bu 4 alanda da kanun çıkarılabilir; md. 68’deki *“ancak kanunla”* / *“kanunla”* tutarsızlığı nedeniyle münhasır alan yorumunda lafız tek başına yeterli değildir. |
 | **Bölüm 6** *(s. 193–194)* | **OHAL ilanı** (CB kararı ve TBMM onayı) ile **OHAL süresince idari işlemler** yargı denetimine tabi midir? | CB ilanı (TBMM onaylamadan önce) **idari işlemdir → Danıştay** süre ve yer yönünden *hukukilik denetimi* yapabilir, *yerindelik denetimi* yapamaz (md. 125/4; 1970 Danıştay kararı). TBMM onayı **parlamento kararıdır → AYM denetimi dışı** (3 istisna dışında). OHAL’de idari işlemler ise **md. 125/1** gereği yargı denetimine tabidir. |
 
+### 1.5. Öğrenme Teknikleri Rehberi ve 7 Günlük Aralıklı Tekrar Çizelgesi
+
+| Teknik | Nasıl Kullanılır? | Anayasa Hukuku (1. Dönem)’de Neden İşe Yarar? |
+| :--- | :--- | :--- |
+| **1. Feynman Özeti (30 sn)** | Her bölümün başındaki ipucu kutusunu kapatıp konuyu hukuk bilmeyen birine 3–4 yalın cümlede anlat. | Soyut kuramları (*meşruluk*, *temel norm*, *yasama yetkisinin ilkelliği*, *münhasır kanun alanı*) ezberden çıkarıp sezgiye oturtur. |
+| **2. Akrostiş / Hafıza Kodları** | Çok maddeli listeleri kısa harf kodlarıyla (`P-Y-T-D-N`, `S-T-I`, `İ-K-B-D`, `G-İ-D`, `İ-D-Ü`, `D-P-İ`) ve altın nisap zinciriyle (`200–151–301–360–400`) çağır. | Klasik sorularda tek bir unsuru ya da istisnayı atlamak puan kaybettirir; kodlar eksik unsur bırakmayı önler. |
+| **3. Karar Ağaçları** | Kurgusal olayı okurken karar ağacı kutularındaki dalları yukarıdan aşağıya madde madde takip et. | *Seçimden önce mi sonra mı?*, *kanun mu parlamento kararı mı?*, *olağan CBK mı OHAL CBK mı?*, *OHAL ilanı mı idari işlem mi?* ayrımlarını hızlandırır. |
+| **4. Aktif Hatırlama** | Her bölüm sonundaki 4 soruyu nota bakmadan yazılı yanıtla; ardından kısa kontrol anahtarıyla ve açılır cevap kutusu çözümleriyle karşılaştır. | Pasif okumanın yarattığı *“biliyorum”* yanılsamasını kırar ve madde + ölçüt + uygulama refleksini güçlendirir. |
+| **5. Aralıklı Tekrar** | Aşağıdaki 7 günlük çizelgeyle 6 bölümü, 10 tabloyu, 24 klasik soruyu, 8 pratiği ve 25 D/Y tuzağını artan aralıklarla tekrar et. | Son gece yüklenmesini önler; 188 sayfalık kavram, nisap ve içtihat ağını kalıcı hafızaya taşır. |
+
+#### 7 Günlük Aralıklı Tekrar Çizelgesi
+
+| Gün | Ana Odak | Aktif Görev | Süre |
+| :--- | :--- | :--- | :--- |
+| **1. Gün** | Bölüm 1 + Tablo 1–2 | İlkel toplum, Weber/Easton, DUYURU 2 (halk egemenliği) ve 1982 md. 175 nisaplarını kâğıda dök; bölüm sonu 4 sorusunu çöz. | 75–90 dk |
+| **2. Gün** | Bölüm 2 + Tablo 3–4 | Bölüm 1 hafıza kodlarını 10 dk yokla; md. 90/5 çatışma çözümünü, md. 104/17 düzeltmesini ve İngiltere–ABD–Fransa–Osmanlı belgelerini karşılaştır. | 75–90 dk |
+| **3. Gün** | Bölüm 3 + Tablo 5–6 | 1876–1982 evrimini zaman çizgisine çiz; seçilme yeterliliği karar ağacını kapatıp çiz, md. 83–85 ile İçtüzük md. 160/6 ve YSK/AYM kararlarını özetle. | 90 dk |
+| **4. Gün** | Bölüm 4 + Tablo 7–9 | Bölüm 1–3’ün zorlandığın 3 başlığını yokla; TBMM yeter sayılarını (200/151/301/360/400), md. 106/2–3 geçici vekâlet tartışmasını ve CB sorumluluğunu çalış. | 90 dk |
+| **5. Gün** | Bölüm 5 + Tablo 7–9 | Kanun yapım 4 aşamasını, bütçe–kesinhesap sürelerini, kanun vs. parlamento kararı (3 AYM istisnası) ayrımını ve 4 denetim yolunu ezberden yaz. | 90 dk |
+| **6. Gün** | Bölüm 6 + Tablo 10 | KHK / olağan CBK / OHAL CBK / yönetmelik tablosunu yeniden doldur; OHAL yargı denetiminin 3 aşamasını (Danıştay, AYM, md. 125/1) ve 1991/2003–2016 AYM dönüşünü çiz. | 90 dk |
+| **7. Gün** | Tam Prova (24 Klasik Soru + 8 Pratik + Dizin + 25 D/Y) | Pratik 1–4 ve Pratik 5–8’i süre tutarak 3 adımlı gerekçeyle yaz; Soru 1–24’te zayıf kalan maddeleri Kritik Madde/Karar Dizini ve 25 D/Y tuzağıyla kapat. | 120–150 dk |
+
 ---
 
 ## 2. 6 Bölümlük Yoğunlaştırılmış Ders Özeti (Not s. 7–194) {#ders-ozeti}
 
 ### Bölüm 1: Siyasal İktidar, Devlet, Anayasa ve Normlar Hiyerarşisine Giriş (Not s. 7–43)
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+Devlet, karmaşıklaşan toplumun üretim ve güvenlik ihtiyacını sürdürmek için iktidarın kişiden kopup kurumsallaşmış hâlidir. Siyasal iktidar diğer otoritelerden tüm toplumu etkilemesi, zor kullanma tekelini elinde tutması ve halkın rızasına (*meşruluk*) dayanmasıyla ayrılır. Devletin dört ana direği ülke, halk/ulus, tüzel kişilik (süreklilik) ve egemenliktir; egemenlik halkta olduğunda bile (DUYURU 2) bölünebilir fakat devredilemez. Anayasa ise bu iktidarı örgütleyen, temel haklarla sınırlayan ve Kelsen piramidinin tepesinde altındaki tüm kurallara geçerlilik veren en üst normdur.
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **İlkel Toplumun 5 Özelliği — `P-Y-T-D-N`:** **P**azardan yoksun · **Y**azıdan yoksun · **T**arihten yoksun · **D**evletten yoksun · **N**üfusun dengede tutulması.
+- **Siyasal İktidarın 4 Niteliği — `G-B-Z-M`:** **G**eleceğe yönelik karar · **B**ütün gruplara etki · **Z**or/kamu gücü tekeli · **M**eşruluk (onay/rıza).
+- **Weber (3 Tip) — `G-H-K` / Easton (3 Kaynak) — `İ-Y-L`:** Weber: **G**eleneksel, **H**ukuki (ussal), **K**arizmatik. Easton: **İ**deolojik, **Y**apısal, **L**iderin kişisel nitelikleri.
+- **Anayasa Sınıflama Eksenleri — `M/Ş - K/E - Y/T - Ç/K`:** **M**addi/**Ş**ekli · **K**atı/**E**snek (1921 tek esnek!) · **Y**azılı/**T**eamüli · **Ç**erçeve/**K**azuistik.
+- **Anayasa Değişikliği (md. 175) — `200–360–400`:** **200** (1/3) teklif → **360** (3/5) zorunlu referandum → **400** (2/3) ihtiyari referandum.
+:::
+
+#### Karar Ağacı
+
+```text
+DEVLET, EGEMENLİK VE ANAYASA TÜRÜ ANALİZİ
+│
+├─► 1. Siyasal iktidar mı, başka bir otorite mi?
+│     ├─ Tüm toplum üzerinde etki + zor gücü tekeli + meşruluk → SİYASAL İKTİDAR
+│     └─ Yalnız alt grup / hukuken zorlanamayan etki → DİĞER OTORİTE (Ali Koç örneği)
+│
+├─► 2. Demokratik egemenlik kuramı hangisi?
+│     ├─ Soyut ulus, sınırlı oy, emredici vekâlet yasağı → ULUSAL EGEMENLİK
+│     └─ Somut halk, genel oy, emredici vekâlet (Rousseau) → HALK EGEMENLİĞİ
+│          └─ DİKKAT (DUYURU 2): Bölünebilir FAKAT devredilemez!
+│
+├─► 3. Anayasa kuralı mı? Maddi / şekli ayrımı:
+│     ├─ Devletin şekli, organlar veya temel haklarla mı ilgili?
+│     │    └─ EVET → MADDİ ANAYASA (seçim kanunu, İçtüzük dahil)
+│     └─ “Anayasa” adlı metinde belli usulle mi yer alıyor?
+│          └─ EVET → ŞEKLİ ANAYASA (her şekli anayasa yazılıdır)
+│
+└─► 4. Değiştirme usulü olağan kanundan zor mu? (Türk anayasaları)
+      ├─ HAYIR → ESNEK (yalnızca 1921 Teşkilat-ı Esasiye)
+      └─ EVET → KATI / SERT
+           ├─ 1924: Sert, uzun, çerçeve (105 md.)
+           ├─ 1961: Sert, ilk kazuistik (157 md., çoğulcu kırılma)
+           └─ 1982: Daha sert, kazuistik (177 md.; md. 175: 200/360/400)
+```
 
 #### Anayasa Hukukunun “Öğretilmesi” (Not s. 7)
 Ders müfredatı iki döneme ayrılır: **1. Dönem (Genel Esaslar)** siyasal iktidar, devlet, devlet biçimleri, hükümet sistemleri, erkler ayrılığı, demokrasi, seçim sistemleri ve anayasa yargısını; **2. Dönem (Türk Anayasa Hukuku)** ise Osmanlı anayasal gelişmeleri, Cumhuriyet dönemi anayasaları, devlet nitelikleri, temel hak ve özgürlükler, yasama (TBMM), yürütme (CB) ve yargıyı (AYM) kapsar.
@@ -110,9 +172,55 @@ Ders notu (s. 13) devletin unsurlarını beş başlıkta listeler *(süreklilik,
 - **Anayasanın İşlevleri:** *(1) Hukuksal işlev* (örgütlenme), *(2) Siyasal işlev* — **kuruculuk** *(asli kurucu iktidar)* ve **bütünleştirme** *(Başlangıç, temel değerler, bayrak/dil/devlet biçimi)*, *(3) Temel haklarla iktidarı sınırlama* *(1961 > 1982 ilk biçim)*, *(4) Yönlendiricilik* *(program hükümleri; ABD’de yok)*, *(5) Siyasal istikrar* *(katılıkla ilişkilidir ama tek başına yeterli değildir — 1924 sonrası Türkiye)*, *(6) Meşruluk sağlama*.
 - **Normlar Hiyerarşisine Giriş (Not s. 43):** Avusturyalı hukukçu **Hans Kelsen** normları *doğal normlar* (nedensellik ilkesi) ve *normatif/toplumsal kurallar* (ereksellik/amaçsallık ilkesi) olarak ayırır. Hukuk piramidinde her alt norm geçerliliğini bir üst normdan alır ve ona aykırı olamaz.
 
+#### Aktif Hatırlama — Kendini Sına
+
+1. “Her iktidar bir otoritedir fakat her otorite bir iktidar değildir” önermesini örnekleyip Weber’in üç otorite tipini itaat odağı (kişi vs. makam) ve süreklilik yönünden ayırt edin.
+2. Ulusal egemenlik ile halk egemenliği arasındaki üç temel farkı yazın ve DUYURU 2’nin düzelttiği kritik cümleyi eksiksiz belirtin.
+3. 1961 Anayasası md. 4, 1921 ve 1924’teki egemenlik anlayışından hangi iki kırılmayla ayrılır?
+4. 600 üyeli TBMM’de oturuma 500 vekil katılıyorsa basit salt çoğunluk ile üye tamsayısının salt çoğunluğu kaçtır; 1982 md. 175’te 360 ve 400 oy hangi referandum sonucunu doğurur?
+
+- **Kısa ipucu / kontrol anahtarı:** (1) İktidar zor/etki ilişkisi, otorite ise emretme kudretidir (bilgelerin cahiller üzerindeki meşru olmayan otoritesi iktidar değildir). Weber: geleneksel (kişiye itaat/sınırsız), hukuki/ussal (makama itaat/hukukla sınırlı), karizmatik (kişisel nitelik/yaşamla sınırlı ve geçici). (2) Soyut ulus–emredici vekâlet yasağı–klasik sınırlı oy vs. somut halk–emredici vekâlet–genel oy; **DUYURU 2: Halk egemenliği bölünebilir fakat devredilemez.** (3) Egemenlik anayasayla sınırlandı ve TBMM tek temsilci olmaktan çıkıp yetkili organlar eliyle kullanım (çoğulcu demokrasi) geldi. (4) Basit salt çoğunluk **251**, üye tamsayısı salt çoğunluğu **301**; md. 175: **360** (3/5) zorunlu halkoyu (CB isterse geri gönderir), **400** (2/3) ihtiyari halkoyu.
+
 ---
 
 ### Bölüm 2: Normlar Hiyerarşisi, Anayasacılık Hareketleri ve Osmanlı Anayasal Belgeleri (Not s. 44–74)
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+Kelsen’in piramidinde her kural gücünü bir üstündeki kuraldan alır; en tepedeki Anayasa bile varsayımsal bir *temel norm*dan beslenir ve 1982 sisteminde kanunlar CBK’ların üstündedir (md. 104/17). Uluslararası temel hak sözleşmeleri kanunla çatıştığında ise *daha güvenceli/lehe olan* kural uygulanır (md. 90/5). Tarihsel olarak anayasacılık, feodaliteden çıkıp zenginleşen burjuvazinin kralın keyfi gücünü sınırlama mücadelesidir: İngiltere’de belgelerle, ABD’de yazılı federal başkanlıkla, Fransa’da ulusal egemenlikle kurumsallaşmıştır. Osmanlı’da ise tımar düzeni güçlü bir burjuvazi doğurmadığından Sened-i İttifak, Tanzimat ve Islahat adımları sınırlı ve çoğu kez merkez ya da dış baskı kaynaklı kalmıştır.
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **Normlar Piramidi (Yukarıdan Aşağı) — `A-T-K-İ-C-Y`:** **A**nayasa (md. 11) → **T**HÖDUA (md. 90/5, güvenceli yorum) → **K**anun (≈ olağan antlaşma) → **İ**BK → **C**BK (md. 104/17) → **Y**önetmelik (md. 124).
+- **Sanayileşmenin 4 Aşaması — `A-L-E-F`:** **A**ile → **L**onca → **E**ve iş verme → **F**abrika (17. yy İngiltere).
+- **İngiliz Anayasal Belgeleri — `M-P-H-H-B`:** **M**agna Carta (1215) → **P**etition of Right (1628) → **H**ükümet Aracı (1654) → **H**abeas Corpus (1679) → **B**ill of Rights (1689).
+- **Batı Anayasacılığının 3 Ortak Değeri — `U-H-H`:** **U**ssallık/laiklik · **H**oşgörü/çoğulculuk · **H**ukukilik (sınırlı yetki).
+- **Osmanlı Belgeleri — `S-T-I`:** **S**ened-i İttifak (1808, merkez, kurul yok) → **T**anzimat (1839, tek taraflı, Kur’an atfı var) → **I**slahat (1856, dış baskı, Kur’an atfı yok).
+:::
+
+#### Karar Ağacı
+
+```text
+NORM ÇATIŞMASI VE ANAYASAL BELGE AYRIMI
+│
+├─► 1. İki norm çatışıyor: Hangi basamaktalar?
+│     ├─ Anayasa vs. Kanun → ANAYASA ÜSTÜNDÜR (md. 11/1-2; hâkim yorumu md. 138/1)
+│     ├─ Kanun vs. Olağan antlaşma → EŞDÜZEYDİR (md. 90/5)
+│     ├─ Kanun vs. THÖDUA (temel hak antlaşması) → md. 90/5
+│     │    └─ Temel hakkı daha çok koruyan / suçlu lehine hüküm (ör. müebbet > idam)
+│     ├─ Kanun vs. CBK → KANUN ÜSTÜNDÜR (md. 104/17)
+│     │    └─ Münhasıran kanunla öngörülen konuda CBK ÇIKARILAMAZ!
+│     └─ Kanun/CBK vs. Yönetmelik → KANUN/CBK ÜSTÜNDÜR (md. 124/1; tüzük kalktı)
+│
+├─► 2. Toplum sözleşmesi düşünürü kim?
+│     ├─ Güvenlik için TÜM haklar devredilir (mutlak monarşi) → HOBBES
+│     └─ Yaşam/özgürlük/mülkiyet devredilmez; direnme hakkı var → LOCKE
+│          └─ Yasama + yürütme + federatif güç (Montesquieu: yasama/yürütme/yargı)
+│
+└─► 3. Osmanlı belgesi mi? Magna Carta ile karşılaştır:
+      ├─ 1808 Sened-i İttifak → Merkez girişimi, 7 md., 25 soylu kurul YOK, uygulanmadı
+      ├─ 1839 Tanzimat → Tek taraflı ilk kendini sınırlama; ifade/basın/toplantı eksik
+      └─ 1856 Islahat → Dış baskı (Paris Antl.), gayrimüslim eşitliği, Kur’an atfı yok
+```
 
 #### Kelsen’in Temel Normu ve 1982 Anayasası’nda Normlar Hiyerarşisi (Not s. 44–46)
 - **Temel Norm** (*Grundnorm*): Kelsen’e göre piramidin tepesindeki Anayasa da geçerliliğini pozitif olmayan, **varsayımsal (hipotetik)** bir temel normdan alır *(ör. ilk monarkın/parlamentonun anayasası)*. Ulusal ve uluslararası hukuk ayrımı yoktur; devrimle etkin yeni bir düzen kurulursa yeni temel norm geçerli olur.
@@ -157,9 +265,59 @@ Anayasacılık, 18. yy’dan itibaren güçlenen **burjuvazinin** siyasal iktida
 - **1856 Islahat Fermanı:** **Dış baskı ürünüdür** (Kırım Savaşı sonrası Paris Antlaşması atfı). Gayrimüslim ruhani ayrıcalıkları, karma mahkemeler, aleni yargılama, tanıklık eşitliği, işkence yasağı, iltizamın kaldırılması ve vergi eşitliği. **Giriş farkı:** Tanzimat bozulmayı *Kur’an’dan uzaklaşmaya* bağlarken, Islahat’ın girişinde Kur’an’a ve eski düzene atıf yoktur.
 - **Islahat Hareketleri (Not s. 74):** *Meclis-i Vala-yı Ahkam-ı Adliye (1837)* 1853’te ikiye ayrıldı; 1868’de **Divan-ı Ahkam-ı Adliye** (*Yargıtay’ın nüvesi*) ve **Şura-yı Devlet** (*Danıştay’ın nüvesi*) adını aldı. **Meclis-i Vükela** ise *Bakanlar Kurulu’nun* nüvesidir. Kanunlaşma: *1840 Ceza, 1850/1860 Ticaret, 1858 Arazi, 1868 Mecelle, 1880 Ceza Usul*. Taşrada idari (vali), mali (muhassıl/defterdar), adli (ulema) ayrışma; köle pazarı/cizye düzenlemesi ve dinden dönme idamının kaldırılması.
 
+#### Aktif Hatırlama — Kendini Sına
+
+1. Bir temel hak antlaşması (THÖDUA) idam, TCK ise müebbet hapis öngörüyorsa md. 90/5 uyarınca hangisi uygulanır ve gerekçesi nedir?
+2. Anayasa md. 104/17’deki düzeltilmiş kuralı tam cümleyle yazın; 2017 sonrasında normlar piramidinden hangi iki kavram çıkarılmıştır?
+3. İngiltere’deki iki meclislilik ile ABD’deki iki meclislilik hangi temsil temeliyle ayrılır? 1776 Bağımsızlık Bildirgesi ile 1789 İnsan ve Yurttaş Hakları Bildirgesi’nin birer “ilk”ini söyleyin.
+4. Sened-i İttifak’ı Magna Carta’dan ayıran iki temel fark ile Tanzimat Fermanı’nı Islahat Fermanı’ndan ayıran giriş ve kaynak farkını belirtin.
+
+- **Kısa ipucu / kontrol anahtarı:** (1) **TCK (müebbet)** uygulanır; md. 90/5 kör/otomatik üstünlük değil, temel hakkı daha fazla güvence altına alan / suçlu lehine olan hükmün uygulanması şeklinde yorumlanır. (2) **“Anayasa’da münhasıran kanunla düzenlenmesi öngörülen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz.”** 2017’de **Başbakanlık ve tüzük** (ayrıca KHK) kaldırılmıştır. (3) İngiltere *sınıfsal* (Avam/Lordlar), ABD *federal* (halk/eyaletler); 1776’da ilk kez **direnme hakkı**, 1789’da siyasal sistemde ilk kez **ulusal egemenlik** ve Montesquieu güçler ayrılığı. (4) Sened-i İttifak taşra dayatması değil merkez (Alemdar Mustafa Paşa) girişimidir ve **25 kişilik denetim kurulu yoktur**; Tanzimat tek taraflı ve Kur’an’dan uzaklaşmaya atıflıdır, Islahat ise dış baskı ürünüdür ve girişinde Kur’an’a/eski düzene atıf yoktur.
+
 ---
 
 ### Bölüm 3: Türk Anayasa Tarihi, TBMM Seçimleri ve Milletvekilliği Statüsü (Not s. 75–108)
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+Türk anayasa tarihi 1876’nın mutlak vetolu ilk metninden başlayıp 1909’da parlamenter monarşiye, 1921’in esnek meclis hükümetine, 1924’ün yargı denetimsiz çerçeve yapısına, 1961’in çoğulcu/özgürlükçü fren mekanizmalarına ve 1982’nin otorite öncelikli kazuistik sistemine uzanır. Milletvekilliği sıfatı oy verme bittiğinde (Pazar 17.00) kazanılır; and içme sıfatı başlatmaz, göreve başlama koşuludur. Seçilme yeterliliğindeki eksiklik seçimden *önce* varsa YSK tam kanunsuzlukla tutanağı iptal eder, seçimden *sonra* kaybedildiyse TBMM karar verir. Vekili koruyan iki kalkan ise mutlak/sürekli *yasama sorumsuzluğu* (md. 83/1) ve nisbi/geçici *yasama dokunulmazlığı* (md. 83/2–5) olup kaldırma ve bazı düşme kararları 7 günde AYM’ye taşınabilir (md. 85).
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **1876–1982 Kilit Etiketler — `M-P-E-F-K-R`:** **1876** Mutlak veto/md. 113 · **1909** Parlamenter monarşi (2/3 veto) · **1921** Esnek meclis hükümeti · **1924** Fonksiyonlar ayrılığı/AYM yok · **1961** Kazuistik/çoğulcu/AYM · **1982** Rasyonelleştirilmiş parlamentarizm (2017 monist).
+- **Ara Seçim İstisnaları (md. 78) — `30–30–90–1`:** 30 ay geçmeden ve 1 yıl kala yapılmaz; istisnalar **%5 (30 vekil)** boşalma (3 ayda karar) ve **il/çevre vekilsiz** kalma (90 günden sonraki ilk pazar).
+- **TBMM İşlemiyle Düşme (md. 84) — `İ-K-B-D`:** **İ**stifa (84/1, 7 gün) · **K**esin hüküm (84/2, bildirim) · **B**ağdaşmayan görev (84/3, gizli oy) · **D**evamsızlık (84/4, 1 ayda 5 birleşim, **301**).
+- **Sorumsuzluk vs. Dokunulmazlık (md. 83) — `M-S-V-K` vs. `N-G-V-K`:** Sorumsuzluk **M**utlak, **S**ürekli, **V**azgeçilmez, **K**aldırılamaz; Dokunulmazlık **N**isbi, **G**eçici, **V**azgeçilmez, **K**aldırılabilir.
+- **md. 85 AYM Takvimi — `7–15`:** Başvuru **7 gün**, AYM kesin kararı **15 gün** (dokunulmazlık kaldırma + md. 84/1, 3, 4).
+:::
+
+#### Karar Ağacı
+
+```text
+SEÇİLME YETERLİLİĞİ, DÜŞME VE YASAMA BAĞIŞIKLIĞI (md. 76–85)
+│
+├─► 1. Seçilme yeterliliği eksikliği ne zaman ortaya çıktı?
+│     ├─ Seçimden ÖNCE zaten yoktu → YSK (tam kanunsuzluk; Bahattin Şeker 1999)
+│     │    └─ Yurt dışı mahkûmiyeti toplam >1 yıl hapis ise yine engeldir!
+│     └─ Seçimden SONRA kaybedildi → TBMM (Merve Safa Kavakçı 1999)
+│
+├─► 2. Vekil belediye başkanı seçilirse? (md. 76/son; 2839 s. K. md. 18)
+│     └─ 15 günde tercih yapmazsa vekillik sürer; 2. aday başkan olur.
+│
+├─► 3. Vekil kürsüdeki söz/oy/düşünce yüzünden mi sorumlu tutuluyor?
+│     ├─ EVET → YASAMA SORUMSUZLUĞU (md. 83/1; 1689 Bill of Rights)
+│     │    └─ Mutlak ve kaldırılamaz; ANCAK 3 tartışmalı sınır:
+│     │         ├─ Genel Kurulun dışarıda tekrar yasağı kararı
+│     │         ├─ Ceza değil hukuk (tazminat) davası
+│     │         └─ Disiplin cezaları: İçtüzük md. 161/3 ve md. 160/6 (döviz/pankart)
+│     └─ HAYIR (suç iddiası) → YASAMA DOKUNULMAZLIĞI (md. 83/2–5; 1790 Fransa)
+│          ├─ İstisna 1: Ağır cezalı suçüstü → Koruma YOK
+│          ├─ İstisna 2: Seçim öncesi başlanmış md. 14 → Koruma YOK
+│          └─ Kural: Karma Komisyon → 5 kişilik Hazırlık → Genel Kurul (grup yasak)
+│
+└─► 4. AYM’ye md. 85 başvurusu mümkün mü? (7 gün başvuru / 15 gün karar)
+      ├─ Dokunulmazlık kaldırma veya md. 84/1, 3, 4 düşme → EVET
+      └─ md. 84/2 (kesin hüküm bildirimi) → HAYIR (kapsam dışı)
+```
 
 #### Türk Anayasa Tarihi: 1876’dan 1982’ye (Not s. 75–86)
 - **1876 Kanun-ı Esasi:** İlk yazılı anayasa; teokratik, anayasa üstünlüğü var, egemenliğin kaynağı belirtilmez. **Meclis-i Umumi** iki kanatlıdır: *Heyet-i Ayan* (padişah atar) ve *Heyet-i Mebusan* (50.000 erkek = 1 temsilci). *Meclis-i Vükela* padişaha sorumludur. Yasama girişimi izne, taslak *Şura-yı Devlet*’e, onay her iki meclise ve **padişahın mutlak vetosuna** bağlıdır. **Haklar:** Eşitlik, kişi özgürlüğü, işkence/müsadere yasağı, konut, din/ibadet, girişim, mülkiyet, dilekçe, kamu hizmeti, vergi. **Yargı güvenceleri:** İddia/savunma, kanuni hâkim/görevden kaçamama, olağanüstü mahkeme yasağı. Buna karşın **md. 113** sürgün yetkisi tanıdı; ilk seçimler anayasaya aykırı biçimde 80 Müslüman / 50 gayrimüslim kontenjanıyla yapıldı. 30 yıllık tatil sonrası İttihat ve Terakki (1889) baskısıyla 1908 seçimleri yapıldı. **İlkler (1909):** İlk güvenoyu (*13 Ocak 1909, Kamil Paşa*), ilk güvensizlikle düşme (*14–15 Şubat 1909, Kamil Paşa*), ilk hükümet programı ve kuruluş güvenoyu (*Hüseyin Hilmi Paşa*), ilk “ulusal egemenlik” (*hakimiyeti milliye*) vurgusu (*Ahmet Rıza Paşa*).
@@ -190,7 +348,56 @@ Anayasacılık, 18. yy’dan itibaren güçlenen **burjuvazinin** siyasal iktida
 - **Yargısal Denetim (md. 85):** 1961’de gelmiştir. **Dokunulmazlığın kaldırılması** ve **md. 84/1, 3, 4** (istifa, bağdaşmayan görev, devamsızlık) düşme kararlarına karşı karar tarihinden itibaren **7 gün** içinde ilgili veya başka bir milletvekili AYM’ye başvurabilir; AYM **15 gün** içinde kesin karar verir *(usul ve açık keyfilik denetimi)*.
 - **Mali Statü (md. 86):** Aylık ödenek en yüksek Devlet memurunun (*Cumhurbaşkanlığı İdari İşler Başkanı*) ödeneğini, yolluk ödeneğin yarısını aşamaz; T.C. Emekli Sandığı ile ilgilendirilirler.
 
+#### Aktif Hatırlama — Kendini Sına
+
+1. 1876–1982 anayasalarından hangisi tek esnek, hangisi ilk kazuistik, hangisi güçler birliği–fonksiyonlar ayrılığına dayanır; 1909 değişikliklerinin yürütme/veto açısından getirdiği iki temel dönüşüm nedir?
+2. Seçimden *önce* var olan seçilme yeterliliği yokluğu ile seçimden *sonra* oluşan kayıpta yetkili organlar kimlerdir? Birer ders içi karar örneği yazın.
+3. Milletvekilliği sıfatı hangi anda kazanılır (*Mehmet Cihat Özönder*, YSK 2007/716)? And içmenin hukuki işlevi ve md. 84/4 devamsızlıktan düşmenin şartları/nisabı nedir?
+4. Yasama sorumsuzluğunun mutlaklığına rağmen derste tartışılan İçtüzük md. 160/6, sarı-yeşil-kırmızı başörtüsü örneği ve *Çağlar Demirel* kararının (B. No. 2017/5221) işaret ettiği gerilim nedir?
+
+- **Kısa ipucu / kontrol anahtarı:** (1) Tek esnek: **1921**; ilk kazuistik: **1961**; güçler birliği–fonksiyonlar ayrılığı: **1924**. 1909: Meclis-i Vükela **Meclis-i Mebusan’a sorumlu** oldu ve mutlak veto **2/3 güçleştirici vetoya** döndü (ayrıca md. 113 sürgün yetkisi kalktı). (2) Seçimden *önce*: **YSK (tam kanunsuzluk)** — *Bahattin Şeker* (1999; ayrıca *Hatip Dicle* 2011 eleştirisi); seçimden *sonra*: **TBMM** — *Merve Safa Kavakçı* (1999). (3) **Oy verme işleminin bittiği anda** (Pazar 17.00); and içme göreve başlamanın ve haklardan yararlanmanın koşuludur. md. 84/4: 1 ayda özürsüz/izinsiz toplam **5 birleşim** + Başkanlık Divanı tespiti + Genel Kurul **301** salt çoğunluk. (4) md. 83/1 mutlak koruma tanırken İçtüzük md. 160/6 (döviz/pankart) disiplin cezası getirir; başörtüsü örneği sembolik/söz dışı ifadenin kapsamını tartışmaya açar; AYM *Çağlar Demirel* kararında Meclis dışı sözlerin Meclis’tekinin aynısı olmadığı değerlendirmesini esas alarak sorumsuzluğu mutlak işletmemiştir.
+
 ### Bölüm 4: TBMM’nin İç Yapısı, Yasama Fonksiyonu ve Yürütmeye Giriş (PDF s. 103–129 / Not s. 109–135)
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+TBMM yürütmeden bağımsız çalışabilmek için kendi içtüzüğünü yapar (*yöntemsel bağımsızlık*, md. 95/1); Başkanlık Divanı, parti grupları (en az 20 vekil), Danışma Kurulu ve komisyonlar bu mutfağı döndürür. Genel Kurul 200 vekille toplanır, 151’in altında karar alamaz ve md. 87 uyarınca esasen şekli ölçütle çalışır; ancak AYM yargıdan kaçırılmak istenen düzenlemelerde maddi ölçüte başvurur. 2017 ile yürütme 1876 ve 1921 gibi yeniden tekçi (*monist*) olmuş, tüm yürütme yetki ve görevi halkın 5 yıllığına seçtiği Cumhurbaşkanında toplanmıştır. Cumhurbaşkanı geçici olarak ayrıldığında bir yardımcısını vekil bırakır (md. 106/3), fakat tüm yetkileri sınırsızca kullanma tartışması açıktır; cezai sorumlulukta ise görev/kişisel suç ayrımı kalkmış ve 301–360–400 zinciri getirilmiştir (md. 105).
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **Başkanlık Divanı (md. 94, İçt. md. 9) — `1–4–7–3 = 15 (2+3)`:** **1** Başkan · **4** Başkanvekili · **7** Katip Üye · **3** İdari Amir; **2+3 yıl**; seçim `5+5 gün`, turlar **400–400–301–en çok oy**.
+- **Olağanüstü Toplantı (md. 93) — `C-B-120`:** **C**umhurbaşkanı · **B**aşkan (doğrudan) · **120** vekil (1/5) yazılı istemi.
+- **Yasama Yetkisinin 3 Özelliği — `G-İ-D`:** **G**enellik · **İ**lkellik (aslilik) · **D**evredilmezlik (md. 7).
+- **CB Seçilme ve Adaylık (md. 101) — `40–Y–G–%5–100B`:** **40** yaş · **Y**ükseköğretim · Parti **G**rubu · **%5** oy alan parti · **100.000** seçmen (kendi kendine adaylık yok).
+- **CB Cezai Sorumluluk (md. 105) — `301–360–400`:** **301** önerge (1 ayda görüşme) → **360** gizli oy soruşturma açma → 15 kişilik komisyon → **400** gizli oy Yüce Divan.
+:::
+
+#### Karar Ağacı
+
+```text
+TBMM İŞLEYİŞİ, YASAMA ÖLÇÜTÜ VE CB VEKÂLETİ (md. 93–106)
+│
+├─► 1. Genel Kurul toplanıp karar alabilir mi? (md. 96; 600 vekil)
+│     ├─ Salonda <200 (1/3) → TOPLANAMAZ
+│     └─ Salonda ≥200 → Karar: katılanların salt çoğunluğu (en az 151!)
+│          └─ Divan üyeleri, çekimserler ve oy kullanmayanlar dahil!
+│
+├─► 2. Bir devlet işlemi hangi işleve girer?
+│     ├─ İçeriğe bak (Duguit — MADDİ): genel/soyut → yasama; bireysel → idari;
+│     │    iddia+tespit+yaptırım → yargı
+│     └─ Organa/usule bak (Carré de Malberg — ŞEKLİ): md. 87 esasen şekli
+│          └─ İstisna: AYM, yargıdan kaçan kararda MADDİ ölçüte bakar!
+│
+├─► 3. Türk anayasalarında yürütme tekçi mi, ikici mi?
+│     ├─ MONİST (tekçi): 1876 ilk, 1921, 2017 (md. 8, md. 104/1)
+│     └─ DÜALİST (ikici): 1909, 1923/1924, 1961, 1982 ilk
+│
+└─► 4. Cumhurbaşkanına vekâlet hangi hâlde doğdu? (md. 106/2–3)
+      ├─ Makam BOŞALMASI (ölüm/istifa/mahkûmiyet — 106/2) → En yaşlı CB yardımcısı
+      │    ├─ Genel seçime ≤1 yıl → Birlikte seçim (60. günü izleyen ilk Pazar)
+      │    └─ Genel seçime >1 yıl → 45 gün içinde yalnız CB (dönemden sayılmaz)
+      └─ GEÇİCİ AYRILMA (hastalık/yurt dışı — 106/3) → CB’nin seçtiği yardımcı
+           └─ CB yetkiyi sınırlayabilir; fesih/atama sınırı derste tartışmaya açık!
+```
 
 > **Kaynak ve Ders Bilgisi:** 1. Dönem 12. Hafta ve devamı (12.12.2018), AÜHF 1/B Anayasa Hukuku — Selin Hoca.
 
@@ -333,9 +540,61 @@ Kamu hukukunun temel ilkesi **yetki ve sorumlulukta paralellik**tir. Sorumluluk 
   - *Siyasal sorumluluk:* Yoktur (TBMM’nin 3/5 ile seçim yenilemesi tartışmalı olmakla birlikte klasik güvensizlik oyu değildir; asıl eleştiri, başkanlık tipi sert ayrılıkta karşılıklı yenileme yetkisinin tanınmış olmasıdır).
   - *Cezai sorumluluk:* **Görev suçu / kişisel suç ayrımı kaldırılmıştır**; her suç aynı rejime tabidir: TBMM üye tamsayısının **salt çoğunluğu (301)** ile önerge → en geç **1 ay** içinde görüşme → **3/5 (360) gizli oyla** soruşturma açılması → 15 kişilik komisyon → **2/3 (400) gizli oyla** Yüce Divana sevk. Soruşturma açılan CB **seçimleri yenileyemez** (md. 105/4) (PDF s. 129 / Not s. 135). *(Seçilmeye engel mahkûmiyet şartı ve görev sonrası devam hükmü Bölüm 5’tedir.)*
 
+#### Aktif Hatırlama — Kendini Sına
+
+1. Anayasa md. 96’daki “toplantıya katılanlar” hesabına kimler dahildir? Meclis Başkanı seçiminde 4 turun usul ve nisaplarını, ayrıca olağanüstü toplantı çağrı yetkisini kimlerin kullandığını yazın.
+2. Maddi ölçüt (*Duguit*) ile şekli ölçüt (*Carré de Malberg*) farkını açıklayın; AYM’nin kanun yerine parlamento kararı çıkarılması riskine karşı maddi ölçüte başvurmasının yararını gösterin.
+3. CB makamının boşalması (md. 106/2) ile geçici ayrılma (md. 106/3) hâllerinde kimin vekâlet edeceğini ayırt edin ve Selin Hoca’nın cevapsız bıraktığı geçici vekâlet sorusunu ifade edin.
+4. 1924, 1961, 1982 ilk biçimi ve 2017 değişikliklerinde CB’nin görev suçu / kişisel suç sorumluluğu nasıl değişmiştir? 2017’de soruşturma açılan CB’nin seçim yenileme yasağı hangi fıkradadır?
+
+- **Kısa ipucu / kontrol anahtarı:** (1) Kabul/ret verenlerin yanında **Başkanlık Divanı üyeleri**, **çekimserler** ve Genel Kurulda olup **hiç oy kullanmayanlar** dahildir. Meclis Başkanı: `5+5 gün`, 1–2. tur **400**, 3. tur **301**, 4. tur ilk iki adaydan en çok oy; olağanüstü toplantı: CB, doğrudan Başkan, **120 vekil (1/5)**. (2) Maddi ölçüt içeriğe (genel-soyut vs. bireysel vs. iddia/tespit/yaptırım), şekli ölçüt organa/usule bakar; TBMM bir kuralı yargı denetiminden kaçırmak için karar adıyla çıkarırsa AYM maddi ölçütle **maddi bakımdan kanun** sayıp denetler. (3) Boşalmada en yaşlı CB yardımcısı (106/2), geçici ayrılmada CB’nin belirlediği ve yetkisini sınırlayabildiği yardımcı (106/3); açık soru: geçici vekil seçim yenileme veya atama/görevden alma yapabilir mi? (4) 1924: vatana ihanet + kişisel dokunulmazlık var; 1961: vatana ihanet (1/3–2/3) + kişisel yok; 1982 ilk: vatana ihanet (1/3–3/4) + kişisel yok (*Kayıp Trilyon* olayı); 2017: ayrım kalktı (**301/360/400**), yenileme yasağı **md. 105/4**.
+
 ---
 
 ### Bölüm 5: Yasama Ek Dersleri, Yürütme Organları ve Yürütme Fonksiyonu (PDF s. 130–156 / Not s. 136–162)
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+Türkiye’de şekli kanun dört aşamada doğar: teklif, görüşme, son oylama (kabul) ve 15 günlük yayın/veto süreci; 2017’de kanun tasarısı kalkmış ve aksi yazmayan metinler 10 sayılı CBK ile yayımlandığı gün yürürlüğe girer olmuştur. Kanun dışında kalan Genel Kurul işlemleri *parlamento kararı*dır: CB onayına gitmez ve kural olarak AYM denetimi dışındadır; yalnız üç anayasal istisna (İçtüzük, dokunulmazlık kaldırma, üyelik düşürme) denetlenir. TBMM’de gensoru ve sözlü soru kalkmış, yaptırımsız üç bilgi aracı ile CB yardımcıları/bakanlara yönelik Meclis soruşturması kalmıştır. DDK 2017’de icraî hâle gelmiş, MGK ise danışma kurulu kalmıştır; yürütmenin düzenleyici işlemleri şeklen yürütme, madden yasama sayılır.
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **Genel Yasama Süreci (4 Aşama) — `T-G-K-Y`:** **T**eklif (md. 88; reddedilen 1 yıl yok, dönem sonu kadük) → **G**örüşme → **K**abul (son oylama; md. 148 şekil) → **Y**ayın/yürürlük (md. 89: 15 gün, 301 aynen kabul).
+- **600 Vekil Altın Nisapları — `200–151–301–360–400`:** **200** toplantı (1/3) · **151** en düşük karar (1/4+1) · **301** salt çoğunluk · **360** (3/5: af, yenileme, anayasa zorunlu ref., soruşturma açma) · **400** (2/3: anayasa ihtiyari ref., Yüce Divan, Bşk. 1–2. tur).
+- **AYM’nin Denetlediği 3 Parlamento Kararı — `İ-D-Ü`:** **İ**çtüzük ve değişiklikleri (md. 148/1) · **D**okunulmazlığın kaldırılması (md. 85) · **Ü**yeliğin düşürülmesi (md. 84/1, 3, 4 ve md. 85).
+- **Kalan 4 Denetim Aracı (md. 98–100) — `G-A-S-Y`:** **G**enel görüşme (20 vekil/grup) · Meclis **A**raştırması · Meclis **S**oruşturması (CBY/bakan: 301–360–400) · **Y**azılı soru (1 vekil, CBY/bakana, 15 gün).
+- **Bütçe ve Kesinhesap Takvimi (md. 161) — `75–55 / 6–75`:** Bütçe: **75 gün** önce CB sunar, komisyon **55 gün** · Kesinhesap: **6 ay** sonra CB sunar, Sayıştay **75 gün**.
+:::
+
+#### Karar Ağacı
+
+```text
+KANUN, PARLAMENTO KARARI VE YÜRÜTME ORGANLARI
+│
+├─► 1. TBMM işlemi kanun mu, parlamento kararı mı?
+│     ├─ KANUN (md. 88–89) → CB’ye 15 gün gider (yayım veya ret); AYM’ye açık
+│     │    ├─ 301 ile aynen kabul → CB yayımlamak zorunda (kısmi veto yok)
+│     │    └─ Yürürlük: aksine hüküm yoksa RG’de yayımlandığı gün (10 s. CBK md. 7)
+│     └─ PARLAMENTO KARARI (kanun dışı) → CB onayına gitmez; 3. kişiye yükümlülük yok
+│          ├─ Kural → AYM denetimi DIŞI
+│          └─ 3 İstisna (AYM’ye AÇIK):
+│               ├─ TBMM İçtüzüğü / değişiklikleri (md. 148/1)
+│               ├─ Dokunulmazlığın kaldırılması (md. 85)
+│               └─ Üyelik düşürme: istifa, bağdaşmayan görev, devamsızlık (md. 84–85)
+│
+├─► 2. Kanun konusu parlamento kararıyla düzenlenebilir mi?
+│     └─ HAYIR (norm hiyerarşisi, CB katılımı, yargı denetimi dışılık)
+│          └─ Tersi tartışmalı: baskın görüş evet; Teziç hayır
+│
+├─► 3. CBY / Bakan sorumluluğu hangi tür? (md. 106)
+│     ├─ Siyasal → Yalnızca CB’ye karşı (görevden alma)
+│     ├─ Cezai / Görev suçu → CB ile aynı (301/360/400; görev sonrası devam)
+│     ├─ Cezai / Kişisel suç → CB’den FARKLI: yasama dokunulmazlığı VAR (md. 106/10)
+│     └─ Hukuki → Kişisel genel mahkeme; görev idareye dava + rücu (md. 129/5)
+│
+└─► 4. Cumhurbaşkanlığı kurulu icraî mi?
+      ├─ DDK (md. 108) → 2017 sonrası İCRAÎ (idari soruşturma; yargı kapsam dışı)
+      └─ MGK (md. 118) → İcraî DEĞİL, danışma/öneri kurulu
+```
 
 > **Kaynak ve Ders Bilgisi:** 1. Dönem 13. Hafta — 1. ve 2. Ek Ders (12.12.2018, **Arş. Gör. Ali Erdem Doğan**) ile 19.12.2018 dersi (**Selin Hoca**).
 
@@ -417,9 +676,55 @@ TBMM üye tamsayısı Anayasa ile sabittir (**600**); boşalmalar hesabı deği�
 - **Türevsellik (Kanunilik İlkesi) ve İstisnaları:** Yürütme kural olarak *türevsel*dir: yasaya dayanır ve yasaya aykırı olamaz. 1924’te bile yalnızca tüzük yazılmasına karşın *Türk Parasının Kıymetini Koruma Kanunu* gibi **kural kararnameler** ile yürütmeye düzenleme yetkisi verilmiştir. 2017 sonrası kanuna dayanma şartının iki anayasal istisnası **olağan CBK** ve **OHAL CBK**’dır (PDF s. 155–157 / Not s. 161–163).
 - **Takdir Yetkisi ve Eşitlik İlkesi:** İdare, takdir yetkisine dayanarak ileride benzer durumlarda nasıl davranacağını önceden düzenleyici işlemle belirleyebilir; bu hem hukuki öngörülebilirliğin hem de Anayasa’daki **eşitlik ilkesinin** (benzer durumlara benzer işlem) bir gereğidir (PDF s. 156 / Not s. 162).
 
+#### Aktif Hatırlama — Kendini Sına
+
+1. 600 üyeli TBMM’de 200 vekille ve 400 vekille yapılan oylamada gereken en düşük kabul oyları kaçtır? Şekil denetimi (md. 148) kanunun hangi aşamasıyla sınırlıdır?
+2. Parlamento kararı ile kanun arasındaki üç temel farkı yazın ve AYM denetimine tabi olan **üç parlamento kararı istisnasını** dayanak maddeleriyle sıralayın.
+3. 2017’de hangi iki denetim yolu kaldırılmıştır? Yazılı sorunun kim tarafından, kime ve kaç gün içinde cevaplanacağını belirtin; bütçe ve kesinhesap sürelerini yazın.
+4. CB ile CB yardımcıları/bakanlar arasındaki kişisel suç (cezai) sorumluluk farkı nedir? DDK ve MGK’nın 2017 sonrası niteliklerini karşılaştırın.
+
+- **Kısa ipucu / kontrol anahtarı:** (1) 200 vekilde **151** (101 değil; 1/4+1 alt sınırı); 400 vekilde **201** (katılanların salt çoğunluğu). Şekil denetimi yalnız **son oylamanın** gerekli çoğunlukla yapılıp yapılmadığıyla sınırlıdır. (2) CB onayına gitmez, üçüncü kişilere hak/yükümlülük doğuramaz, kural olarak AYM denetimi dışıdır. 3 istisna: **TBMM İçtüzüğü/değişiklikleri (md. 148/1)**, **yasama dokunulmazlığının kaldırılması (md. 85)**, **üyeliğin düşürülmesi (md. 84/1, 3, 4 ve md. 85)**. (3) **Gensoru ve sözlü soru** kalktı. Yazılı soru: **tek vekil** → **CB yardımcıları ve bakanlara** → **15 gün** (yaptırım yok). Bütçe: CB **75 gün** önce, komisyon **55 gün**; kesinhesap: CB **6 ay** sonra, Sayıştay **75 gün**. (4) CBY ve bakanlarda kişisel suç için **yasama dokunulmazlığı var (md. 106/10)**; CB’de görev/kişisel ayrımı yoktur. DDK **icraî** (yargı dışı), MGK **danışma/öneri** niteliğindedir.
+
 ---
 
 ### Bölüm 6: Yürütmenin Düzenleyici İşlemleri ve Olağanüstü Yönetim Usulleri (PDF s. 157–188 / Not s. 163–194)
+
+:::ipucu Feynman Özeti — 30 Saniyede Özü
+2017’de tüzük ve KHK kalkmış, geriye olağan CBK (md. 104/17), OHAL CBK (md. 119) ve yönetmelik (md. 124) kalmıştır. Olağan CBK yetki kanununa dayanmaz ama **yasa altındadır**: Anayasa’da münhasıran kanunla düzenlenmesi öngörülen konularda ve 1., 2., 4. bölüm haklarında **CBK çıkarılamaz**, kanunla çatışırsa kanun üstün gelir. OHAL CBK’sında ise bu konu yasakları aranmaz fakat OHAL gerekliliği, yer, süre ve md. 15 çekirdek hakları sınırı vardır; 3 ayda TBMM’ce karara bağlanmazsa kendiliğinden kalkar. OHAL ilanının kendisi TBMM onayından *önce* idari işlem olarak Danıştay’da yalnız *hukukilik* yönünden denetlenir (md. 125/4, 1970 kararı); TBMM onayı AYM dışı parlamento kararıdır, OHAL’deki bireysel idari işlemler ise md. 125/1 gereği yargıya açıktır.
+:::
+
+:::ipucu Hafıza Kodu / Akrostiş
+- **KHK vs. Olağan CBK vs. OHAL CBK — `Y-K-D`:** **Y**etki (eski KHK: BKK+CB / CBK & OHAL CBK: tek CB) · **K**uvvet (KHK: yasa gücü / olağan CBK: yasa altı / OHAL CBK: geçici askıya alma, kanunlaşmamış AYM dışı) · **D**enetim (KHK: AYM / olağan CBK: AYM / OHAL CBK: TBMM 3 ay + kanunlaşırsa AYM).
+- **md. 104/17 Dört Yasak — `1-2-4 / M / A / B`:** **1., 2., 4.** bölüm hakları · **M**ünhasıran kanun alanı · Kanunda **A**çıkça düzenlenen konu · **B**ütçede ödenek aşımı (md. 161/7).
+- **“CBK ile Düzenlenir” 4 Madde — `104/9 – 106/11 – 108/son – 118/son`:** Üst kademe atama · Bakanlık teşkilatı · DDK işleyişi · MGK Gen. Sek. *(md. 7, 87, 104/17 gereği münhasır CBK alanı değil; md. 123/son seçimlik).*
+- **OHAL Süreleri (md. 119) — `6–4–3`:** İlk ilan en çok **6 ay** · TBMM her uzatma en çok **4 ay** (savaşta sınır yok) · OHAL CBK TBMM onay süresi **3 ay** (1 ay komisyon).
+- **OHAL Yargı Denetimi (3 Basamak) — `D-P-İ`:** **D**anıştay (onay öncesi, yalnız hukukilik, md. 125/4) · **P**arlamento kararı (TBMM onayı, AYM dışı) · **İ**dari işlemler (md. 125/1, yargıya açık).
+:::
+
+#### Karar Ağacı
+
+```text
+DÜZENLEYİCİ İŞLEMLER VE OHAL DENETİMİ (md. 104/17, 119, 124, 125)
+│
+├─► 1. Hangi düzenleyici işlem?
+│     ├─ Kanuna/CBK’ya dayanır, uygulama sağlar → YÖNETMELİK (md. 124)
+│     │    └─ Yurt çapı → Danıştay | Yerel/kurumsal → İdare mahkemesi
+│     ├─ Olağan dönemde CB tek başına → OLAĞAN CBK (md. 104/17; yasa altında)
+│     │    ├─ 1., 2., 4. bölüm hakkı / münhasıran kanun / kanunda açık → ÇIKARILAMAZ!
+│     │    └─ Kanunla çatışır veya TBMM kanun çıkarırsa → KANUN ÜSTÜN (CBK hükümsüz)
+│     └─ Usulüne uygun OHAL’de CB tek başına → OHAL CBK (md. 119)
+│          ├─ Sınır: OHAL gerekliliği + yer + süre + md. 15 çekirdek haklar
+│          ├─ Aynı gün RG + TBMM; 3 ayda karar yoksa kendiliğinden kalkar
+│          └─ Kanunlaşmamış → AYM dışı (md. 148) | Kanunla onaylı → AYM’ye açık
+│
+└─► 2. OHAL’de neye karşı dava açılıyor?
+      ├─ CB’nin OHAL ilanı (TBMM onayından ÖNCE) → İDARİ İŞLEM
+      │    └─ Danıştay: yalnız HUKUKİLİK (süre/yer); yerindelik YOK (md. 125/4, 1970)
+      ├─ TBMM’nin OHAL onay/uzatma kararı → PARLAMENTO KARARI
+      │    └─ 3 istisna dışında olduğundan AYM denetimine KAPALI
+      └─ OHAL süresince bireysel idari işlem/eylem → md. 125/1
+           └─ YARGI DENETİMİNE AÇIK (hukuk devleti askıya alınamaz)
+```
 
 > **Kaynak ve Ders Bilgisi:** 1. Dönem 13–15. Haftalar (27.12.2018 ve 02.01.2019), AÜHF 1/B Anayasa Hukuku — Selin Hoca.
 
@@ -496,6 +801,15 @@ Ders notunun önceki taslağındaki (Beta s. 45) üç hata derste şöyle düzel
   2. *TBMM Onayından Önce (İdari İşlem Aşaması):* CB’nin ilan kararı TBMM onayına kadar bir **idari işlemdir**; **Danıştay’a** dava açılabilir. Ancak **md. 125/4** gereği yargı yalnızca **hukukilik denetimi** (süre sınırı, yer unsuru vb. mevzuata uygunluk) yapabilir; **yerindelik denetimi** (tehdidin varlığı ve ağırlığı) yapamaz. *Danıştay 1970 Sıkıyönetim Kararı:* Objektif koşulların varlığına yargı değil, yürütme takdir eder (PDF s. 186–187 / Not s. 192–193).
   3. *TBMM Onayından Sonra (Parlamento Kararı Aşaması):* Onay kararı, AYM denetimine tabi **3 istisna** (İçtüzük, dokunulmazlık, üyelik düşmesi) dışında bir parlamento kararı olduğundan **AYM denetimine kapalıdır** (PDF s. 188 / Not s. 194).
   4. *OHAL Süresince Bireysel İdari İşlemler:* Hukuk devleti askıya alınamaz. **An. md. 125/1** (“İdarenin her türlü eylem ve işlemlerine karşı yargı yolu açıktır.”) gereği OHAL dönemindeki idari eylem ve işlemler **yargı denetimine açıktır** (PDF s. 188 / Not s. 194).
+
+#### Aktif Hatırlama — Kendini Sına
+
+1. Eski olağan KHK (eski md. 91), olağan CBK (md. 104/17) ve OHAL CBK (md. 119) arasında yetkili organ, TBMM onayı/siyasal denetim ve norm hiyerarşisindeki güç bakımından farkları özetleyin.
+2. Anayasa md. 104/17’deki münhasır alan düzeltmesini yazın; 3. bölümdeki sendika/grev/sözleşme özgürlüğü ile md. 104/9, 106/11, 108/son, 118/son’un münhasır CBK olup olmadığı tartışmasını belirtin.
+3. AYM’nin OHAL KHK denetimindeki 1991/2003 çizgisi (*E.1990/25, K.1991/1*; *E.1991/6, K.1991/20*; *E.2003/28, K.2003/42*) ile 2016 dönüşü (*E.2016/166, K.2016/159*) arasındaki kırılma nedir?
+4. OHAL ilanı (TBMM onayı öncesi ve sonrası) ile OHAL dönemindeki bireysel idari işlemlerin yargısal denetimini md. 125/1, md. 125/4 ve 1970 Danıştay sıkıyönetim kararıyla açıklayın.
+
+- **Kısa ipucu / kontrol anahtarı:** (1) Eski KHK: yetki kanunu + kolektif (BKK+CB) + RG günü TBMM onayı + yasa gücü. Olağan CBK: tek CB, yetki kanunu/TBMM onayı yok, **yasa altında** (AYM denetimine açık). OHAL CBK: tek CB, aynı gün TBMM’ye sunum ve **3 ayda** karar (yoksa kalkar); kanunlaşmamışsa md. 148 AYM dışı. (2) **“Anayasa’da münhasıran kanunla düzenlenmesi öngörülen konularda CBK çıkarılamaz.”** Sendika/grev/sözleşme negatif statü niteliğinde olduğundan amaçsal yorumla CBK dışı kalmalıdır; dört “CBK ile düzenlenir” maddesi md. 7, 87 ve 104/17 nedeniyle münhasır CBK alanı sayılamaz. (3) 1991/2003: AYM adla bağlı olmayıp konu–süre–yer yönünden **“gerçek OHAL KHK’sı”** denetimi yapıyordu. 2016: bunun esas denetimi doğurup md. 6 ve md. 11’e aykırı olacağını söyleyerek denetimi reddetti. (4) Onay öncesi CB ilanı **idari işlemdir → Danıştay** yalnız *hukukilik* (yerindelik yok, md. 125/4, 1970 kararı). TBMM onayı **parlamento kararıdır → AYM dışı**. OHAL bireysel idari işlemleri **md. 125/1** gereği yargı denetimine açıktır.
 
 ## 3. Sınavlık 10 Büyük Karşılaştırma Tablosu ve Altın Nisaplar {#karsilastirma-tablolari}
 

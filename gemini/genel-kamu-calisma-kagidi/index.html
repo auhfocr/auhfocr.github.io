@@ -4,15 +4,14 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <title>Genel Kamu Hukuku (GDT) — Sınav Çalışma Kağıdı ve Olası Sorular — AÜHF 1925</title>
-  <meta name="description" content="Ankara Üniversitesi Hukuk Fakültesi (AÜHF 1925) Genel Kamu Hukuku / GDT (Bülent Algan) sınav çalışma kağıdı, karşılaştırma tabloları, çıkmış ve olası sorular."/>
+  <meta name="description" content="Ankara Üniversitesi Hukuk Fakültesi (AÜHF 1925) Genel Kamu Hukuku / GDT (Bülent Algan) sınav çalışma kağıdı, karşılaştırma tabloları, çıkmış ve olası sorular; 5 öğrenme tekniği (Feynman özeti, akrostiş, karar ağaçları, aktif hatırlama, 7 günlük aralıklı tekrar)."/>
   <link rel="icon" type="image/png" href="../../assets/auhf_favicon.png"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
   <link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&amp;family=Carlito:wght@400;700&amp;display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="../../assets/portal.css"/>
   <style>
-
-/* Çalışma Kağıdı Düzeni — AÜHF 1925 portal.css değişkenleriyle uyumlu */
+/* Çalışma Notu Düzeni — AÜHF 1925 portal.css değişkenleriyle uyumlu */
 .study-topbar-nav {
   display: inline-flex;
   align-items: center;
@@ -80,14 +79,14 @@
   font-weight: 700;
   line-height: 1.18;
   color: var(--auhf-blue);
-  max-width: 48rem;
+  max-width: 52rem;
 }
 
 .study-hero__meta {
   font-size: 0.96rem;
   line-height: 1.58;
   color: var(--auhf-muted);
-  max-width: 52rem;
+  max-width: 56rem;
 }
 
 .study-hero__meta blockquote {
@@ -101,6 +100,10 @@
 
 .study-hero__meta p {
   margin: 0.25rem 0;
+}
+
+.study-hero__meta hr {
+  display: none;
 }
 
 .study-stats {
@@ -161,18 +164,18 @@
   outline: none;
 }
 
-.action-link--pdf:hover,
-.action-link--pdf:focus-visible {
-  background: var(--auhf-red-soft);
-  border-color: var(--auhf-red);
-  color: var(--auhf-red);
-}
-
 .action-link--epub:hover,
 .action-link--epub:focus-visible {
   background: var(--auhf-green-soft);
   border-color: var(--auhf-green);
   color: var(--auhf-green-dark);
+}
+
+.action-link--pdf:hover,
+.action-link--pdf:focus-visible {
+  background: var(--auhf-red-soft);
+  border-color: var(--auhf-red);
+  color: var(--auhf-red);
 }
 
 .action-size {
@@ -459,7 +462,8 @@ html[data-theme="dark"] .tool-btn--print:hover {
 
 .study-article h2,
 .study-article h3,
-.study-article h4 {
+.study-article h4,
+.study-article h5 {
   font-family: var(--font-sans);
   color: var(--auhf-blue);
   scroll-margin-top: 5.2rem;
@@ -492,6 +496,13 @@ html[data-theme="dark"] .tool-btn--print:hover {
   margin: 1.35rem 0 0.5rem;
 }
 
+.study-article h5 {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--auhf-blue);
+  margin: 1.1rem 0 0.4rem;
+}
+
 .heading-anchor {
   opacity: 0;
   margin-left: 0.35rem;
@@ -504,6 +515,7 @@ html[data-theme="dark"] .tool-btn--print:hover {
 h2:hover .heading-anchor,
 h3:hover .heading-anchor,
 h4:hover .heading-anchor,
+h5:hover .heading-anchor,
 .heading-anchor:focus-visible {
   opacity: 1;
 }
@@ -560,23 +572,44 @@ h4:hover .heading-anchor,
   padding: 0.08rem 0.32rem;
 }
 
+/* Karar Ağacı Kod Blokları (Açık/Koyu Tema & A4 Baskı Uyumlu) */
+.study-article pre.decision-tree,
 .study-article pre {
   font-family: var(--font-mono);
-  font-size: 0.86rem;
-  line-height: 1.5;
+  font-size: 0.84rem;
+  line-height: 1.48;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0;
+  tab-size: 4;
+  white-space: pre;
   overflow-x: auto;
-  padding: 0.85rem 1rem;
-  background: var(--auhf-surface);
+  padding: 0.95rem 1.1rem;
+  background: #F4F9FE;
+  color: #162230;
   border: 1px solid var(--auhf-rule);
   border-left: 4px solid var(--auhf-blue);
   border-radius: 6px;
-  margin: 1rem 0;
+  margin: 1.05rem 0 1.25rem;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
 }
 
+html[data-theme="dark"] .study-article pre.decision-tree,
+html[data-theme="dark"] .study-article pre {
+  background: #101A26;
+  color: #DDE8F4;
+  border-color: #2A3F54;
+  border-left-color: var(--auhf-azure);
+  box-shadow: none;
+}
+
+.study-article pre.decision-tree code,
 .study-article pre code {
   background: transparent;
   border: none;
   padding: 0;
+  color: inherit;
+  font-size: inherit;
+  font-family: inherit;
 }
 
 .study-article img {
@@ -584,7 +617,7 @@ h4:hover .heading-anchor,
   height: auto;
 }
 
-/* Soru Kartı */
+/* Pratik / Olay Kartı */
 .qa-item {
   margin: 1.2rem 0 1.5rem;
   padding: 0.25rem 1.05rem 0.8rem;
@@ -594,6 +627,7 @@ h4:hover .heading-anchor,
   background: var(--auhf-paper);
 }
 
+.qa-item > h3,
 .qa-item > h4 {
   margin-top: 0.85rem;
 }
@@ -732,7 +766,7 @@ details.answer-box[open] > summary .answer-chevron {
   margin-bottom: 0.5rem;
 }
 
-/* İpucu Kutusu */
+/* İpucu / Feynman / Akrostiş Kutusu */
 .tip-box {
   margin: 1rem 0 1.25rem;
   padding: 0.78rem 1rem 0.65rem;
@@ -762,6 +796,7 @@ details.answer-box[open] > summary .answer-chevron {
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
+  flex-shrink: 0;
 }
 
 html[data-theme="dark"] .tip-badge {
@@ -1040,6 +1075,13 @@ html[data-theme="dark"] .tip-badge {
     page-break-after: avoid !important;
   }
 
+  .study-article h5 {
+    font-size: 9.2pt !important;
+    margin: 6pt 0 2.5pt !important;
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+  }
+
   p,
   li {
     orphans: 3;
@@ -1064,6 +1106,26 @@ html[data-theme="dark"] .tip-badge {
   .study-article tr {
     break-inside: avoid !important;
     page-break-inside: avoid !important;
+  }
+
+  .study-article pre.decision-tree,
+  .study-article pre {
+    background: #F4F9FE !important;
+    color: #111111 !important;
+    border: 1px solid #B8D0E8 !important;
+    border-left: 3pt solid #004482 !important;
+    border-radius: 0 !important;
+    padding: 5pt 7pt !important;
+    margin: 6pt 0 8pt !important;
+    font-size: 7.4pt !important;
+    line-height: 1.32 !important;
+    white-space: pre-wrap !important;
+    word-break: break-word !important;
+    overflow: visible !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   .qa-item {
@@ -1124,7 +1186,6 @@ html[data-theme="dark"] .tip-badge {
     font-size: 8pt !important;
   }
 }
-
   </style>
   <script>
     (function () {
@@ -1168,24 +1229,25 @@ html[data-theme="dark"] .tip-badge {
           <h1 class="study-hero__title">Genel Kamu Hukuku (GDT) — Sınav Çalışma Kağıdı ve Olası Sorular</h1>
           <div class="study-hero__meta">
 <blockquote>
-<p><strong>Ders:</strong> Ankara Üniversitesi Hukuk Fakültesi (AÜHF 1925) — Genel Kamu Hukuku / Genel Devlet Teorisi (Bülent Algan)<br/><strong>Kapsam:</strong> 10 Bölüm Ders Notu (Not s. 1–209), 4 Örnek Sınav (2002–2024: 12 Çıkmış Soru) ve Bülent Algan Tarzı 30 Olası Klasik Soru<br/><strong>İçerik:</strong> Sınav DNA'sı &amp; Strateji • 10 Bölümlük Yoğunlaştırılmış Özet • 10 Karşılaştırma Tablosu • 12 Çıkmış Soru Çözüm Anahtarı • 30 Olası Soru • 33 Düşünürlük Sözlük • 20 D/Y Tuzağı<br/><strong>Biçimler:</strong> Web / Yazdırılabilir A4 HTML • Tek Kaynak Markdown • EPUB3<br/><strong>Sorumluluk Notu:</strong> Ders notlarındaki belirgin OCR ve yazım hataları (düşünür ve kavram adları) akademik standartta düzeltilmiş; öğrencinin hızlı tekrar ve sınav pratiği amacıyla düzenlenmiştir. Asıl kaynak <a href="../../genel-kamu/index.html">Tam Ders Notları</a> ve <a href="../GDT%20%C3%96rnek%20S%C4%B1navlar.pdf">GDT Örnek Sınavlar PDF</a> dosyalarıdır.</p>
+<p><strong>Ders:</strong> Ankara Üniversitesi Hukuk Fakültesi (AÜHF 1925) — Genel Kamu Hukuku / Genel Devlet Teorisi (Bülent Algan)<br/><strong>Kapsam:</strong> 10 Bölüm Ders Notu (Not s. 1–209), 4 Örnek Sınav (2002–2024: 12 Çıkmış Soru) ve Bülent Algan Tarzı 30 Olası Klasik Soru<br/><strong>İçerik:</strong> Sınav DNA'sı &amp; Strateji • 5 Öğrenme Tekniği (Feynman 30 sn Özeti, Akrostiş/Hafıza Kodları, Karar Ağaçları, Aktif Hatırlama, 7 Günlük Aralıklı Tekrar) • 10 Bölümlük Yoğunlaştırılmış Özet • 10 Karşılaştırma Tablosu • 12 Çıkmış Soru Çözüm Anahtarı • 30 Olası Soru • 33 Düşünürlük Sözlük • 20 D/Y Tuzağı<br/><strong>Biçimler:</strong> Web / Yazdırılabilir A4 HTML • Tek Kaynak Markdown • EPUB3<br/><strong>Sorumluluk Notu:</strong> Ders notlarındaki belirgin OCR ve yazım hataları (düşünür ve kavram adları) akademik standartta düzeltilmiş; öğrencinin hızlı tekrar ve sınav pratiği amacıyla düzenlenmiştir. Asıl kaynak <a href="../../genel-kamu/index.html">Tam Ders Notları</a> ve <a href="../GDT%20%C3%96rnek%20S%C4%B1navlar.pdf">GDT Örnek Sınavlar PDF</a> dosyalarıdır.</p>
 </blockquote>
 <hr/>
-</div>
+          </div>
         </div>
       </div>
       <div class="study-stats" role="status">
         <span class="study-chip">6 Ana Kısım</span>
         <span class="study-chip study-chip--green">42 Gerekçeli Cevap Kutusu</span>
-        <span class="study-chip">42 Tablo</span>
+        <span class="study-chip">10 Karar Ağacı</span>
+        <span class="study-chip">44 Tablo</span>
         <span class="study-chip">Güncelleme: 21 Aralık 2026</span>
       </div>
       <div class="hero__actions">
         <a class="action-link" href="../index.html">← Gemini Portalı</a>
         <a class="action-link" href="../../genel-kamu/index.html">Tam Ders Notları</a>
-        <a class="action-link action-link--pdf" href="../GDT%20%C3%96rnek%20S%C4%B1navlar.pdf">Örnek Sınavlar PDF</a>
-        <a class="action-link" href="../downloads/genel-kamu-calisma-kagidi.md" download="">Markdown İndir <span class="action-size">(306 KB)</span></a>
-        <a class="action-link action-link--epub" href="../downloads/genel-kamu-calisma-kagidi.epub" download="">EPUB3 İndir <span class="action-size">(262 KB)</span></a>
+        <a class="action-link action-link--pdf" href="../GDT%20%C3%96rnek%20S%C4%B1navlar.pdf">Örnek Sınavlar PDF <span class="action-size">(247 KB)</span></a>
+        <a class="action-link" href="../downloads/genel-kamu-calisma-kagidi.md" download="">Markdown İndir <span class="action-size">(351 KB)</span></a>
+        <a class="action-link action-link--epub" href="../downloads/genel-kamu-calisma-kagidi.epub" download="">EPUB3 İndir <span class="action-size">(285 KB)</span></a>
       </div>
     </div>
   </section>
@@ -1193,7 +1255,7 @@ html[data-theme="dark"] .tip-badge {
   <div class="study-toolbar" role="region" aria-label="Arama ve görüntüleme araçları">
     <div class="container study-toolbar__inner">
       <div class="search-wrap">
-        <input type="search" id="searchInput" class="search-input" placeholder="Başlık, düşünür, kavram, soru veya tablo ara..." aria-label="Çalışma kağıdında ara"/>
+        <input type="search" id="searchInput" class="search-input" placeholder="Başlık, düşünür, kavram, çıkmış veya olası soru ara..." aria-label="Çalışma kağıdında ara"/>
         <span class="search-count" id="searchCount" aria-live="polite"></span>
         <button type="button" class="search-clear" id="searchClear" aria-label="Aramayı temizle">×</button>
       </div>
@@ -1209,88 +1271,76 @@ html[data-theme="dark"] .tip-badge {
 
   <div class="study-shell">
     <aside class="toc-sidebar" id="tocSidebar" aria-label="İçindekiler">
-      <div class="toc-title">
+      <p class="toc-title">
         <span>İçindekiler</span>
-        <button type="button" class="toc-close-btn" id="tocCloseBtn" aria-label="İçindekileri kapat">×</button>
-      </div>
+        <button type="button" class="toc-close-btn" id="tocCloseBtn" aria-label="İçindekiler menüsünü kapat">×</button>
+      </p>
       <ul class="toc-list">
-<li class="toc-item">
-<a class="toc-link toc-link--main" href="#sinav-stratejisi" data-toc-target="sinav-stratejisi">1. Bülent Algan Sınav DNA'sı ve Puan Stratejisi</a>
+<li class="toc-item"><a class="toc-link toc-link--main" data-toc-target="sinav-stratejisi" href="#sinav-stratejisi">1. Bülent Algan Sınav DNA'sı ve Puan Stratejisi</a>
 <ul class="toc-sublist">
-<li><a class="toc-link toc-link--sub" href="#b-1-1-dort-cikmis-sinavin-talimat-ve-bicim-analizi" data-toc-target="b-1-1-dort-cikmis-sinavin-talimat-ve-bicim-analizi">1.1. Dört Çıkmış Sınavın Talimat ve Biçim Analizi</a></li>
-<li><a class="toc-link toc-link--sub" href="#b-1-2-dort-klasik-soru-tipi" data-toc-target="b-1-2-dort-klasik-soru-tipi">1.2. Dört Klasik Soru Tipi</a></li>
-<li><a class="toc-link toc-link--sub" href="#b-1-3-tekrar-eden-favori-sorular-ve-tema-surekliligi" data-toc-target="b-1-3-tekrar-eden-favori-sorular-ve-tema-surekliligi">1.3. Tekrar Eden Favori Sorular ve Tema Sürekliliği</a></li>
-<li><a class="toc-link toc-link--sub" href="#b-1-4-donem-ve-sinav-kapsam-haritasi" data-toc-target="b-1-4-donem-ve-sinav-kapsam-haritasi">1.4. Dönem ve Sınav Kapsam Haritası</a></li>
-</ul>
-</li>
-<li class="toc-item">
-<a class="toc-link toc-link--main" href="#ders-ozeti" data-toc-target="ders-ozeti">2. 10 Bölümlük Yoğunlaştırılmış Ders Özeti (Not s. 1–209)</a>
+<li><a class="toc-link toc-link--sub" data-toc-target="b-1-1-dort-cikmis-sinavin-talimat-ve-bicim-analizi" href="#b-1-1-dort-cikmis-sinavin-talimat-ve-bicim-analizi">1.1. Dört Çıkmış Sınavın Talimat ve Biçim Analizi</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="b-1-2-dort-klasik-soru-tipi" href="#b-1-2-dort-klasik-soru-tipi">1.2. Dört Klasik Soru Tipi</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="b-1-3-tekrar-eden-favori-sorular-ve-tema-surekliligi" href="#b-1-3-tekrar-eden-favori-sorular-ve-tema-surekliligi">1.3. Tekrar Eden Favori Sorular ve Tema Sürekliliği</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="b-1-4-donem-ve-sinav-kapsam-haritasi" href="#b-1-4-donem-ve-sinav-kapsam-haritasi">1.4. Dönem ve Sınav Kapsam Haritası</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="b-1-5-ogrenme-teknikleri-rehberi-ve-7-gunluk-aralikli-tekrar-cizelgesi" href="#b-1-5-ogrenme-teknikleri-rehberi-ve-7-gunluk-aralikli-tekrar-cizelgesi">1.5. Öğrenme Teknikleri Rehberi ve 7 Günlük Aralıklı Tekrar Çizelgesi</a></li>
+</ul></li>
+<li class="toc-item"><a class="toc-link toc-link--main" data-toc-target="ders-ozeti" href="#ders-ozeti">2. 10 Bölümlük Yoğunlaştırılmış Ders Özeti (Not s. 1–209)</a>
 <ul class="toc-sublist">
-<li><a class="toc-link toc-link--sub" href="#bolum-1-genel-devlet-teorisi-devlet-iktidar-ve-otorite-not-s-1-14" data-toc-target="bolum-1-genel-devlet-teorisi-devlet-iktidar-ve-otorite-not-s-1-14">Bölüm 1: Genel Devlet Teorisi, Devlet, İktidar ve Otorite (Not s. 1–14)</a></li>
-<li><a class="toc-link toc-link--sub" href="#bolum-2-mesruluk-yasallik-max-weber-ve-david-easton-not-s-15-30" data-toc-target="bolum-2-mesruluk-yasallik-max-weber-ve-david-easton-not-s-15-30">Bölüm 2: Meşruluk, Yasallık, Max Weber ve David Easton (Not s. 15–30)</a></li>
-<li><a class="toc-link toc-link--sub" href="#bolum-3-siyaset-kavrami-siyaset-anlayislari-ve-carl-schmitt-not-s-31-51" data-toc-target="bolum-3-siyaset-kavrami-siyaset-anlayislari-ve-carl-schmitt-not-s-31-51">Bölüm 3: Siyaset Kavramı, Siyaset Anlayışları ve Carl Schmitt (Not s. 31–51)</a></li>
-<li><a class="toc-link toc-link--sub" href="#bolum-4-devletin-kaynagi-kuramlari-ve-toplum-sozlesmesi-not-s-52-67" data-toc-target="bolum-4-devletin-kaynagi-kuramlari-ve-toplum-sozlesmesi-not-s-52-67">Bölüm 4: Devletin Kaynağı Kuramları ve Toplum Sözleşmesi (Not s. 52–67)</a></li>
-<li><a class="toc-link toc-link--sub" href="#bolum-5-devletin-unsurlari-ulke-vatan-insan-millet-ve-vatandaslik-not-s-68-98" data-toc-target="bolum-5-devletin-unsurlari-ulke-vatan-insan-millet-ve-vatandaslik-not-s-68-98">Bölüm 5: Devletin Unsurları — Ülke/Vatan, İnsan/Millet ve Vatandaşlık (Not s. 68–98)</a></li>
-<li><a class="toc-link toc-link--sub" href="#bolum-6-iktidar-unsuru-ve-egemenlik-not-s-99-116" data-toc-target="bolum-6-iktidar-unsuru-ve-egemenlik-not-s-99-116">Bölüm 6: İktidar Unsuru ve Egemenlik (Not s. 99–116)</a></li>
-<li><a class="toc-link toc-link--sub" href="#bolum-7-ilkel-toplumlar-ve-antik-yunan-polisi-not-s-117-138" data-toc-target="bolum-7-ilkel-toplumlar-ve-antik-yunan-polisi-not-s-117-138">Bölüm 7: İlkel Toplumlar ve Antik Yunan Polisi (Not s. 117–138)</a></li>
-<li><a class="toc-link toc-link--sub" href="#bolum-8-orta-cag-feodalite-ve-modern-devlete-gecis-not-s-139-163" data-toc-target="bolum-8-orta-cag-feodalite-ve-modern-devlete-gecis-not-s-139-163">Bölüm 8: Orta Çağ, Feodalite ve Modern Devlete Geçiş (Not s. 139–163)</a></li>
-<li><a class="toc-link toc-link--sub" href="#bolum-9-hukuk-devleti-ilkesi-ve-kuvvetler-ayriligi-not-s-164-187" data-toc-target="bolum-9-hukuk-devleti-ilkesi-ve-kuvvetler-ayriligi-not-s-164-187">Bölüm 9: Hukuk Devleti İlkesi ve Kuvvetler Ayrılığı (Not s. 164–187)</a></li>
-<li><a class="toc-link toc-link--sub" href="#bolum-10-vesayetci-demokrasi-devlet-akli-machiavelli-ve-ibni-haldun-not-s-188-209" data-toc-target="bolum-10-vesayetci-demokrasi-devlet-akli-machiavelli-ve-ibni-haldun-not-s-188-209">Bölüm 10: Vesayetçi Demokrasi, Devlet Aklı, Machiavelli ve İbni Haldun (Not s. 188–209)</a></li>
-</ul>
-</li>
-<li class="toc-item">
-<a class="toc-link toc-link--main" href="#karsilastirma-tablolari" data-toc-target="karsilastirma-tablolari">3. Sınavlık 10 Büyük Karşılaştırma Tablosu</a>
+<li><a class="toc-link toc-link--sub" data-toc-target="bolum-1-genel-devlet-teorisi-devlet-iktidar-ve-otorite-not-s-1-14" href="#bolum-1-genel-devlet-teorisi-devlet-iktidar-ve-otorite-not-s-1-14">Bölüm 1: Genel Devlet Teorisi, Devlet, İktidar ve Otorite (Not s. 1–14)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="bolum-2-mesruluk-yasallik-max-weber-ve-david-easton-not-s-15-30" href="#bolum-2-mesruluk-yasallik-max-weber-ve-david-easton-not-s-15-30">Bölüm 2: Meşruluk, Yasallık, Max Weber ve David Easton (Not s. 15–30)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="bolum-3-siyaset-kavrami-siyaset-anlayislari-ve-carl-schmitt-not-s-31-51" href="#bolum-3-siyaset-kavrami-siyaset-anlayislari-ve-carl-schmitt-not-s-31-51">Bölüm 3: Siyaset Kavramı, Siyaset Anlayışları ve Carl Schmitt (Not s. 31–51)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="bolum-4-devletin-kaynagi-kuramlari-ve-toplum-sozlesmesi-not-s-52-67" href="#bolum-4-devletin-kaynagi-kuramlari-ve-toplum-sozlesmesi-not-s-52-67">Bölüm 4: Devletin Kaynağı Kuramları ve Toplum Sözleşmesi (Not s. 52–67)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="bolum-5-devletin-unsurlari-ulke-vatan-insan-millet-ve-vatandaslik-not-s-68-98" href="#bolum-5-devletin-unsurlari-ulke-vatan-insan-millet-ve-vatandaslik-not-s-68-98">Bölüm 5: Devletin Unsurları — Ülke/Vatan, İnsan/Millet ve Vatandaşlık (Not s. 68–98)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="bolum-6-iktidar-unsuru-ve-egemenlik-not-s-99-116" href="#bolum-6-iktidar-unsuru-ve-egemenlik-not-s-99-116">Bölüm 6: İktidar Unsuru ve Egemenlik (Not s. 99–116)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="bolum-7-ilkel-toplumlar-ve-antik-yunan-polisi-not-s-117-138" href="#bolum-7-ilkel-toplumlar-ve-antik-yunan-polisi-not-s-117-138">Bölüm 7: İlkel Toplumlar ve Antik Yunan Polisi (Not s. 117–138)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="bolum-8-orta-cag-feodalite-ve-modern-devlete-gecis-not-s-139-163" href="#bolum-8-orta-cag-feodalite-ve-modern-devlete-gecis-not-s-139-163">Bölüm 8: Orta Çağ, Feodalite ve Modern Devlete Geçiş (Not s. 139–163)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="bolum-9-hukuk-devleti-ilkesi-ve-kuvvetler-ayriligi-not-s-164-187" href="#bolum-9-hukuk-devleti-ilkesi-ve-kuvvetler-ayriligi-not-s-164-187">Bölüm 9: Hukuk Devleti İlkesi ve Kuvvetler Ayrılığı (Not s. 164–187)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="bolum-10-vesayetci-demokrasi-devlet-akli-machiavelli-ve-ibni-haldun-not-s-188-209" href="#bolum-10-vesayetci-demokrasi-devlet-akli-machiavelli-ve-ibni-haldun-not-s-188-209">Bölüm 10: Vesayetçi Demokrasi, Devlet Aklı, Machiavelli ve İbni Haldun (Not s. 188–209)</a></li>
+</ul></li>
+<li class="toc-item"><a class="toc-link toc-link--main" data-toc-target="karsilastirma-tablolari" href="#karsilastirma-tablolari">3. Sınavlık 10 Büyük Karşılaştırma Tablosu</a>
 <ul class="toc-sublist">
-<li><a class="toc-link toc-link--sub" href="#tablo-1-gkh-gdt-vs-anayasa-hukuku-vs-siyaset-bilimi" data-toc-target="tablo-1-gkh-gdt-vs-anayasa-hukuku-vs-siyaset-bilimi">Tablo 1: GKH (GDT) vs. Anayasa Hukuku vs. Siyaset Bilimi</a></li>
-<li><a class="toc-link toc-link--sub" href="#tablo-2-itaat-tutumlari-skalasi-7-asama-not-s-14" data-toc-target="tablo-2-itaat-tutumlari-skalasi-7-asama-not-s-14">Tablo 2: İtaat Tutumları Skalası (7 Aşama — Not s. 14)</a></li>
-<li><a class="toc-link toc-link--sub" href="#tablo-3-yasallik-vs-sosyopolitik-mesruluk-max-weber-ve-david-easton" data-toc-target="tablo-3-yasallik-vs-sosyopolitik-mesruluk-max-weber-ve-david-easton">Tablo 3: Yasallık vs. Sosyopolitik Meşruluk, Max Weber ve David Easton</a></li>
-<li><a class="toc-link toc-link--sub" href="#tablo-4-devletin-kaynagina-iliskin-7-kuram-ve-toplum-sozlesmecileri" data-toc-target="tablo-4-devletin-kaynagina-iliskin-7-kuram-ve-toplum-sozlesmecileri">Tablo 4: Devletin Kaynağına İlişkin 7 Kuram ve Toplum Sözleşmecileri</a></li>
-<li><a class="toc-link toc-link--sub" href="#tablo-5-devlet-ulke-iliskisi-kuramlari-ve-cemaat-vs-cemiyet" data-toc-target="tablo-5-devlet-ulke-iliskisi-kuramlari-ve-cemaat-vs-cemiyet">Tablo 5: Devlet–Ülke İlişkisi Kuramları ve Cemaat vs. Cemiyet</a></li>
-<li><a class="toc-link toc-link--sub" href="#tablo-6-objektif-vs-subjektif-millet-tebaa-vatandas-ve-yurttaslik-modelleri" data-toc-target="tablo-6-objektif-vs-subjektif-millet-tebaa-vatandas-ve-yurttaslik-modelleri">Tablo 6: Objektif vs. Subjektif Millet, Tebaa–Vatandaş ve Yurttaşlık Modelleri</a></li>
-<li><a class="toc-link toc-link--sub" href="#tablo-7-milli-vs-halk-egemenligi-bodin-vs-hobbes-ve-klasik-vs-kuresel-egemenlik" data-toc-target="tablo-7-milli-vs-halk-egemenligi-bodin-vs-hobbes-ve-klasik-vs-kuresel-egemenlik">Tablo 7: Milli vs. Halk Egemenliği, Bodin vs. Hobbes ve Klasik vs. Küresel Egemenlik</a></li>
-<li><a class="toc-link toc-link--sub" href="#tablo-8-tarihsel-siyasal-orgutlenmeler-not-s-117-163" data-toc-target="tablo-8-tarihsel-siyasal-orgutlenmeler-not-s-117-163">Tablo 8: Tarihsel Siyasal Örgütlenmeler (Not s. 117–163)</a></li>
-<li><a class="toc-link toc-link--sub" href="#tablo-9-hukuk-devleti-modelleri-ve-montesquieu-nun-yonetim-bicimleri" data-toc-target="tablo-9-hukuk-devleti-modelleri-ve-montesquieu-nun-yonetim-bicimleri">Tablo 9: Hukuk Devleti Modelleri ve Montesquieu'nün Yönetim Biçimleri</a></li>
-<li><a class="toc-link toc-link--sub" href="#tablo-10-vesayetci-demokrasi-machiavelli-vs-ibni-haldun-ve-5-donem" data-toc-target="tablo-10-vesayetci-demokrasi-machiavelli-vs-ibni-haldun-ve-5-donem">Tablo 10: Vesayetçi Demokrasi, Machiavelli vs. İbni Haldun ve 5 Dönem</a></li>
-</ul>
-</li>
-<li class="toc-item">
-<a class="toc-link toc-link--main" href="#cikmis-sorular" data-toc-target="cikmis-sorular">4. Örnek Sınavlardaki Tüm 12 Çıkmış Sorunun Çözüm Anahtarı</a>
+<li><a class="toc-link toc-link--sub" data-toc-target="tablo-1-gkh-gdt-vs-anayasa-hukuku-vs-siyaset-bilimi" href="#tablo-1-gkh-gdt-vs-anayasa-hukuku-vs-siyaset-bilimi">Tablo 1: GKH (GDT) vs. Anayasa Hukuku vs. Siyaset Bilimi</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="tablo-2-itaat-tutumlari-skalasi-7-asama-not-s-14" href="#tablo-2-itaat-tutumlari-skalasi-7-asama-not-s-14">Tablo 2: İtaat Tutumları Skalası (7 Aşama — Not s. 14)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="tablo-3-yasallik-vs-sosyopolitik-mesruluk-max-weber-ve-david-easton" href="#tablo-3-yasallik-vs-sosyopolitik-mesruluk-max-weber-ve-david-easton">Tablo 3: Yasallık vs. Sosyopolitik Meşruluk, Max Weber ve David Easton</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="tablo-4-devletin-kaynagina-iliskin-7-kuram-ve-toplum-sozlesmecileri" href="#tablo-4-devletin-kaynagina-iliskin-7-kuram-ve-toplum-sozlesmecileri">Tablo 4: Devletin Kaynağına İlişkin 7 Kuram ve Toplum Sözleşmecileri</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="tablo-5-devlet-ulke-iliskisi-kuramlari-ve-cemaat-vs-cemiyet" href="#tablo-5-devlet-ulke-iliskisi-kuramlari-ve-cemaat-vs-cemiyet">Tablo 5: Devlet–Ülke İlişkisi Kuramları ve Cemaat vs. Cemiyet</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="tablo-6-objektif-vs-subjektif-millet-tebaa-vatandas-ve-yurttaslik-modelleri" href="#tablo-6-objektif-vs-subjektif-millet-tebaa-vatandas-ve-yurttaslik-modelleri">Tablo 6: Objektif vs. Subjektif Millet, Tebaa–Vatandaş ve Yurttaşlık Modelleri</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="tablo-7-milli-vs-halk-egemenligi-bodin-vs-hobbes-ve-klasik-vs-kuresel-egemenlik" href="#tablo-7-milli-vs-halk-egemenligi-bodin-vs-hobbes-ve-klasik-vs-kuresel-egemenlik">Tablo 7: Milli vs. Halk Egemenliği, Bodin vs. Hobbes ve Klasik vs. Küresel Egemenlik</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="tablo-8-tarihsel-siyasal-orgutlenmeler-not-s-117-163" href="#tablo-8-tarihsel-siyasal-orgutlenmeler-not-s-117-163">Tablo 8: Tarihsel Siyasal Örgütlenmeler (Not s. 117–163)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="tablo-9-hukuk-devleti-modelleri-ve-montesquieu-nun-yonetim-bicimleri" href="#tablo-9-hukuk-devleti-modelleri-ve-montesquieu-nun-yonetim-bicimleri">Tablo 9: Hukuk Devleti Modelleri ve Montesquieu'nün Yönetim Biçimleri</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="tablo-10-vesayetci-demokrasi-machiavelli-vs-ibni-haldun-ve-5-donem" href="#tablo-10-vesayetci-demokrasi-machiavelli-vs-ibni-haldun-ve-5-donem">Tablo 10: Vesayetçi Demokrasi, Machiavelli vs. İbni Haldun ve 5 Dönem</a></li>
+</ul></li>
+<li class="toc-item"><a class="toc-link toc-link--main" data-toc-target="cikmis-sorular" href="#cikmis-sorular">4. Örnek Sınavlardaki Tüm 12 Çıkmış Sorunun Çözüm Anahtarı</a>
 <ul class="toc-sublist">
-<li><a class="toc-link toc-link--sub" href="#b-27-kasim-2002-sinavi" data-toc-target="b-27-kasim-2002-sinavi">27 Kasım 2002 Sınavı</a></li>
-<li><a class="toc-link toc-link--sub" href="#b-07-01-2005-sinavi" data-toc-target="b-07-01-2005-sinavi">07.01.2005 Sınavı</a></li>
-<li><a class="toc-link toc-link--sub" href="#b-9-mart-2021-mazeret-sinavi" data-toc-target="b-9-mart-2021-mazeret-sinavi">9 Mart 2021 Mazeret Sınavı</a></li>
-<li><a class="toc-link toc-link--sub" href="#b-1-mart-2024-mazeret-sinavi" data-toc-target="b-1-mart-2024-mazeret-sinavi">1 Mart 2024 Mazeret Sınavı</a></li>
-</ul>
-</li>
-<li class="toc-item">
-<a class="toc-link toc-link--main" href="#olasi-sorular" data-toc-target="olasi-sorular">5. Bülent Algan Tarzı Olası 30 Klasik Sınav Sorusu</a>
+<li><a class="toc-link toc-link--sub" data-toc-target="b-27-kasim-2002-sinavi" href="#b-27-kasim-2002-sinavi">27 Kasım 2002 Sınavı</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="b-07-01-2005-sinavi" href="#b-07-01-2005-sinavi">07.01.2005 Sınavı</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="b-9-mart-2021-mazeret-sinavi" href="#b-9-mart-2021-mazeret-sinavi">9 Mart 2021 Mazeret Sınavı</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="b-1-mart-2024-mazeret-sinavi" href="#b-1-mart-2024-mazeret-sinavi">1 Mart 2024 Mazeret Sınavı</a></li>
+</ul></li>
+<li class="toc-item"><a class="toc-link toc-link--main" data-toc-target="olasi-sorular" href="#olasi-sorular">5. Bülent Algan Tarzı Olası 30 Klasik Sınav Sorusu</a>
 <ul class="toc-sublist">
-<li><a class="toc-link toc-link--sub" href="#b-1-donem-vize-bolum-1-6-olasi-15-soru" data-toc-target="b-1-donem-vize-bolum-1-6-olasi-15-soru">1. Dönem (Vize — Bölüm 1–6): Olası 15 Soru</a></li>
-<li><a class="toc-link toc-link--sub" href="#b-2-donem-final-bolum-7-10-olasi-15-soru" data-toc-target="b-2-donem-final-bolum-7-10-olasi-15-soru">2. Dönem (Final — Bölüm 7–10): Olası 15 Soru</a></li>
-</ul>
-</li>
-<li class="toc-item">
-<a class="toc-link toc-link--main" href="#hizli-tekrar" data-toc-target="hizli-tekrar">6. Hızlı Tekrar: Düşünür–Eser–Kavram Sözlüğü ve 20 Doğru/Yanlış Sınav Tuzağı</a>
+<li><a class="toc-link toc-link--sub" data-toc-target="b-1-donem-vize-bolum-1-6-olasi-15-soru" href="#b-1-donem-vize-bolum-1-6-olasi-15-soru">1. Dönem (Vize — Bölüm 1–6): Olası 15 Soru</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="b-2-donem-final-bolum-7-10-olasi-15-soru" href="#b-2-donem-final-bolum-7-10-olasi-15-soru">2. Dönem (Final — Bölüm 7–10): Olası 15 Soru</a></li>
+</ul></li>
+<li class="toc-item"><a class="toc-link toc-link--main" data-toc-target="hizli-tekrar" href="#hizli-tekrar">6. Hızlı Tekrar: Düşünür–Eser–Kavram Sözlüğü ve 20 Doğru/Yanlış Sınav Tuzağı</a>
 <ul class="toc-sublist">
-<li><a class="toc-link toc-link--sub" href="#dusunur-eser-kavram-sozlugu" data-toc-target="dusunur-eser-kavram-sozlugu">Düşünür–Eser–Kavram Sözlüğü</a></li>
-<li><a class="toc-link toc-link--sub" href="#b-20-kritik-dogru-yanlis-sinav-tuzagi" data-toc-target="b-20-kritik-dogru-yanlis-sinav-tuzagi">20 Kritik Doğru / Yanlış Sınav Tuzağı</a></li>
-</ul>
-</li>
-</ul>
+<li><a class="toc-link toc-link--sub" data-toc-target="dusunur-eser-kavram-sozlugu" href="#dusunur-eser-kavram-sozlugu">Düşünür–Eser–Kavram Sözlüğü</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="b-20-kritik-dogru-yanlis-sinav-tuzagi" href="#b-20-kritik-dogru-yanlis-sinav-tuzagi">20 Kritik Doğru / Yanlış Sınav Tuzağı</a></li>
+</ul></li>
+      </ul>
       <div class="toc-quick-links">
         <a href="../index.html">← Gemini Portalı</a>
         <a href="../../genel-kamu/index.html">Tam Ders Notları</a>
         <a href="../GDT%20%C3%96rnek%20S%C4%B1navlar.pdf">Örnek Sınavlar PDF</a>
-        <a href="../downloads/genel-kamu-calisma-kagidi.md">Markdown Kaynağı</a>
-        <a href="../downloads/genel-kamu-calisma-kagidi.epub">EPUB3 Sürümü</a>
+        <a href="../downloads/genel-kamu-calisma-kagidi.md" download="">Markdown İndir</a>
+        <a href="../downloads/genel-kamu-calisma-kagidi.epub" download="">EPUB3 İndir</a>
       </div>
     </aside>
 
     <main class="study-article" id="mainContent">
-      <div class="search-empty" id="searchEmpty">
-        Arama kriterinizle eşleşen bir bölüm, soru veya tablo satırı bulunamadı.
-      </div>
-      <section class="study-section" data-section-id="sinav-stratejisi">
+      <div class="search-empty" id="searchEmpty">Aramanızla eşleşen başlık, soru veya tablo satırı bulunamadı.</div>
+
+<section class="study-section" data-section-id="sinav-stratejisi">
 <h2 id="sinav-stratejisi">1. Bülent Algan Sınav DNA'sı ve Puan Stratejisi <a class="heading-anchor no-print" href="#sinav-stratejisi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h2>
 <p>Ankara Üniversitesi Hukuk Fakültesi'nde Bülent Algan tarafından yürütülen <strong>Genel Kamu Hukuku (Genel Devlet Teorisi — GDT)</strong> dersinde çıkmış dört klasik sınav kâğıdı (<em>27 Kasım 2002</em>, <em>07.01.2005</em>, <em>9 Mart 2021</em>, <em>1 Mart 2024</em>) ile 2018–2019 ders notlarındaki sınav açıklamaları (<em>Not s. 116–117, 209</em>) birlikte okunduğunda, hocanın değişmeyen bir <strong>değerlendirme refleksi</strong> ve tekrar eden bir <strong>soru mimarisi</strong> ortaya çıkar.</p>
 <div class="study-subsection" data-sub-id="b-1-1-dort-cikmis-sinavin-talimat-ve-bicim-analizi">
@@ -1303,7 +1353,7 @@ html[data-theme="dark"] .tip-badge {
 <tbody>
 <tr><td class="align-left"><strong>27 Kasım 2002</strong></td><td class="align-left">Genel Kamu Hukuku</td><td class="align-left">90 dk</td><td class="align-left">3 soru (10 + 10 + 20 = 40 puanlık bölüm/kâğıt)</td><td class="align-left"><em>"Gerekçesiz yanıt, boş söz, ilgisiz açıklama vb. puan kaybına neden olur."</em> / <em>"Cevaplar için bir tam kağıt yeterlidir; başka kağıt verilmeyecektir."</em></td></tr>
 <tr><td class="align-left"><strong>07.01.2005</strong></td><td class="align-left">GKH–I, Genel Devlet Teorisi</td><td class="align-left">45 dk</td><td class="align-left">2 soru (I: pasaj çözümleme; II: 3 doğa hali şıkkından <strong>yalnızca biri</strong>)</td><td class="align-left">Aynı puan kırma uyarısı + <em>"bir tam kağıt yeterlidir; başka kağıt verilmeyecektir."</em> (Ek soru kuralı: 3 betimlemeden yalnızca 1'i seçilir.)</td></tr>
-<tr><td class="align-left"><strong>9 Mart 2021</strong></td><td class="align-left">GKH–GDT (2-A Mazeret)</td><td class="align-left">60 dk</td><td class="align-left">3 soru (30 + 30 + 40 = 100 puan)</td><td class="align-left">Aynı puan kırma uyarısı + <strong><em>"Kaynak kullanımı serbesttir."</em></strong> (Ezberden ziyade gerekçeli analiz ve örnek beklenir.)</td></tr>
+<tr><td class="align-left"><strong>9 Mart 2021</strong></td><td class="align-left">GKH–GDT (2-A Mazeret)</td><td class="align-left">60 dk</td><td class="align-left">3 soru (30 + 30 + 40 = 100 puan)</td><td class="align-left">Aynı puan kırma uyarısı + <em><strong>"Kaynak kullanımı serbesttir."</strong></em> (Ezberden ziyade gerekçeli analiz ve örnek beklenir.)</td></tr>
 <tr><td class="align-left"><strong>1 Mart 2024</strong></td><td class="align-left">GKH–GDT (2-B Mazeret)</td><td class="align-left">40 dk</td><td class="align-left">4 soru (<strong>yalnızca istediğiniz ikisi</strong> yanıtlanır)</td><td class="align-left">Aynı puan kırma uyarısı + <em>"İkiden fazlasının yanıtlanması halinde yalnızca ilk iki yanıt dikkate alınacaktır."</em></td></tr>
 </tbody>
 </table>
@@ -1314,7 +1364,7 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>Ekonomik, gerekçeli, odaklı yanıt:</strong> <em>"Gerekçesiz yanıt, boş söz, ilgisiz açıklama vb. puan kaybına neden olur."</em> ve <em>"Cevaplar için bir tam kağıt yeterlidir."</em> Bülent Algan uzun girişler, ders dışı siyasi yorumlar veya ezberlenmiş ama soruya bağlanmamış paragraflardan puan kırar; <strong>her iddia "çünkü..." gerekçesiyle ve bir somut örnek veya karşılaştırmayla</strong> desteklenmelidir.</li>
 </ol>
 <div class="tip-box">
-<p class="tip-title"><span class="tip-badge">İpucu</span>Bir Tam Kâğıtta Tam Puanlık Cevap Mimarisi (4 Adım)</p>
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Bir Tam Kâğıtta Tam Puanlık Cevap Mimarisi (4 Adım)</span></p>
 <ol>
 <li><strong>Tanım / Tez (2–3 cümle):</strong> Sorulan kavramı veya pasajdaki tutumu doğrudan adlandırın; dolambaçlı tarihçe girişi yapmayın.</li>
 <li><strong>Ayrım ve Gerekçe (madde madde):</strong> Kavramın zorunlu unsurlarını ve <em>"neden?"</em> sorusunun cevabını net başlıklar altında kurun (örn. <em>objektiflik = dışsal tespit edilebilirlik</em>).</li>
@@ -1357,7 +1407,7 @@ html[data-theme="dark"] .tip-badge {
 <p><strong>Uyarı (2018–2019 Test / Doğru-Yanlış İhtimali — Not s. 116, s. 117, s. 209):</strong> Ders notunun 2018 güz ve 2019 bahar kayıtlarında Bülent Hoca'nın kalabalık dönemlerde klasik yerine <strong>Doğru-Yanlış (D/Y) veya çoktan seçmeli test</strong> uyguladığı açıkça belirtilir (<em>Not s. 116</em>: <em>"Devletin Unsurları / egemenlik sonuna kadar sorumlu; D/Y veya çoktan seçmeli"</em>; <em>Not s. 117</em>: 2019 vizesinin çoktan seçmeli çözüldüğü; <em>Not s. 209</em>: finalin <em>"Devletin Unsurları konusundan itibaren"</em>, klasik olmayıp D/Y veya seçenekli olacağı; ayrıca <em>Matrix</em> filminin ders bağlamında isteğe bağlı takdir ödevi olarak verildiği).</p>
 </blockquote>
 <div class="tip-box">
-<p class="tip-title"><span class="tip-badge">İpucu</span>D/Y ve Test Tuzaklarına Karşı 8 Kritik Kontrol Noktası</p>
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>D/Y ve Test Tuzaklarına Karşı 8 Kritik Kontrol Noktası</span></p>
 <ul>
 <li>Antik Yunan polisinde kamusal alan–özel alan ayrımı <strong>YOKTUR</strong>; <em>polis</em>, klasik kent devletinden farklıdır (<em>kent–kırsal eşitliği vardır</em>).</li>
 <li><strong>Yasallık = Meşruluk değildir</strong>; yasallık yalnızca meşruluğa <strong>karinedir</strong>.</li>
@@ -1368,6 +1418,40 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>İbni Haldun'da <em>asabiyet</em> (soybağı)</strong> biyolojik/ırkçı değildir; işlevsel bir dayanışma aracıdır.</li>
 <li><strong>Machiavelli'ye Kilise'nin asıl tepkisi</strong> "her yol mübah" demesi değil, <strong>iktidarın kaynağı konusunda susmasıdır</strong>.</li>
 </ul>
+</div>
+</div>
+<div class="study-subsection" data-sub-id="b-1-5-ogrenme-teknikleri-rehberi-ve-7-gunluk-aralikli-tekrar-cizelgesi">
+<h3 id="b-1-5-ogrenme-teknikleri-rehberi-ve-7-gunluk-aralikli-tekrar-cizelgesi">1.5. Öğrenme Teknikleri Rehberi ve 7 Günlük Aralıklı Tekrar Çizelgesi <a class="heading-anchor no-print" href="#b-1-5-ogrenme-teknikleri-rehberi-ve-7-gunluk-aralikli-tekrar-cizelgesi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th class="align-left">Teknik</th><th class="align-left">Nasıl Kullanılır?</th><th class="align-left">Genel Kamu Hukuku (GDT)'nda Neden İşe Yarar?</th></tr>
+</thead>
+<tbody>
+<tr><td class="align-left"><strong>1. Feynman Özeti (30 sn)</strong></td><td class="align-left">Her bölümün başındaki ipucu kutusunu kapatıp konuyu hukuk bilmeyen birine 3–4 sade cümleyle anlatın.</td><td class="align-left"><em>Soyut devlet</em>, <em>yasallık–meşruluk</em>, <em>istisnai hal</em> ve <em>asabiyet</em> gibi ağır kavramları ezberden çıkarıp somut örneklere oturtur.</td></tr>
+<tr><td class="align-left"><strong>2. Akrostiş / Hafıza Kodları</strong></td><td class="align-left">Çok maddeli listeleri (<strong>Ç-G-A-P-K-N-İ</strong>, <strong>K-İ-S-D</strong>, <strong>P-Y-T-D</strong>, <strong>M-S-D-B</strong>, <strong>K-E-R-D-Y</strong>) kısa harf kodlarıyla çağırın.</td><td class="align-left">Klasik sorularda tek bir ölçütü unutmak, D/Y testlerinde ise komşu kuramları karıştırmak doğrudan puan kaybettirir; kodlar bunu önler.</td></tr>
+<tr><td class="align-left"><strong>3. Karar Ağaçları</strong></td><td class="align-left">Alıntı, pasaj veya D/Y maddesi okurken karar ağacı kutularındaki dalları yukarıdan aşağıya takip edin.</td><td class="align-left"><em>Hangi itaat tutumu?</em>, <em>hangi sözleşmeci?</em>, <em>polis mi kent devleti mi?</em>, <em>biçimsel mi maddi mi bütünsel hukuk devleti?</em> teşhisini hızlandırır.</td></tr>
+<tr><td class="align-left"><strong>4. Aktif Hatırlama</strong></td><td class="align-left">Her bölümün sonundaki 4 soruyu nota bakmadan yanıtlayın; sonra kısa kontrol anahtarıyla karşılaştırın.</td><td class="align-left">Pasif okumanın yarattığı <em>“biliyorum”</em> yanılsamasını kırar ve Bülent Algan'ın aradığı <em>gerekçeli + karşılaştırmalı + örnekli</em> yazma refleksini geliştirir.</td></tr>
+<tr><td class="align-left"><strong>5. Aralıklı Tekrar</strong></td><td class="align-left">Aşağıdaki 7 günlük çizelgeye göre bölüm, tablo, çıkmış/olası soru, düşünür sözlüğü ve D/Y tuzaklarını artan aralıklarla tekrar edin.</td><td class="align-left">209 sayfalık kuramsal ve tarihsel yükü son geceye yığmadan kalıcı bir kavram ağına dönüştürür.</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="b-7-gunluk-aralikli-tekrar-cizelgesi">7 Günlük Aralıklı Tekrar Çizelgesi <a class="heading-anchor no-print" href="#b-7-gunluk-aralikli-tekrar-cizelgesi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th class="align-left">Gün</th><th class="align-left">Ana Odak</th><th class="align-left">Aktif Görev</th><th class="align-left">Süre</th></tr>
+</thead>
+<tbody>
+<tr><td class="align-left"><strong>1. Gün</strong></td><td class="align-left">Bölüm 1–2 + Tablo 1–3</td><td class="align-left">GKH/Anayasa/Siyaset ayrımını, siyasal iktidarın 4 niteliğini, <strong>Ç-G-A-P-K-N-İ</strong> (7'li itaat tutumları), yasallık–meşruluk karinesini, Weber 4 ölçütünü ve Easton 3 kaynağını kapatıp yaz.</td><td class="align-left">75–90 dk</td></tr>
+<tr><td class="align-left"><strong>2. Gün</strong></td><td class="align-left">Bölüm 3–4 + Tablo 4</td><td class="align-left">10 dk Bölüm 1–2 hızlı tekrarı yap; 4 siyaset anlayışı, Schmitt (istisnai hal, dost–düşman), 7 kuram, Oppenheimer 3 yağma ve Hobbes–Locke–Rousseau karşılaştırmasını karar ağacından çiz.</td><td class="align-left">90 dk</td></tr>
+<tr><td class="align-left"><strong>3. Gün</strong></td><td class="align-left">Bölüm 5–6 + Tablo 5–7</td><td class="align-left">3 vs. 4 unsur, devlet–ülke kuramları, vatanın dönüşümü, Tönnies, objektif/subjektif millet, vatandaşlık, Bodin–Hobbes, milli vs. halk egemenliği ve Habermas'ın 3 küreselleşme etkisini karşılaştır.</td><td class="align-left">90 dk</td></tr>
+<tr><td class="align-left"><strong>4. Gün</strong></td><td class="align-left">Bölüm 7–8 + Tablo 8</td><td class="align-left">10 dk Bölüm 1–6 kırmızı çizgi taraması yap; Clastres 4 yoksunluğu, şefin 4 koşulu, polisin 5 özelliği (kamusal–özel ayrımı yok), Poggi 3 Latince kavramı, Magna Carta ve Weber bürokrasisinin 4 niteliğini doğrula.</td><td class="align-left">90 dk</td></tr>
+<tr><td class="align-left"><strong>5. Gün</strong></td><td class="align-left">Bölüm 9–10 + Tablo 9–10</td><td class="align-left">Biçimsel/maddi/bütünsel hukuk devleti, Montesquieu, vesayetçi demokrasinin 5 özelliği, devlet aklı, Machiavelli (Kilise'nin asıl tepkisi) ve İbni Haldun (<em>asabiyet</em> + 5 tavır) özetlerini kendi cümlelerinle anlat.</td><td class="align-left">90 dk</td></tr>
+<tr><td class="align-left"><strong>6. Gün</strong></td><td class="align-left">12 Çıkmış Soru + 33 Düşünürlük Sözlük</td><td class="align-left">2002, 2005, 2021 ve 2024 sınav sorularını süre tutarak <em>4 adımlı cevap mimarisiyle</em> yaz; ardından Düşünür–Eser–Kavram Sözlüğü'ndeki 33 düşünürü tek tek kontrol et.</td><td class="align-left">90–120 dk</td></tr>
+<tr><td class="align-left"><strong>7. Gün</strong></td><td class="align-left">30 Olası Soru + 20 D/Y Tuzağı</td><td class="align-left">Sorumlu olduğun dönemin (vize/final) olası sorularından karma bir tam prova çöz; 20 D/Y tuzağını hızla tara ve hata yaptığın her madde için ilgili bölümün Feynman özetine ve karar ağacına dön.</td><td class="align-left">90–120 dk</td></tr>
+</tbody>
+</table>
 </div>
 <hr/>
 </div>
@@ -1380,6 +1464,37 @@ html[data-theme="dark"] .tip-badge {
 <h2 id="ders-ozeti">2. 10 Bölümlük Yoğunlaştırılmış Ders Özeti (Not s. 1–209) <a class="heading-anchor no-print" href="#ders-ozeti" aria-label="Bu başlığa doğrudan bağlantı">#</a></h2>
 <div class="study-subsection" data-sub-id="bolum-1-genel-devlet-teorisi-devlet-iktidar-ve-otorite-not-s-1-14">
 <h3 id="bolum-1-genel-devlet-teorisi-devlet-iktidar-ve-otorite-not-s-1-14">Bölüm 1: Genel Devlet Teorisi, Devlet, İktidar ve Otorite <em>(Not s. 1–14)</em> <a class="heading-anchor no-print" href="#bolum-1-genel-devlet-teorisi-devlet-iktidar-ve-otorite-not-s-1-14" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Genel Devlet Teorisi (GDT), tek bir ülkenin anayasasına bakmak yerine tüm devletlerin soyut, ortak mantığını hukuk gözlüğüyle (<strong>olması gereken</strong>) inceler; ama gerçeği görmek için fiili duruma (<strong>olan</strong>) da bakmak zorundadır. Devlet, binalar ya da insanlar gibi elle tutulur unsurlardan kurulsa da kendisi bir <strong>soyutlamadır</strong>; biz onu en çok boş yolda eve gelen 82 km/s radar cezasıyla hissederiz. Bir ülkede kural olarak tek bir <strong>siyasal iktidar</strong> bulunur ve meşru şiddet tekeli yalnızca onundur. Ancak salt zorla uzun süre yönetilemeyeceği için iktidarın sürdürülebilirliği, yönetilenlerin rıza ve itaat tutumlarına bağlıdır.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>Üç Disiplin Ayrımı — G-A-S:</strong> <strong>G</strong>KH (soyut, devlet, normatif) · <strong>A</strong>nayasa Hukuku (somut, iç kamu hukuku, normatif) · <strong>S</strong>iyaset Bilimi (modern: iktidar, pozitif).</li>
+<li><strong>Devlete 5 Yaklaşım — S-B-A-A-K:</strong> <strong>S</strong>ınıf yapısı (Oppenheimer) · <strong>B</strong>irleştirici yapı · <strong>A</strong>maç · <strong>A</strong>raç · <strong>K</strong>ötülük (liberal: katlanılan, anarşist: hemen yok edilecek, Marksist: kendiliğinden sönümlenecek).</li>
+<li><strong>Siyasal İktidarın 4 Niteliği — K-G-M-R:</strong> <strong>K</strong>apsam (uluslararası örgütler hariç) · <strong>G</strong>öreceli (nisbi) üstünlük · <strong>M</strong>eşru maddi güç/şiddet tekeli · <strong>R</strong>ıza ve itaat.</li>
+<li><strong>7'li İtaat Tutumları — Ç-G-A-P-K-N-İ:</strong> <strong>Ç</strong>aresizlik · <strong>G</strong>elenek · <strong>A</strong>pati · <strong>P</strong>ragmatik teslimiyet · <strong>K</strong>oşullu rıza · <strong>N</strong>ormatif mutabakat · <strong>İ</strong>deal normatif mutabakat.</li>
+</ul>
+</div>
+<h4 id="karar-agaci">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>BİR KAVRAM / İKTİDAR / İTAAT İFADESİ VERİLDİ
+│
+├─► 1. Hangi disiplinin bakışı soruluyor?
+│     ├─ Tüm devletler + soyut + normatif (olması gereken) ──► GKH / GDT
+│     ├─ Kendi devletinin anayasa normları + somut ──────────► Anayasa Hukuku
+│     └─ Gözlemlenen iktidar pratiği + pozitif (olan) ───────► Siyaset Bilimi
+│
+├─► 2. Bir güç odağı SİYASAL İKTİDAR sayılır mı?
+│     ├─ Kendi ülke + nüfus kapsamı yok (örn. BM, AB) ───────► HAYIR (sosyal/uluslarüstü)
+│     ├─ Ayrılma serbest + zorlayıcı ceza yok (dernek) ──────► HAYIR (sosyal iktidar)
+│     └─ Kapsam + göreceli üstünlük + meşru şiddet + rıza ───► EVET (siyasal iktidar)
+│
+└─► 3. Yönetilenin itaat tutumu hangisi? (Not s. 14 — 7'li skala)
+      ├─ Açık yaptırım/zor korkusu ──────────────────────────► Çaresizlik
+      ├─ Zor ve rıza dışı: alışkanlık / kayıtsızlık / başka
+      │  düzen hayal edememe ─────────────────────────► Gelenek / Apati / Pragmatik tes.
+      └─ Rıza var: yararlı → doğru → en iyisi ────────► Koşullu / Normatif / İdeal mut.</code></pre>
 <ul>
 <li><strong>GDT'nin Konusu ve Konumu (s. 1–2):</strong> Genel Kamu Hukukunun devleti kuramsal biçimde inceleyen dalı <strong>Genel Devlet Teorisi (GDT)</strong>'dir. Devleti toplumsal, hukuki ve siyasal yönleriyle; kökeni, gelişimi, unsurları, üstün kudret–özgürlük ve uluslararası düzen dengesi, organları ve işlevleri bakımından ele alır.
 <ul>
@@ -1387,7 +1502,7 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>GKH vs. Siyaset Bilimi:</strong> Klasik siyaset biliminin de konusu devletti; <strong>modern siyaset biliminin temel konusu iktidardır</strong>. GKH bir hukuk dalı olarak <strong>normatif</strong> (<em>"olması gereken"</em>, biçimlendirici) bilimdir; Siyaset Bilimi ise <strong>pozitif sosyal bilim</strong> (<em>"olan"</em>, gözleme dayalı) niteliğindedir.</li>
 </ul></li>
 <li><strong>Devleti Gözlemlemenin İki Yolu — Kelsen vs. Vakıa (s. 2–3):</strong> Devlet ya bir <strong>vakıa (<em>"olan düzen"</em>)</strong> ya da <strong>Hans Kelsen</strong>'in saf hukuk kuramındaki gibi <strong>saf normlar bütünü (<em>"olması gereken"</em>)</strong> olarak incelenir. Modern devleti kavramak için ikisi birlikte gerekir; çünkü <em>"olması gereken"</em> her zaman <em>"olan"</em>ı göstermez. Örnek: Anayasadaki <em>"egemenlik kayıtsız şartsız milletindir"</em> normu bir <em>"olması gereken"</em>dir; oysa fiiliyatta küçük bir azınlık bu güce el koyabilir ve bunu salt anayasa metninden göremezsiniz.</li>
-<li><strong>Etimoloji ve Tanım Güçlüğü (s. 3–4):</strong> Arapça kökenli <strong>devlet</strong>, dolaşım anlamına gelen <strong><em>tedavül</em></strong> ile aynı köktendir (<em>iktidarın el değiştirmesi</em> çağrışımı). Batı dillerindeki <strong><em>state</em></strong> ise Latince durağanlık bildiren <strong><em>status</em></strong> sözcüğünden gelir (iki kökte zıt çağrışım). Eski Yunan'da karşılığı <strong><em>polis</em></strong>tir (<em>site / kent devleti</em>, modern devletle örtüşmez). Devletin kesin uzlaşılmış tek bir tanımı yoktur (bir yazar 145 tanım saymıştır) ve her disiplin devlete farklı anlam yükler.</li>
+<li><strong>Etimoloji ve Tanım Güçlüğü (s. 3–4):</strong> Arapça kökenli <strong>devlet</strong>, dolaşım anlamına gelen <em><strong>tedavül</strong></em> ile aynı köktendir (<em>iktidarın el değiştirmesi</em> çağrışımı). Batı dillerindeki <em><strong>state</strong></em> ise Latince durağanlık bildiren <em><strong>status</strong></em> sözcüğünden gelir (iki kökte zıt çağrışım). Eski Yunan'da karşılığı <em><strong>polis</strong></em>tir (<em>site / kent devleti</em>, modern devletle örtüşmez). Devletin kesin uzlaşılmış tek bir tanımı yoktur (bir yazar 145 tanım saymıştır) ve her disiplin devlete farklı anlam yükler.</li>
 <li><strong>Devlete İlişkin 5 Temel Yaklaşım (s. 4–5):</strong>
 <ol>
 <li><strong>Sınıf yapısı:</strong> <strong>Franz Oppenheimer</strong>'a göre tarihteki tüm devletler fetih ve boyun eğdirmeyle kurulmuş sınıf devletleridir.</li>
@@ -1396,7 +1511,7 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>Araç:</strong> Toplumsal düzeni ve barışı güvence altına almaya yarayan araç.</li>
 <li><strong>Kötülük:</strong> <em>Liberaller</em> için katlanılması gereken kötülük; <em>anarşistler</em> için <strong>hemen yok edilmesi</strong> gereken yapı; <em>Marksistler</em> içinse belli bir aşamadan sonra <strong>kendiliğinden sönümlenecek</strong> baskı aygıtı.</li>
 </ol></li>
-<li><strong>Devlet Bir Soyutlamadır (s. 6–9):</strong> Bina, sütunlar veya halkın toplamı tek başına devlet değildir; <strong>tüm unsurları somut</strong> olduğu halde ortaya çıkan sonuç <strong>soyut</strong> bir zihinsel/hukuki kabuldür <em>(millet kavramı ise geçmiş ve geleceği kapsadığı için yalnızca kısmen somuttur)</em>. Bir yazarın dediği gibi <em>"insanlar başka insanlara itaat etmemek için devleti icat etmişlerdir."</em> Modern öncesinde yöneten–devlet ayrışmamıştı: XIV. Louis'nin <strong><em>"Devlet benim"</em></strong> sözü o dönemin gerçeğini yansıtır. <strong>Hazine (<em>Fiskus</em>) teorisi</strong> ile kralın hazinesi ile devletinki ayrışıp sorumluluğa giden ilk adım atılmıştır. ABD'li yargıcın benzetmesiyle devlet <strong><em>"tanımlayamam ama gördüğümde tanırım"</em></strong> niteliğindedir — örneğin boş yolda <strong>82 km/s radar cezasının</strong> eve gelmesiyle hissedilir. Günümüzde ise dünyada iktidarın <strong>yeniden kişiselleşmesi</strong> eğilimi belirginleşmektedir.</li>
+<li><strong>Devlet Bir Soyutlamadır (s. 6–9):</strong> Bina, sütunlar veya halkın toplamı tek başına devlet değildir; <strong>tüm unsurları somut</strong> olduğu halde ortaya çıkan sonuç <strong>soyut</strong> bir zihinsel/hukuki kabuldür <em>(millet kavramı ise geçmiş ve geleceği kapsadığı için yalnızca kısmen somuttur)</em>. Bir yazarın dediği gibi <em>"insanlar başka insanlara itaat etmemek için devleti icat etmişlerdir."</em> Modern öncesinde yöneten–devlet ayrışmamıştı: XIV. Louis'nin <em><strong>"Devlet benim"</strong></em> sözü o dönemin gerçeğini yansıtır. <strong>Hazine (<em>Fiskus</em>) teorisi</strong> ile kralın hazinesi ile devletinki ayrışıp sorumluluğa giden ilk adım atılmıştır. ABD'li yargıcın benzetmesiyle devlet <em><strong>"tanımlayamam ama gördüğümde tanırım"</strong></em> niteliğindedir — örneğin boş yolda <strong>82 km/s radar cezasının</strong> eve gelmesiyle hissedilir. Günümüzde ise dünyada iktidarın <strong>yeniden kişiselleşmesi</strong> eğilimi belirginleşmektedir.</li>
 <li><strong>İktidar ve Siyasal İktidarın 4 Niteliği (s. 9–14):</strong> İktidar en az iki kişi gerektirir; bir iradenin karşı çıkılsa bile uygulanabilme olanağıdır ve eşitsiz bir ilişki doğurur. Çoğunluk görüşüne göre siyasal iktidar, sosyal iktidardan <strong>4 nitelikle</strong> ayrılır:
 <ol>
 <li><strong>Kapsam:</strong> Ülkenin ve üzerindeki tüm insanların tamamını kapsar; bir ülkede kural olarak tek siyasal iktidar olur (birey çok sayıda sosyal iktidara, tek siyasal iktidara tabidir). <strong>Uluslararası örgütler</strong> üzerinde siyasal iktidar icra edecekleri kendi toprak/nüfuslarına sahip olmadıkları için <strong>siyasal iktidar sayılmazlar</strong>.</li>
@@ -1407,15 +1522,56 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>7'li İtaat Tutumları Skalası (Not s. 14):</strong> Ders notunda hocanın dağıttığı fotokopinin son başlıkları olarak <strong>yedi tutum doğrudan sıralanmıştır:</strong> <em>çaresizlik, gelenek, apati, pragmatik teslimiyet, koşullu rıza, normatif mutabakat, ideal normatif mutabakat.</em> (Notta bu terimlerin yalnızca başlıkları yer alır; ayrıntılı içerikleri ders fotokopisi ve ilgili literatür [David Held'in itaat/meşruluk tipolojisi] çerçevesinde <strong>Tablo 2</strong>'de açımlanmıştır.)</li>
 <li><strong>Otorite (s. 14):</strong> İki yaklaşım vardır: (1) İktidarla <strong>eş anlamlı</strong> gören yaklaşım; (2) <strong>meşru iktidar</strong> olarak gören yaklaşım (emir ve kararları tartışmasız geçerli ve uyulması gerekli sayılan iktidar).</li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>Genel Kamu Hukukunu Anayasa Hukukundan ve modern Siyaset Biliminden <em>konu, soyutluk ve bilim türü</em> ölçütleriyle ayırın.</li>
+<li>Devlet neden yalnızca Hans Kelsen'in saf normlar kuramıyla anlaşılamaz? Anayasadan bir örnekle gösterin.</li>
+<li>Uluslararası örgütler neden siyasal iktidar sayılmaz; bireyin meşru müdafaa, zaruret hali veya ruhsatlı silah kullanması devletin şiddet tekeliyle nasıl bağdaşır?</li>
+<li>7'li itaat tutumları skalasında <em>gelenek</em>, <em>apati</em> ve <em>pragmatik teslimiyet</em> arasındaki temel fark nedir; "düzen hoşnutsuz ama başka türlüsü düşünülemiyor" hali hangisine karşılık gelir?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) GKH soyut/normatif/devlet; Anayasa somut/iç kamu hukuku/normatif; modern Siyaset Bilimi pozitif (<em>olan</em>)/iktidar. (2) Norm <em>olması gereken</em>i söyler, fiili <em>olan</em>ı gizleyebilir (ör. "egemenlik milletindir" yazarken fiilen küçük bir azınlığın güç kullanması). (3) Kendi ülke ve nüfusları üzerinde iktidarları yoktur; bireyin sayılan üç istisnası meşruluğunu bizzat devletten alır. (4) Üçü de zor ve rıza dışıdır: gelenek sorgusuz alışkanlık, apati kayıtsızlık, pragmatik teslimiyet ise memnuniyetsizliğe rağmen alternatif hayal edememedir (pasaj örneği).</li>
+</ul>
 </div>
 <div class="study-subsection" data-sub-id="bolum-2-mesruluk-yasallik-max-weber-ve-david-easton-not-s-15-30">
 <h3 id="bolum-2-mesruluk-yasallik-max-weber-ve-david-easton-not-s-15-30">Bölüm 2: Meşruluk, Yasallık, Max Weber ve David Easton <em>(Not s. 15–30)</em> <a class="heading-anchor no-print" href="#bolum-2-mesruluk-yasallik-max-weber-ve-david-easton-not-s-15-30" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Bir iktidarın kâğıt üzerindeki anayasaya uygun olması <strong>yasallık</strong>, yönetilenlerin onun yönetme hakkına gerçekten inanması ise <strong>sosyopolitik meşruluk</strong>tur; bu ikisi aynı şey değildir, yasallık sadece aksi kanıtlanana kadar meşruluğa bir <strong>karine</strong>dir. Kimin meşru olduğunu hukuk, ideoloji ya da ahlak gibi evrensel/objektif bir cetvelle ölçemeyiz; ayrıca %51 gibi basit bir çoğunluk yetmez, çok geniş bir uzlaşma (<strong>consensus</strong>) gerekir. Max Weber otoriteyi üç ideal tipe (<em>geleneksel, hukuki, karizmatik</em>) ayırır ama darbe rejimleri bu üç kalıba sığmaz. İşte David Easton'un üç kaynağı (<em>ideolojik, yapısal, ekip ve somut başarı</em>), Weber'in bu kör noktasını kapatmak için devreye girer.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>Objektif Temel Olamayan 3 Aday — H-İ-A:</strong> <strong>H</strong>ukuk (yalnız karine) · <strong>İ</strong>deoloji (herkes inanmaz) · <strong>A</strong>hlak (evrensel değildir).</li>
+<li><strong>Weber'in 4 Ölçütü — K-İ-S-D:</strong> <strong>K</strong>aynak · <strong>İ</strong>taat yönü (şahsa mı makama mı) · <strong>S</strong>üre · <strong>D</strong>önüşüm.</li>
+<li><strong>Weber'in 3 İdeal Tipi — G-H-K:</strong> <strong>G</strong>eleneksel (veraset/şahıs/uzun) · <strong>H</strong>ukuki-akılcı (kural/makam/uzun/dönüşmez) · <strong>K</strong>arizmatik (Tanrı vergisi/şahıs/kısa/dönüşmek zorunda).</li>
+<li><strong>Easton'un 3 Meşruluk Kaynağı — İ-Y-L:</strong> <strong>İ</strong>deolojik (değer/inanç sistemi) · <strong>Y</strong>apısal/statüsel (normların kabulü) · <strong>L</strong>iderin kişisel nitelikleri (ekip/kadro + somut başarı).</li>
+</ul>
+</div>
+<h4 id="karar-agaci-2">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-2" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>BİR İKTİDARIN MEŞRULUĞU VE OTORİTE TİPİ İNCELENİYOR
+│
+├─► 1. Yasal (anayasaya uygun) olmak meşru olmaya yeter mi?
+│     ├─ HAYIR ──► Yasallık = meşruluk DEĞİL; yalnız aksi kanıtlanana kadar karinedir
+│     │            (Çelişki: Saddam plebisiti, 1917 Rusya, 1789 Fransa, Kurtuluş Savaşı)
+│     └─ Ölçüt ──► Yönetilenin hükümeti değil SİSTEMİ "tanınma değeri" (consensus)
+│
+├─► 2. Max Weber'in 3 ideal tipinden birine sığıyor mu?
+│     ├─ Kadim gelenek / veraset → şahsa itaat, uzun, dönüşebilir ────► Geleneksel
+│     ├─ Anayasa / kural → makama itaat, uzun, dönüşmez ─────────────► Hukuki (akılcı)
+│     ├─ Olağanüstü / sanılan nitelik → şahsa, kısa, dönüşmeli ──────► Karizmatik
+│     └─ Hiçbiri (örn. darbe rejimi) ────────────────────────────────► 3. adıma geç
+│
+└─► 3. David Easton'un 3 kaynağından hangisi devreye girer?
+      ├─ Toplumdaki değerler / inançlar sistemi ─────────────────────► İdeolojik kaynak
+      ├─ Siyasal yapının ve işleyiş normlarının kabulü ──────────────► Yapısal kaynak
+      └─ Ekip/kadro nitelikleri + somut başarı (Weber'den 2 fark) ───► Liderin kiş. nit.</code></pre>
 <ul>
 <li><strong>Sosyopolitik Meşruluk vs. Yasallık (s. 15–18):</strong>
 <ul>
 <li><strong>Yasallık (hukuki meşruluk):</strong> Yürürlükteki pozitif hukuka ve anayasaya uygunluktur. Pozitivistlere göre meşruluk–yasallık özdeştir.</li>
-<li><strong>Sosyopolitik meşruluk:</strong> Yönetilenlerin subjektif tutumuna dayalı <strong><em>"tanınma değeri"</em></strong>dir (<em>yönetenlerin yönetme hakkına sahip olduklarına inanılması</em>). Önemli ayrım: Mesele mevcut hükümeti/partiyi sevip sevmemek değil, <strong>siyasal sistemin kendisini meşru görüp görmemektir</strong>.</li>
-<li><strong>Çelişki örnekleri:</strong> Otoriter rejimlerdeki göstermelik <strong><em>plebisit</em></strong>ler (<strong>Saddam Hüseyin'in %100 oyu</strong>); <strong>1917 Rusya</strong> (yasal Çarlık rejiminin devrilmesi); <strong>1789 Fransa</strong> (hukuken tahtta olan kralın devrilmesi); <strong>Kurtuluş Savaşı</strong> (1876 Anayasası yürürlükteyken TBMM ve Ankara'nın meşruluk kazanması; <em>başkent Ankara seçiminin saltanatın kaldırılmasından daha çok tepki çekmesi</em>).</li>
+<li><strong>Sosyopolitik meşruluk:</strong> Yönetilenlerin subjektif tutumuna dayalı <em><strong>"tanınma değeri"</strong></em>dir (<em>yönetenlerin yönetme hakkına sahip olduklarına inanılması</em>). Önemli ayrım: Mesele mevcut hükümeti/partiyi sevip sevmemek değil, <strong>siyasal sistemin kendisini meşru görüp görmemektir</strong>.</li>
+<li><strong>Çelişki örnekleri:</strong> Otoriter rejimlerdeki göstermelik <em><strong>plebisit</strong></em>ler (<strong>Saddam Hüseyin'in %100 oyu</strong>); <strong>1917 Rusya</strong> (yasal Çarlık rejiminin devrilmesi); <strong>1789 Fransa</strong> (hukuken tahtta olan kralın devrilmesi); <strong>Kurtuluş Savaşı</strong> (1876 Anayasası yürürlükteyken TBMM ve Ankara'nın meşruluk kazanması; <em>başkent Ankara seçiminin saltanatın kaldırılmasından daha çok tepki çekmesi</em>).</li>
 <li><strong>Altın ilke:</strong> <strong>Yasallık, aksi kanıtlanana kadar meşruluğa karinedir.</strong></li>
 </ul></li>
 <li><strong>Meşruluğun Kaybedilmesi (s. 18–19):</strong> İktidar başta meşru iken sonradan (1) <strong>kendi tutumuyla</strong> (kendi kurallarını çiğnemek, zulmetmek, memnuniyetsizliği artırmak) veya (2) <strong>toplumun meşruluk anlayışının köklü dönüşümüyle</strong> (örn. 1789 Fransız Devrimi) meşruluğunu kaybedebilir.</li>
@@ -1439,12 +1595,50 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>Liderin kişisel nitelikleri:</strong> Weber'den <strong>iki köklü farkı</strong> vardır: (a) tek kişi değil <strong>ekip/kadronun</strong> nitelikleri, (b) olağanüstü/doğaüstü vasıf değil <strong>somut başarı</strong>.</li>
 </ol></li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-2">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-2" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>“Yasallık eşittir meşruluk” iddiası neden yanlıştır? Doğru hukuki ilkeyi ve iki somut çelişki örneğini yazın.</li>
+<li>Meşruluğun neden <em>hukuk, ideoloji veya ahlak</em> gibi objektif bir temeli kurulamaz? En az iki ders notu örneği verin.</li>
+<li>Max Weber'in 3 ideal otorite tipini 4 ölçüt üzerinden karşılaştırın; karizmatik otorite neden kalıcılık için dönüşmek zorundadır?</li>
+<li>David Easton, Weber'in hangi boşluğunu doldurur; üçüncü kaynağı olan “liderin kişisel nitelikleri” Weber'in karizmatik otoritesinden hangi iki noktada ayrılır?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) Yasallık yalnız aksi kanıtlanana kadar meşruluğa karinedir (ör. Saddam'ın %100 oylu plebisiti, 1917 Rusya/1789 Fransa veya 1876 AY yürürlükteyken TBMM ve Ankara'nın meşruluk kazanması). (2) Hukuk yalnız karinedir; ideoloji herkeste aynı değildir; ahlak evrensel değildir (evlenme hakkı, ömür boyu nafaka, 1926 İsviçre Medeni Kanunu uyumu). (3) Kaynak–itaat yönü–süre–dönüşüm; karizma şahsa bağlı ve kısa süreli/devredilemez olduğundan hukuki ya da geleneksele dönüşmezse çöker. (4) Darbe rejimleri gibi üç tipe sığmayan durumları açıklar; farkı (a) tek kişi değil ekip/kadro olması ve (b) doğaüstü/olağanüstü vasıf değil somut başarıya dayanmasıdır.</li>
+</ul>
 </div>
 <div class="study-subsection" data-sub-id="bolum-3-siyaset-kavrami-siyaset-anlayislari-ve-carl-schmitt-not-s-31-51">
 <h3 id="bolum-3-siyaset-kavrami-siyaset-anlayislari-ve-carl-schmitt-not-s-31-51">Bölüm 3: Siyaset Kavramı, Siyaset Anlayışları ve Carl Schmitt <em>(Not s. 31–51)</em> <a class="heading-anchor no-print" href="#bolum-3-siyaset-kavrami-siyaset-anlayislari-ve-carl-schmitt-not-s-31-51" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Kaynaklar sınırsız olsaydı (<em>yeryüzü cenneti</em>) siyasete gerek kalmazdı; ama kıt kaynakları kimin alacağı çatışma doğurduğu için siyaset devletten bile eskidir ve yöneten, yönetilen ve iktidar talibi arasındaki üçlü ilişkidir. Siyasete dar devlet işi diyen de vardır, kamusal hayat ya da barışçıl uzlaşma diyen de; en geniş tanım ise hem kamu hem özel alanda gücün ve kaynakların dağıtımıdır. Carl Schmitt'e göre ise siyasetin özü itaat değil <strong>dost–düşman ayrımıdır</strong> ve hukuk düzeni olağanüstü anda çöker: “egemen, istisnai hale karar verendir.” Anayasal OHAL'in aksine Schmittçi istisnai hal sınırsızdır ve anayasal güvenceleri “masaldan ibaret” bırakır.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>Siyasetin Üçlü Yapısı — Y-Y-İ:</strong> <strong>Y</strong>önetenler (sürdürmek ister) · <strong>Y</strong>önetilenler (adalet/güvence ister) · <strong>İ</strong>ktidarı ele geçirmek isteyenler (sıra ister).</li>
+<li><strong>4 Siyaset Anlayışı — Y-K-U-G:</strong> <strong>Y</strong>önetme sanatı (Machiavelli, dar) · <strong>K</strong>amusal hayat (özel alan dışlanır mı?) · <strong>U</strong>zlaşma ve uyum (işlev odaklı, en olumlu) · <strong>G</strong>ücün ve kaynakların dağıtımı (en geniş).</li>
+<li><strong>Schmittçi Siyasetin 4 Taşı — İ-Ö-U-T:</strong> <strong>İ</strong>stisnai hal kararı · <strong>Ö</strong>teki/dost–düşman ayrımı · <strong>U</strong>zlaşmanın reddi (kötülük/fiili tehdit şart değil) · <strong>T</strong>ekel (hesap vermeyen siyasetçi).</li>
+</ul>
+</div>
+<h4 id="karar-agaci-3">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-3" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>SİYASET TANIMI VEYA OLAĞANÜSTÜ YETKİ PASAJI İNCELENİYOR
+│
+├─► 1. Hangi siyaset anlayışı anlatılıyor?
+│     ├─ Kapalı kapılar ardı, devlet/hükümet işi (kişisel çıkar yok) ──► Yönetme sanatı
+│     ├─ Kamusal alan vs. özel alan sınırı (sendika/grev itirazı) ───► Kamusal hayat
+│     ├─ Şiddet tekeline başvurmadan ara yolla çözüm ────────────────► Uzlaşma ve uyum
+│     └─ Kamu + özel her alanda kıt kaynak dağıtımı ──► Güç ve kaynak dağıtımı
+│
+├─► 2. Olağanüstü durum anayasal OHAL mi, Schmittçi istisnai hal mi?
+│     ├─ Geçici, ölçülü, hukuki sınırlara tabi (örn. AY md. 15) ─────► Anayasal OHAL
+│     └─ Cari hukukta tanımsız, sınırsız, "masal" ────► Schmitt istisnai hali
+│
+└─► 3. Schmittçi düşman için kötü/saldırgan olmak şart mı?
+      └─ HAYIR ──► Gelecekteki çatışma olasılığı yeter; "öteki" zorunlu,
+                   uzlaşma reddedilir (Nazi soykırımı, Bosna Hersek).</code></pre>
 <ul>
 <li><strong>Siyasetin Doğuşu ve Üçlü Yapı (s. 31–32):</strong> <em>"Yeryüzü cenneti"</em>nde kaynaklar sınırsız olsaydı siyasete gerek olmazdı; <strong>kıt kaynakların/değerlerin sınırsız arzular arasında dağıtımı</strong> çatışma ihtimali doğurur ve siyaseti zorunlu kılar. Siyaset devletten önce de vardı; <strong>yönetenler</strong> (iktidarı sürdürmek ister), <strong>yönetilenler</strong> (adalet ve güvence ister) ve <strong>iktidarı ele geçirmek isteyenler</strong> (yönetme sırasını ister) arasındaki üçlü ilişkidir.</li>
-<li><strong>Etimoloji ve Olumsuz Algı (s. 32–35):</strong> Batı'daki <strong><em>politika</em></strong> Yunanca <em>polis</em>ten (<em>polise ait işler</em>) gelir; Arapça <strong><em>siyaset</em></strong> ise at bakan/eğiten <strong><em>seyis</em></strong> ile aynı köktendir. Osmanlı'da Topkapı Sarayı'ndaki <strong><em>siyaset çeşmesi</em></strong> (siyasi infaz) ve <strong><em>siyaseten katl</em></strong> (şehzade katli) olumsuz algıyı pekiştirmiştir <em>(Zübük filmi örneği)</em>. Siyaset barışçıl çözüm arasa da <strong>savaşı ve şiddeti</strong> dışlamaz: <strong>Clausewitz</strong> <em>(ders notunda s. 34'te "Avusturyalı asker/yazar" biçiminde anılır)</em> <em>"doğru savaş siyasi amaçları olan savaştır"</em> der; <strong>Hiroşima ve Nagasaki</strong>'nin sivil hedefler olarak vurulması Tokyo'daki siyasal kararı zorlama amacı taşır. <strong>Franz Oppenheimer</strong> <em>(s. 4'te adıyla; s. 35'te "Devlet kitabının yazarı Alman asıllı yazar" olarak anılır)</em> geçim yolunu ikiye ayırır: emekle kazanma (<strong>iktisat</strong>) ve zorla/soygunculukla alma (<strong>siyaset</strong>). <em>Üniversite sınavı</em> ise çatışmanın uzlaşmayla çözümüne olumlu bir örnektir.</li>
+<li><strong>Etimoloji ve Olumsuz Algı (s. 32–35):</strong> Batı'daki <em><strong>politika</strong></em> Yunanca <em>polis</em>ten (<em>polise ait işler</em>) gelir; Arapça <em><strong>siyaset</strong></em> ise at bakan/eğiten <em><strong>seyis</strong></em> ile aynı köktendir. Osmanlı'da Topkapı Sarayı'ndaki <em><strong>siyaset çeşmesi</strong></em> (siyasi infaz) ve <em><strong>siyaseten katl</strong></em> (şehzade katli) olumsuz algıyı pekiştirmiştir <em>(Zübük filmi örneği)</em>. Siyaset barışçıl çözüm arasa da <strong>savaşı ve şiddeti</strong> dışlamaz: <strong>Clausewitz</strong> <em>(ders notunda s. 34'te "Avusturyalı asker/yazar" biçiminde anılır)</em> <em>"doğru savaş siyasi amaçları olan savaştır"</em> der; <strong>Hiroşima ve Nagasaki</strong>'nin sivil hedefler olarak vurulması Tokyo'daki siyasal kararı zorlama amacı taşır. <strong>Franz Oppenheimer</strong> <em>(s. 4'te adıyla; s. 35'te "Devlet kitabının yazarı Alman asıllı yazar" olarak anılır)</em> geçim yolunu ikiye ayırır: emekle kazanma (<strong>iktisat</strong>) ve zorla/soygunculukla alma (<strong>siyaset</strong>). <em>Üniversite sınavı</em> ise çatışmanın uzlaşmayla çözümüne olumlu bir örnektir.</li>
 <li><strong>4 Siyaset Anlayışı (s. 35–40):</strong>
 <ol>
 <li><strong>Yönetme (Hükümet Etme) Sanatı:</strong> Klasik, dar, kapalı kapılar ardındaki hükümet/devlet iktidarı faaliyeti (sivil toplum ve partileri dışlar); kökeni <strong>Machiavelli</strong>'ye götürülür (ülke çıkarı için yalan/korkutma/sözünde durmama; <em>kişisel çıkar hariç</em>).</li>
@@ -1455,7 +1649,7 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>Carl Schmitt — İstisnai Hal ve Egemenlik (s. 41–44):</strong> Almanya'nın büyük hukukçusu Schmitt, zekâsını Hitler ideolojisine hizmet ettirmiştir. Hukukun merkezine <strong>istisnai hali</strong> (<em>deprem/tsunamiye göre bina yapma analojisi</em>) koyar:
 <ul>
 <li>İstisnai hal <strong>cari hukuk düzeninde tanımlanmamıştır</strong>; devletin varlığına kasteden had safhada zarurettir ve önceden kodifiye edilemez.</li>
-<li><strong><em>"Egemen, istisnai hale karar verendir."</em></strong> Bu karar verildiği an anayasal güvencelerin (milli egemenlik, temel haklar, kuvvetler ayrılığı, hukuk devleti) tamamı <strong><em>"masaldan ibaret"</em></strong> kalır.</li>
+<li><em><strong>"Egemen, istisnai hale karar verendir."</strong></em> Bu karar verildiği an anayasal güvencelerin (milli egemenlik, temel haklar, kuvvetler ayrılığı, hukuk devleti) tamamı <em><strong>"masaldan ibaret"</strong></em> kalır.</li>
 <li><strong>Bodin vs. Schmitt:</strong> Bodin'de egemenin kâğıt üstünde de olsa doğal/tanrısal yasa, adalet ve anlaşma sınırları vardır; Schmitt'te istisnai halde hukuk zaten ortadan kalktığı için hiçbir sınır ve "hukuksuzluk" nitelemesi kalmaz.</li>
 <li><strong>Anayasal OHAL farkı:</strong> Demokratik anayasal OHAL (örn. AY md. 15) geçicidir, ölçülüdür ve hukuki sınırlara tabidir; Schmittçi istisnai hal sınırsızdır.</li>
 </ul></li>
@@ -1466,13 +1660,51 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>Dost–düşman ayrımı:</strong> Siyasetin özü itaat değil, <strong>dostu ve düşmanı ayırt etmektir</strong>. Düşmanla uzlaşılmaz; yok edilir veya zararsız kılınır. <strong>Düşmanın kötü olması ya da fiili tehdit oluşturması şart değildir</strong> (gelecekte çatışma olasılığı yeterlidir). Siyasal alan için <strong>öteki/yabancı</strong> zorunludur ve dost–düşmanı belirleme yetkisi <strong>kimseye hesap vermeyen siyasetçinin tekelindedir</strong>. Sonuçları: <strong>Nazi soykırımı</strong> (komşu Yahudiler/Çingeneler, <em>Çöküş</em> filmi, Çekoslovakya'ya saldırıyla başlayan II. Dünya Savaşı) ve Yugoslavya'nın dağılmasında <strong>Bosna Hersek</strong>.</li>
 </ul></li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-3">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-3" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>“Kamusal hayat olarak siyaset” anlayışına getirilen temel eleştiri nedir? Sendikalar, 1982 Anayasası ve liberal–feminist yaklaşım farklarıyla açıklayın.</li>
+<li>Carl Schmitt'in <em>istisnai hal</em> kurgusu, Jean Bodin'in egemenlik sınırlarından ve demokratik anayasal OHAL'den (AY md. 15) nasıl ayrılır?</li>
+<li>“Siyaset evrensel, devlet tarihseldir” yargısını ders notundaki Türk tarihi örneğiyle kanıtlayın.</li>
+<li>Schmitt'in dost–düşman ölçütüne göre düşmanın kötü veya fiili tehdit oluşturması şart mıdır? Bu mantık hangi tarihsel felaketleri beslemiştir?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) Özel alanda da siyaset vardır (grev/miting; 1982 AY'nin sendikalara siyaset yasağı bunu kanıtlar); liberaller sivil alanı geniş/siyaseti dar, feministler kadınlar dışlanmasın diye siyaseti geniş yorumlar. (2) Bodin'de kâğıt üstü de olsa doğal/tanrısal yasa ve anlaşma sınırı vardır; AY md. 15 geçici ve ölçülüdür; Schmitt'te istisnai halde hukuk kalktığından hiçbir sınır kalmaz. (3) Ekim 1918 Mondros sonrası devlet dağılmışken Müdafaa-i Hukuk ve Kongreler döneminde yoğun siyaset yapılmıştır. (4) Hayır, çatışma olasılığı yeterlidir; uzlaşma reddedilir ve yetki hesap vermeyen siyasetçidedir (Nazi soykırımı, Bosna Hersek).</li>
+</ul>
 </div>
 <div class="study-subsection" data-sub-id="bolum-4-devletin-kaynagi-kuramlari-ve-toplum-sozlesmesi-not-s-52-67">
 <h3 id="bolum-4-devletin-kaynagi-kuramlari-ve-toplum-sozlesmesi-not-s-52-67">Bölüm 4: Devletin Kaynağı Kuramları ve Toplum Sözleşmesi <em>(Not s. 52–67)</em> <a class="heading-anchor no-print" href="#bolum-4-devletin-kaynagi-kuramlari-ve-toplum-sozlesmesi-not-s-52-67" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Modern devlet yalnızca yaklaşık 500 yıllıktır ve nasıl doğduğunu tek başına açıklayan bilimsel bir kuram yoktur. Yedi klasik kuramdan ilk altısı devleti aileye, Tanrı'ya, içgüdüye, kaba kuvvete, ekonomiye veya canlı bedene bağlarken, <strong>yalnızca toplum sözleşmesi</strong> onu <strong>insan iradesine</strong> dayandırır. Üç büyük sözleşmeci kendi hayat deneyiminden bir “doğa hali” uydurur: <strong>Hobbes</strong> korkudan güvenliği seçer ve devleti sözleşmenin tarafı yapmaz; <strong>Locke</strong> özgürlüğü korumak için yalnız cezalandırmayı devreder ama devleti taraf sayarak mantık çelişkisine düşer; <strong>Rousseau</strong>'nun yanılmaz <em>genel irade</em>si ise çoğunlukçu demokrasi tehlikesi yaratır.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>Devletin Kaynağına Dair 7 Kuram — A-D-İ-K-E-B-T:</strong> <strong>A</strong>ile · <strong>D</strong>insel · <strong>İ</strong>çgüdüsel · <strong>K</strong>uvvet ve mücadele · <strong>E</strong>konomik · <strong>B</strong>iyolojik/organizmacı · <strong>T</strong>oplum sözleşmesi (insan iradesine bağlayan tek kuram).</li>
+<li><strong>Oppenheimer'in 3 Yağma Seçeneği — Ö-Y-A:</strong> <strong>Ö</strong>ldürüp yağmala (seneye kaynak kalmaz) · <strong>Y</strong>etecek kadar bırakıp her yıl yağmala · <strong>A</strong>nlaş (koruma karşılığı vergi + soylu–serf → ilk devlet).</li>
+<li><strong>Üç Sözleşmeci Şifresi — H-L-R:</strong> <strong>H</strong>obbes (kaos, güvenlik, devlet taraf <strong>değil</strong>) · <strong>L</strong>ocke (barış, 3+1 hak, devlet taraf <strong>çelişkisi</strong>) · <strong>R</strong>ousseau (mülkiyetle bozulma, yanılmaz genel irade, çoğunlukçuluk riski).</li>
+</ul>
+</div>
+<h4 id="karar-agaci-4">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-4" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>DEVLETİN KAYNAĞI VEYA SÖZLEŞME PASAJI VERİLDİ
+│
+├─► 1. Devleti İNSAN İRADESİNE mi bağlıyor?
+│     ├─ HAYIR ──► Aile (pater familias/Filmer) | Dinsel (Klasik / Thomas / İslam) |
+│     │            İçgüdüsel (Aristoteles) | Kuvvet (Oppenheimer Ö-Y-A) |
+│     │            Ekonomik (Marksizm: sönüm / anarşizm: yıkım) | Biyolojik (eşitsizlik)
+│     └─ EVET ───► TOPLUM SÖZLEŞMESİ KURAMI (2. adıma geç)
+│
+└─► 2. Hangi sözleşmeci düşünürün doğa hali / kurgusu?
+      ├─ Kaos (insan insanın kurdu) + güvenlik seçimi + tüm hak devri
+      │  + devlet sözleşmenin tarafı DEĞİL ──────────────────────────► Thomas Hobbes
+      ├─ Barışçıl + hayat/hürriyet/mülkiyet + yalnız cezalandırma devri
+      │  + devletin taraf sayılması (mantık çelişkisi) ──────────────► John Locke
+      └─ Mülkiyetle bozulan eşitlik + yanılmaz/mutlak genel irade
+         + çoğunlukçuluk riski (İsviçre minare, Kırşehir) ───────────► J.-J. Rousseau</code></pre>
 <ul>
 <li><strong>Giriş (s. 52–54):</strong> Modern devlet yaklaşık <strong>500 yıldır</strong> vardır; bayrak, vatan ve milli marşla kutsallaştırılır. Modern çağa dek düşünürler <em>"olan"</em>dan çok <em>"ideal devleti"</em> aradılar. Tüm durumları açıklayan tek bilimsel kuram yoktur; <strong>7 temel kuram</strong> öne çıkar:
 <ol>
-<li><strong>Aile Kuramı (s. 54–55):</strong> En eski kuram; ailenin büyüyerek devlete, Roma'daki <strong><em>pater familias</em></strong> otoritesinin devlet otoritesine dönüştüğünü savunur. <strong>Robert Filmer</strong>, ilk kralın Hz. Adem olduğunu ileri sürer. <em>Eleştiri:</em> Ailenin amacıyla devletin amacı farklıdır, mutlak <em>pater familias</em> her toplumda yoktur, bilimsel bulgu yoktur (devletler başka aşiretlere üstünlük kurarak doğar).</li>
+<li><strong>Aile Kuramı (s. 54–55):</strong> En eski kuram; ailenin büyüyerek devlete, Roma'daki <em><strong>pater familias</strong></em> otoritesinin devlet otoritesine dönüştüğünü savunur. <strong>Robert Filmer</strong>, ilk kralın Hz. Adem olduğunu ileri sürer. <em>Eleştiri:</em> Ailenin amacıyla devletin amacı farklıdır, mutlak <em>pater familias</em> her toplumda yoktur, bilimsel bulgu yoktur (devletler başka aşiretlere üstünlük kurarak doğar).</li>
 <li><strong>Dinsel Kuram (s. 55–58):</strong> İtaat ibadet sayılır (Firavun, Orta Çağ Avrupası ve İslam dünyası). Klasik Orta Çağ sloganı: <em>"Tüm iktidarlar Tanrı'dan gelir"</em> (kral yalnız Tanrı'ya hesap verir). <strong>Aquinolu Thomas</strong> (Katolik Kilisesi'nin resmi görüşü) kırılma yaratır: <em>"Tüm iktidarlar Tanrı'dan <strong>halk aracılığıyla</strong> gelir"</em> → hükümdar halka karşı sorumludur, doğal hukuku çiğnerse <strong>yumuşak direnme hakkı</strong> doğar. <strong>İslam düşüncesinde</strong> egemenlik Allah'ındır; kullanma yetkisi <strong>ümmete</strong> verilir, halife bunu ümmetten alır ve <strong>şeriata uygun olduğu sürece</strong> şartlı <strong>biat</strong> geçerlidir (saltanatın kaldırılması 1922, hilafetin kaldırılması 1924; <em>ders notunda s. 57'de "1922'de hilafet" ifadesi yer alır</em>). Bu kuram günümüzde de tamamen terk edilmemiştir.</li>
 <li><strong>İçgüdüsel Görüş (s. 58–59):</strong> <strong>Aristoteles</strong> (<em>"insan siyasal hayvandır"</em> / polisi savunma ve erdemli hayatın tek mekânı olarak yüceltme). <em>Eleştiri:</em> Devlet içgüdüden doğsaydı dünyadaki tüm devlet ve anayasaların birbirine benzemesi gerekirdi; çeşitliliği açıklayamaz.</li>
 <li><strong>Kuvvet ve Mücadele Kuramı (s. 59–60):</strong> En gerçekçi kuramlardan biri (<strong>Oppenheimer</strong>, <em>uluslararası hukuk ve pozitivistlerin "üst irade yoksa hukuk değildir" eleştirisi</em>). Mezopotamya ve Nil'deki ilk kent devletlerinde savaşçı göçebelerin yerleşik tarım toplumuna karşı <strong>3 yağma seçeneği</strong> vardır: (a) herkesi öldürüp yağmalamak (seneye kaynak kalmaz), (b) yetecek kadar bırakıp her yıl yağmalamak, (c) üretimi koruma karşılığı anlaşıp <strong>soylu–serf</strong> ayrımını ve ilk devleti kurmak. <em>Eksikliği:</em> Rızasız salt kuvvet kalıcı olamaz.</li>
@@ -1486,9 +1718,47 @@ html[data-theme="dark"] .tip-badge {
 </ul></li>
 </ol></li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-4">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-4" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>Aquinolu Thomas'ın dinsel kuram içindeki kırılma noktası nedir; İslam düşüncesindeki şartlı <em>biat</em> anlayışıyla ortak noktası nedir?</li>
+<li>Franz Oppenheimer'in 3 yağma senaryosunu sıralayın; biyolojik/organizmacı kuram neden aristokratik ve antidemokratik sonuç doğurur?</li>
+<li>Toplum sözleşmesini diğer 6 kuramdan ayıran ana özellik nedir? Hobbes ile Locke arasında <em>devletin sözleşmenin tarafı olması</em> bakımından hangi fark ve mantık çelişkisi bulunur?</li>
+<li>Rousseau'nun <em>genel irade</em>si neden anayasa yargısını gereksizleştirip çoğunlukçu demokrasiye kayabilir? Ders notundaki iki örneği yazın.</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) Klasik “Tanrı'dan gelir” yerine “Tanrı'dan <em>halk aracılığıyla</em> gelir” der ve yumuşak direnme hakkı tanır; İslam'da da egemenlik Allah'ın olup kullanma ümmete verilir, şeriata uygunluk şartına bağlı biat geçerlidir. (2) Öldür / yetecek kadar bırakıp tekrar yağmala / koruma anlaşmasıyla soylu–serf ve devleti kur; biyolojik kuramda beyin–kalp–tırnak hiyerarşisi eşitsizliği doğallaştırır (devlet ölünce insan ölmez). (3) Devleti insan iradesine bağlayan tek kuramdır. Hobbes'ta devlet taraf değildir; Locke'ta henüz kurulmamış devletin taraf sayılması mantık çelişkisi doğurur. (4) Yanılmaz ve mutlak sayıldığı için sınırlandırılmaz; azınlık dışlanır (İsviçre minare referandumu, Kırşehir'in ilçe yapılması).</li>
+</ul>
 </div>
 <div class="study-subsection" data-sub-id="bolum-5-devletin-unsurlari-ulke-vatan-insan-millet-ve-vatandaslik-not-s-68-98">
 <h3 id="bolum-5-devletin-unsurlari-ulke-vatan-insan-millet-ve-vatandaslik-not-s-68-98">Bölüm 5: Devletin Unsurları — Ülke/Vatan, İnsan/Millet ve Vatandaşlık <em>(Not s. 68–98)</em> <a class="heading-anchor no-print" href="#bolum-5-devletin-unsurlari-ulke-vatan-insan-millet-ve-vatandaslik-not-s-68-98" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Klasik Jellinek formülü devleti üç unsurla (<em>ülke, insan, iktidar</em>) kurar; Türk öğretisi buna <strong>devletin kişiliği</strong>ni ekleyerek dörtler. Fiziki toprak (<em>ülke</em>), 1648 Westphalia ile net sınırlar kazanmıştır ve uygulamada devletin üzerinde <strong>üstün ayni hakka (mülkiyet kuramı)</strong> sahip olduğu kabul edilir; <em>vatan</em> ise bu toprağın duygusal ve kutsallaştırılmış yüzüdür. İnsan unsurunda geleneksel <em>cemaat</em>ten modern <em>cemiyet</em>e geçilirken, milleti din–dil–ırkla dışarıdan tespit etmek (<strong>objektif</strong>) çok kimlikli toplumlarda çatışma üretir; <strong>subjektif</strong> yaklaşım ise ortak geçmiş ve birlikte yaşama iradesine bakar. Modern yurttaşlık ise 1789'da haklar, yükümlülükler ve şekli eşitlik üçlüsünü kazanmış; dışlayıcılığa karşı da <em>anayasal vatandaşlık</em> önerilmiştir.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>Devletin Unsurları (3 vs. 4) — Ü-İ-İ + K:</strong> <strong>Ü</strong>lke · <strong>İ</strong>nsan · <strong>İ</strong>ktidar · (+ Türk öğretisi: Devletin <strong>K</strong>işiliği).</li>
+<li><strong>Devlet–Ülke 3 Kuramı — M-S-S:</strong> <strong>M</strong>ülkiyet / üstün ayni hak (uygulamadaki) · <strong>S</strong>üje unsuru (Selanik 1912 çürütür) · <strong>S</strong>ınır unsuru / imperium (yağmur ormanı çürütür).</li>
+<li><strong>Tönnies'in İkili Tipi — G-G:</strong> <strong>G</strong>emeinschaft (Cemaat: yüz yüze, töre, kan davası) · <strong>G</strong>esellschaft (Cemiyet: soyut, sözleşme, yalnızlık).</li>
+<li><strong>1789 Modern Yurttaşlığın 3 Unsuru — H-Y-E:</strong> <strong>H</strong>aklar · <strong>Y</strong>ükümlülükler · Şekli <strong>E</strong>şitlik.</li>
+</ul>
+</div>
+<h4 id="karar-agaci-5">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-5" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>DEVLETİN UNSURU / MİLLET / VATANDAŞLIK SORUSU ÇÖZÜLÜYOR
+│
+├─► 1. Devlet–ülke ilişkisi hangi kuramla açıklanır?
+│     ├─ Kamulaştırma, maden/petrol, arazi terki ─────► Mülkiyet (uygulamada)
+│     ├─ Ülke devletin bedeni gibidir (eleştiri: 1912 Selanik) ──────► Süje unsuru
+│     └─ Yalnız insana egemenlik (eleştiri: yağmur ormanı) ──────────► Sınır unsuru
+│
+├─► 2. Millet tanımının hareket noktası ne?
+│     ├─ Din/dil/ırk (dıştan tespit = "objektif") ────► Objektif (çatışma riski)
+│     └─ Ortak geçmiş + birlikte yaşama iradesi (Renan) ─────────────► Subjektif
+│
+└─► 3. Vatandaşlık modeli Sternberger'in 2 koşulunu sağlıyor mu?
+      ├─ (1) Demokratik/özgürlükçü anayasa + denetim ─► İkisi birlikte varsa:
+      └─ (2) Ancak bu anayasaya sadakat beklentisi ───► Anayasal vatandaşlık</code></pre>
 <ul>
 <li><strong>3 Unsur vs. 4 Unsur Kuramı (s. 68–72):</strong> <strong>Georg Jellinek</strong>'in 3 unsuru: <em>ülke, insan, iktidar</em> <em>(Antarktika'da insan, Çingenelerde iktidar/ülke eksikliği nedeniyle devlet yoktur)</em>. <strong>Türk öğretisi</strong> 4 unsur sayar: <strong>öncül/nesnel unsurlar</strong> (<em>ülke, insan</em>) + <strong>kurucu unsurlar</strong> (<em>iktidar</em> ve <strong>devletin kişiliği</strong>). Kişilik unsurunun somut kanıtları: <strong>idari yargıda</strong> bakanlığa/üniversiteye dava, <strong>AYM bireysel başvuru</strong>, <strong>AİHM'de Türkiye'ye dava</strong> ve <strong>Hazine teorisi</strong>. Klasik Fransız öğretisi <em>millet</em>, çoğulcu (<em>pluralist</em>) görüş <em>topluluklar bütünü</em>, <strong>Hans Kelsen</strong> ise <em>normlar sistemi</em> der <em>(Kelsen'e 3 soru: kime = halk, nerede = ülke, kim koyar = iktidar)</em>.</li>
 <li><strong>Ülke / Toprak Unsuru (s. 72–77):</strong> <strong>Kara, iç/karasuları, hava sahası ve yeraltı</strong> (uzaydaki uzantı dahil) ülkeye dâhildir (<em>Suriye tarafından düşürülen Türk uçağı: 12 mil karasuları üstündeki hava sahası</em>).
@@ -1502,9 +1772,9 @@ html[data-theme="dark"] .tip-badge {
 <ol>
 <li><strong>Mülkiyet Hakkı (Üstün Ayni Hak) Kuramı — <em>uygulamada benimsenen</em>:</strong> Devlet ülkesi üzerinde özel mülkiyetin üstünde ayni hakka sahiptir (kamulaştırma, maden/petrol ruhsatı, Hazine arazileri, antlaşmayla arazi terki).</li>
 <li><strong>Süje Unsuru Kuramı:</strong> Ülke devletten ayrı değildir, bedeni gibidir. <em>Eleştiri:</em> Bir parça kaybında devlet yok olmaz (<strong>1912'de Selanik'in kaybı</strong>).</li>
-<li><strong>Sınır Unsuru Kuramı:</strong> Egemenlik (<strong><em>imperium</em></strong>) yalnız insanlara uygulanır; ülke bunun sınırını gösterir. <em>Eleştiri:</em> Devlet toprağın kendisi üzerinde de egemendir (<strong>komşu yağmur ormanı ülkelerinde</strong> bir tarafın ağaçları kesip öbür tarafın koruması).</li>
+<li><strong>Sınır Unsuru Kuramı:</strong> Egemenlik (<em><strong>imperium</strong></em>) yalnız insanlara uygulanır; ülke bunun sınırını gösterir. <em>Eleştiri:</em> Devlet toprağın kendisi üzerinde de egemendir (<strong>komşu yağmur ormanı ülkelerinde</strong> bir tarafın ağaçları kesip öbür tarafın koruması).</li>
 </ol></li>
-<li><strong>Vatan (<em>Patria</em>) Kavramının Tarihsel Dönüşümü (s. 80–84):</strong> Ülke fiziki kavram, <em>vatan</em> duygusal/kutsallaştırılmış karşılığıdır (<em>patriotism</em>). <strong>Antik Yunan'da</strong> yurttaşlar topluluğu topraktan önemliydi (<em>"gelirlerimiz/gemilerimiz olduğu sürece polisimiz var olacaktır"</em>). <strong>Roma'da</strong> İtalya toprağı imtiyazlıydı. <strong>Orta Çağ'da</strong> vatan önemini kaybetti: sadakat toprağa değil kişiye (soylu/kral) yöneldi ve Hristiyanlığa göre asıl yurt <strong><em>"gökler ülkesi"</em></strong> idi. <strong>Modern ulus-devlette</strong> kral doğrudan halktan vergi ve askerlik (<em>can fedası</em>) isteyince aidiyet üretmek için vatan, bayrak ve milli marş gibi sembollerle yeniden yüceltildi <em>(Türk göç geleneği ve 1919'da Yemen'in terki örnekleri)</em>.</li>
+<li><strong>Vatan (<em>Patria</em>) Kavramının Tarihsel Dönüşümü (s. 80–84):</strong> Ülke fiziki kavram, <em>vatan</em> duygusal/kutsallaştırılmış karşılığıdır (<em>patriotism</em>). <strong>Antik Yunan'da</strong> yurttaşlar topluluğu topraktan önemliydi (<em>"gelirlerimiz/gemilerimiz olduğu sürece polisimiz var olacaktır"</em>). <strong>Roma'da</strong> İtalya toprağı imtiyazlıydı. <strong>Orta Çağ'da</strong> vatan önemini kaybetti: sadakat toprağa değil kişiye (soylu/kral) yöneldi ve Hristiyanlığa göre asıl yurt <em><strong>"gökler ülkesi"</strong></em> idi. <strong>Modern ulus-devlette</strong> kral doğrudan halktan vergi ve askerlik (<em>can fedası</em>) isteyince aidiyet üretmek için vatan, bayrak ve milli marş gibi sembollerle yeniden yüceltildi <em>(Türk göç geleneği ve 1919'da Yemen'in terki örnekleri)</em>.</li>
 <li><strong>İnsan Unsuru — Cemaat vs. Cemiyet (s. 84–86):</strong> Nicelik değil <strong>nitelik</strong> (millet olma) önemlidir. <strong>Ferdinand Tönnies</strong>'in ayrımı: <strong>Cemaat (<em>Gemeinschaft</em>)</strong> geleneksel, yüz yüze, organik dayanışmalı, töre ve kolektif mülkiyet ağırlıklı (<em>kan davası</em> gibi töre–hukuk çatışmaları); <strong>Cemiyet (<em>Gesellschaft</em>)</strong> modern, soyut, rasyonel/sözleşmesel, birey özgürlüğü + yalnızlık ve özel mülkiyet eksenlidir <em>(Weber'in ideal tip uyarısı)</em>.</li>
 <li><strong>Millet Anlayışları: Objektif vs. Subjektif (s. 86–90):</strong>
 <ul>
@@ -1514,23 +1784,65 @@ html[data-theme="dark"] .tip-badge {
 </ul></li>
 <li><strong>Vatandaşlık, Tebaa ve Yurttaşlık Biçimleri (s. 91–98):</strong>
 <ul>
-<li><strong>Vatandaşlık:</strong> Birey–devlet arası karşılıklı hak–borç içeren hukuki bağ (sınır dışı edilememe, ülkeye dönme, oy kullanma; vergi ve askerlik). Türkiye'de kural kan esası (<strong><em>ius sanguinis</em></strong>); diğer model toprak esası (<strong><em>ius soli</em></strong>). <strong>Avusturya'nın çifte vatandaşlığa</strong> karşı çıkması devlet egemenliği alanındadır (AİHM yolu yok). 1982 AY <strong>md. 74</strong> (dilekçe hakkı) yabancılara <strong>karşılıklılık</strong> istisnası tanır.</li>
+<li><strong>Vatandaşlık:</strong> Birey–devlet arası karşılıklı hak–borç içeren hukuki bağ (sınır dışı edilememe, ülkeye dönme, oy kullanma; vergi ve askerlik). Türkiye'de kural kan esası (<em><strong>ius sanguinis</strong></em>); diğer model toprak esası (<em><strong>ius soli</strong></em>). <strong>Avusturya'nın çifte vatandaşlığa</strong> karşı çıkması devlet egemenliği alanındadır (AİHM yolu yok). 1982 AY <strong>md. 74</strong> (dilekçe hakkı) yabancılara <strong>karşılıklılık</strong> istisnası tanır.</li>
 <li><strong>Tebaa (tabiyet):</strong> Hak talebi olmaksızın devlete tabi olma ve itaat; tebaa içinde derece farkları olabilir (<em>Osmanlı'da Müslüman–gayrimüslim</em>).</li>
 <li><strong>Antik (Klasik) vs. Modern Yurttaşlık:</strong> Antik Yunan'da yurttaşlık küçük bir zümrenin <strong>ayrıcalığı</strong> idi (köle/kadın/yabancı dışlanır). Orta Çağ'da unutuldu. <strong>1789 Fransız Devrimi</strong> ile modern yurttaşlık <strong>3 unsur</strong> kazandı: <em>haklar + yükümlülükler + şekli eşitlik</em> (kapitalizmin yarattığı fiili/maddi eşitsizlikler sürer).</li>
 <li><strong>Anayasal Vatandaşlık (1970'ler Almanya):</strong> Etnik homojenleştirme dışlayıcı olduğu için anayasal değerlere sadakat önerilir. <strong>Dolf Sternberger'in 2 koşulu:</strong> (1) demokratik, özgürlükçü bir anayasa ve devlet denetimi, (2) ancak böyle bir anayasaya sadakat beklentisi. <em>1982 AY md. 66 "Türk" tanımı</em> bu nedenle tartışmalıdır (yalnız tanım yetmez, anayasanın bütün olarak özgürlükçü olması gerekir). <strong>Jürgen Habermas</strong> aynı kavramı <strong>AB yurttaşlığı</strong> (aşırı sağcılığa karşı uluslarüstü aidiyet) için önerir.</li>
 <li><strong>İki tarihsel model:</strong> <strong>Alman modeli</strong> <em>halk/millet merkezli</em>, <strong>Fransız modeli</strong> <em>devlet merkezli</em> (Türkiye'yi etkileyen).</li>
 </ul></li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-5">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-5" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>Türk öğretisi devletin kişiliği unsurunu hangi 4 somut hukuki örnekle kanıtlar? Kelsen'in norm kuramına yöneltilen 3 soru nedir?</li>
+<li>Devlet–ülke ilişkisini açıklayan 3 kuramdan hangisi uygulamada benimsenmiştir? Örnekleriyle yazıp diğer iki kuramı çürüten ders notu örneklerini verin.</li>
+<li>Objektif millet anlayışında “objektif” sözcüğü neyi anlatır, çok kimlikli coğrafyalarda hangi sakıncayı doğurur? Ozan Erözden'e göre dil birliği neden doğal değildir?</li>
+<li>Tebaa, antik yurttaşlık ve modern yurttaşlığı karşılaştırın; Dolf Sternberger'in anayasal vatandaşlık için koyduğu 2 koşul nedir?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) İdari yargı davaları, AYM bireysel başvuru, AİHM'de Türkiye'ye dava ve Hazine teorisi; Kelsen'e sorular: kime (halk), nerede (ülke), kim koyar (iktidar). (2) Mülkiyet (üstün ayni hak): kamulaştırma, maden/petrol ruhsatı, Hazine arazisi, arazi terki; süje kuramını 1912 Selanik, sınır kuramını komşu yağmur ormanı örneği çürütür. (3) Adil oluşunu değil dışarıdan tespit edilebilirliğini anlatır; 30+ etnik grup/Arakan gibi ayrımcılık ve çatışma üretir; İtalya birleştiğinde İtalyanca oranı yalnız %2,5'ti (merkezi eğitimle inşa edilir). (4) Tebaa hak talepsiz itaattir, antik yurttaşlık dar bir ayrıcalıktır, modern yurttaşlık hak + yükümlülük + şekli eşitlik taşır; Sternberger koşulları: demokratik-özgürlükçü anayasa/denetim ve ancak ona sadakat beklentisi.</li>
+</ul>
 </div>
 <div class="study-subsection" data-sub-id="bolum-6-iktidar-unsuru-ve-egemenlik-not-s-99-116">
 <h3 id="bolum-6-iktidar-unsuru-ve-egemenlik-not-s-99-116">Bölüm 6: İktidar Unsuru ve Egemenlik <em>(Not s. 99–116)</em> <a class="heading-anchor no-print" href="#bolum-6-iktidar-unsuru-ve-egemenlik-not-s-99-116" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Türk öğretisinde <strong>egemenlik</strong> devletin dördüncü ya da beşinci ayrı unsuru <strong>değildir</strong>; doğrudan <strong>iktidar unsurunun niteliğidir</strong>. Feodal parçalanmışlığın hukuki ve idari merkezileşmeyle tasfiyesi sonucu doğan bu güç, <strong>Jean Bodin</strong> ile mutlak, sürekli, devredilmez ve bölünmez diye tanımlanmıştır; Bodin'in asıl katkısı yöneticiyle devleti ayıran <strong>süreklilik</strong> ilkesidir. Son 300 yılın kamu hukuku tarihi ise bu mutlak gücü sınırlama çabasıdır (<em>kuvvetler ayrılığı, AYM, insan hakları</em>). Bugünse <strong>küreselleşme</strong> yüzünden devletler karar alma kontrolünde, uluslarüstü meşruiyette ve sosyal hizmet kapasitesinde ciddi bir aşınma yaşamaktadır.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>Bodin'e Göre Devletin 4 Unsuru — A-O-E-A:</strong> <strong>A</strong>ile · <strong>O</strong>rtak varlıklar · <strong>E</strong>gemen güç · <strong>A</strong>dalet (devleti çeteden ayıran unsur).</li>
+<li><strong>Klasik Egemenliğin 4 Niteliği — M-S-D-B:</strong> <strong>M</strong>utlaklık · <strong>S</strong>üreklilik (Bodin'in en büyük katkısı) · <strong>D</strong>evredilmezlik · <strong>B</strong>ölünmezlik.</li>
+<li><strong>Milli vs. Halk Egemenliği — M-H:</strong> <strong>M</strong>illi (soyut millet, görev, zorunlu oy, temsili vekalet, kuvvetler ayrılığı) · <strong>H</strong>alk (somut halk, hak, ihtiyari oy, emredici vekalet, kuvvetler birliği).</li>
+<li><strong>Habermas'ta Küreselleşmenin 3 Etkisi — K-M-İ:</strong> <strong>K</strong>ontrol kabiliyeti kaybı · <strong>M</strong>eşruiyet eksikliği · <strong>İ</strong>dari ve sosyal devlet yetersizliği.</li>
+</ul>
+</div>
+<h4 id="karar-agaci-6">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-6" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>EGEMENLİK KURAMI VEYA DÖNÜŞÜMÜ ANALİZ EDİLİYOR
+│
+├─► 1. Egemenlik Türk öğretisinde ayrı bir unsur mudur?
+│     └─ HAYIR ──► Kurucu unsur İKTİDARdır; egemenlik iktidarın NİTELİĞİdir.
+│
+├─► 2. Klasik kuramcı Bodin mi, Hobbes mu?
+│     ├─ Fransa karma yönetim tartışması + kâğıt üstü doğal/tanrısal sınır
+│     │  + yönetici/devlet ayrımı (süreklilik) ──────────────────────► Jean Bodin
+│     └─ İç savaş korkusu + toplum sözleşmesi + devlet taraf değil ──► Thomas Hobbes
+│
+├─► 3. Demokratik egemenlik kaynağı (ikisi de Rousseau çıkışlı)?
+│     ├─ Soyut millet / görev / zorunlu oy / temsili vekalet ────────► Milli Egemenlik
+│     └─ Somut yaşayan halk / hak / ihtiyari oy / emredici vekalet ──► Halk Egemenliği
+│
+└─► 4. Habermas'a göre küreselleşme hangi yolla aşındırıyor?
+      ├─ Dış aktör etkisi (FED faizi, Çernobil) ─────────────────────► Kontrol kaybı
+      ├─ Seçilmemiş uluslarüstü karar (AB) ───────────► Meşruiyet eksikliği
+      └─ Sosyal hak/sendika/kıdem tazminatı baskısı ──► İdari/sosyal yetersizlik</code></pre>
 <ul>
 <li><strong>İktidar Kurucu Unsur, Egemenlik Nitelik (s. 99–102):</strong> Dersin temel ayrımı: Egemenlik ayrı bir unsur değil, modern devletin <strong>iktidar unsurunun niteliğidir</strong>. Kamu hukukunun son 300 yılındaki ana mesele, başlangıçta mutlak kurgulanan bu gücü <strong>sınırlandırmaktır</strong> (idari yargı, AYM, kuvvetler ayrılığı, insan hakları, 1789 direnme hakkı).</li>
 <li><strong>Egemenliğin Tarihsel Doğuşu — Merkezileşme (s. 102–105):</strong> Egemenlik modern devletle eş zamanlıdır ve <strong>feodal parçalanmışlığın tasfiyesi</strong> üzerine kurulmuştur. İki boyutu vardır: <strong>hukuki merkezileşme</strong> (tek merkezden tüm ülkede geçerli tek hukuk) ve <strong>idari merkezileşme</strong> (merkez–taşra hiyerarşisi). Bu süreç <strong>mutlak monarşilerle</strong> somutlaştı.</li>
 <li><strong>Jean Bodin (1576, <em>Devletin Altı Kitabı</em>) (s. 105–107):</strong> Fransa'da kralcılar vs. soylularla paylaşılan karma yönetim tartışmasında <strong>kralcı</strong> tutum aldı.
 <ul>
 <li><strong>Devletin 4 unsuru:</strong> <em>Aile (pater familias benzetmesi)</em>, <em>ortak varlıklar</em>, <em>egemen güç</em> ve <em>adalet</em> (devleti çeteden ayıran unsur).</li>
-<li><strong>Klasik egemenliğin 4 niteliği:</strong> <strong>Mutlaklık</strong> (yasayla kısıtlanmamış; kendi kendini bağlayamaz), <strong>süreklilik</strong> (<strong><em>Bodin'in en büyük katkısı:</em></strong> yöneticiyle devleti ayırır — geçici olan yetki, sürekli olan egemenliktir), <strong>devredilmezlik</strong> ve <strong>bölünmezlik</strong> (karma yönetime ret).</li>
+<li><strong>Klasik egemenliğin 4 niteliği:</strong> <strong>Mutlaklık</strong> (yasayla kısıtlanmamış; kendi kendini bağlayamaz), <strong>süreklilik</strong> (<em><strong>Bodin'in en büyük katkısı:</strong></em> yöneticiyle devleti ayırır — geçici olan yetki, sürekli olan egemenliktir), <strong>devredilmezlik</strong> ve <strong>bölünmezlik</strong> (karma yönetime ret).</li>
 <li><strong>Sınırları:</strong> Kâğıt üstünde <strong>tanrısal/doğal yasalar, ahlak/adalet</strong> ve <strong>yapılan anlaşmalar</strong> vardır; fakat dünyevi denetim mercii ve <strong>direnme hakkı yoktur</strong>.</li>
 </ul></li>
 <li><strong>Thomas Hobbes (<em>Leviathan</em>) (s. 108–109):</strong> Bodin ile ortak yönleri: mutlak/sınırsız egemenlik ve toplumsal düzen kaygısı. Farkları: Bodin Fransa'daki güncel taht/karma yönetim tartışmasından, Hobbes iç savaş korkusundan (<em>güvenlik</em>) ve <strong>toplum sözleşmesinden</strong> hareket eder; devleti sözleşmenin tarafı yapmaz (<em>ölümlü tanrı</em>).</li>
@@ -1547,9 +1859,46 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>İdari ve sosyal devlet hizmetlerinde yetersizlik:</strong> Küresel rekabet yüzünden sosyal haklardan, sendikal güçten ve kıdem tazminatından ödün verilmesi.</li>
 </ol></li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-6">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-6" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>Egemenlik Türk öğretisinde neden ayrı bir unsur sayılmaz; egemenliğin doğuşunu sağlayan merkezileşmenin iki boyutu nedir?</li>
+<li>Jean Bodin'in klasik egemenlik için saydığı 4 niteliği ve en büyük katkısını belirtin; Bodin ile Hobbes'un ortak ve farklı yönleri nelerdir?</li>
+<li>Milli egemenlik ile halk egemenliğini <em>sahibi, seçmenlik/oy niteliği, vekalet türü ve kuvvetler ilişkisi</em> ölçütleriyle karşılaştırın.</li>
+<li>Léon Duguit egemenliği nasıl eleştirir? Jürgen Habermas'a göre küreselleşmenin klasik egemenliğe 3 etkisi nedir?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) Kurucu unsur iktidardır, egemenlik onun niteliğidir; iki boyut: hukuki merkezileşme ve idari merkezileşme. (2) Mutlaklık, süreklilik (yönetici–devlet ayrımı: en büyük katkı), devredilmezlik, bölünmezlik; ortak: mutlak güç/düzen kaygısı; fark: Bodin Fransa tartışması + kâğıt üstü sınırlar, Hobbes iç savaş/sözleşme (devlet taraf değil). (3) Milli: soyut millet, görev/zorunlu oy, temsili vekalet, kuvvetler ayrılığı; Halk: somut halk, hak/ihtiyari oy, emredici vekalet, kuvvetler birliği. (4) Duguit "metafizik kurgu" deyip yerine <em>kamu hizmeti</em>ni koyar; Habermas: kontrol kaybı (FED/Çernobil), meşruiyet eksikliği (AB), idari/sosyal devlet yetersizliği.</li>
+</ul>
 </div>
 <div class="study-subsection" data-sub-id="bolum-7-ilkel-toplumlar-ve-antik-yunan-polisi-not-s-117-138">
 <h3 id="bolum-7-ilkel-toplumlar-ve-antik-yunan-polisi-not-s-117-138">Bölüm 7: İlkel Toplumlar ve Antik Yunan Polisi <em>(Not s. 117–138)</em> <a class="heading-anchor no-print" href="#bolum-7-ilkel-toplumlar-ve-antik-yunan-polisi-not-s-117-138" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>İlkel toplumlar “devleti kurmayı becerememiş” topluluklar değildir; <strong>Pierre Clastres</strong>'e göre eşitliği korumak için devleti, pazarı, yazıyı ve dışsal tarihi <strong>bilinçli olarak reddederler</strong>. Bu yüzden şeflik ayrıcalık değil bir külfettir: şef barışçıl, cömert ve ikna edici olur, ceza kesemez. İlk kent devletleri ırmak havzalarındaki artı ürün ve fetihle doğup kent–kırsal hiyerarşisi kurarken, <strong>Antik Yunan Polisi</strong>nde kent merkezi ile köy yurttaşı hukuken <strong>eşittir</strong>. Polisin sınavda en kritik kırmızı çizgisi şudur: <strong>Antik Yunan polisinde kamusal alan–özel alan ayrımı YOKTUR</strong>; birey bütünün parçasıdır.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>Clastres'in 4 Yoksunluğu — P-Y-T-D:</strong> <strong>P</strong>azar · <strong>Y</strong>azı · <strong>T</strong>arih (dıştan statik, içten dinamik) · <strong>D</strong>evlet (eşitlik için bilinçli reddiye).</li>
+<li><strong>İlkel Toplum Türleri — T-K-Ş:</strong> <strong>T</strong>akım (Band, &lt;100) · <strong>K</strong>abile (Tribe, birkaç yüz) · <strong>Ş</strong>eflik (Chiefdom, binler–on binler).</li>
+<li><strong>Şef Olmanın 4 Koşulu — B-C-H-K:</strong> <strong>B</strong>arış mimarı · <strong>C</strong>ömertlik / mülkiyet avantajı yok · <strong>H</strong>itabet ve ikna · <strong>K</strong>ülfet (ayrıcalık değil).</li>
+<li><strong>Polisin 5 Ortak Özelliği — Y-K-P-Z-A:</strong> <strong>Y</strong>urttaşlar topluluğu · <strong>K</strong>endine yeterlilik · <strong>P</strong>artikülarizm · <strong>Z</strong>orunlu siyasal katılım (<em>polites/idiotes</em>) · <strong>A</strong>yrım yok (kamusal–özel alan ayrımı <strong>YOKTUR</strong>).</li>
+</ul>
+</div>
+<h4 id="karar-agaci-7">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-7" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>DEVLET ÖNCESİ / ANTİK ÖRGÜTLENME SINIFLANDIRILIYOR
+│
+├─► 1. Yöneten–yönetilen ayrışması ve devlet var mı?
+│     └─ HAYIR (bölünmemiş toplum) ──► İlkel toplum (Clastres: P-Y-T-D + şef: B-C-H-K)
+│                                      Takım → Kabile → Aşiret/Şeflik
+│
+└─► 2. Kent merkezi ile kırsal/köy yurttaşı arasında ilişki nasıl?
+      ├─ Askeri fethe dayalı hiyerarşi (Mezopotamya/Nil) ───────────► İlk Kent Devleti
+      └─ Hukuki EŞİTLİK + tüzel kişilik yok + toprak vazgeçilebilir
+         + partikülarizm + zorunlu katılım ─────────────────────────► Antik Yunan Polisi
+         │
+         └─► KRİTİK KONTROL: Poliste kamusal–özel alan ayrımı var mı?
+               └─ KESİNLİKLE YOKTUR (birey bütünün parçasıdır).</code></pre>
 <ul>
 <li><strong>Batı Merkezcilik ve Marx'ın 4+1 Aşaması (s. 117–120):</strong> 1492 sonrası Batı, yerlileri <em>"inançsız, kanunsuz, kralsız vahşiler"</em> diye etiketleyip sömürgeleştirmeyi meşrulaştırdı (s. 123). <strong>Karl Marx</strong>'ın çizgisel aşamaları: (1) <em>İlkel komünal</em> (özel mülkiyet yok), (2) <em>Köleci</em> (Antik Yunan), (3) <em>Feodal</em> (<em>dua edenler/Kilise, savaşanlar/soylular, çalışanlar/serfler</em>), (4) <em>Kapitalist</em>, (+5. öngörü: <em>devletsiz/sınıfsız toplum</em> — gerçekleşmedi).</li>
 <li><strong>Bölünmüş vs. Bölünmemiş Toplum ve Pierre Clastres (s. 120–122):</strong> Bölünmemiş toplumda (ilkel) yöneten–yönetilen ayrışması yoktur; iktidar toplumun <strong>bünyesinde</strong> kalır. <strong>Pierre Clastres (<em>Devlete Karşı Toplum</em>)</strong> ilkel toplumların <strong>4 yoksunluğunu</strong> belirler:
@@ -1577,32 +1926,71 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>Yurttaşlar topluluğu</strong> olması (kadın, köle, yabancı hariç).</li>
 <li><strong>Kendine yeterlilik</strong> (<strong>Aristoteles</strong>: <em>yüksek tepeye çıkınca görülebilen büyüklük</em>; <strong>Platon</strong>: <em>5040 yurttaş</em>, toplam ~20–25 bin).</li>
 <li><strong>Partikülarizm</strong> (her polisin kendi dini ve tanrıları ayrı; birleşemezler, savaş ölüm–kalım meselesidir).</li>
-<li><strong>Zorunlu siyasal katılım ve adanmışlık</strong> (katılan <strong><em>polites</em></strong>, kayıtsız kalan aşağılayıcı <strong><em>idiotes</em></strong>; memuriyetler komutanlık hariç <strong>kura</strong> ile; aşırı güçleneni sürgün eden <strong><em>ostracisme</em></strong>).</li>
+<li><strong>Zorunlu siyasal katılım ve adanmışlık</strong> (katılan <em><strong>polites</strong></em>, kayıtsız kalan aşağılayıcı <em><strong>idiotes</strong></em>; memuriyetler komutanlık hariç <strong>kura</strong> ile; aşırı güçleneni sürgün eden <em><strong>ostracisme</strong></em>).</li>
 <li><strong>Kamusal alan–özel alan ayrımının OLMAMASI</strong> <em>(KRİTİK — Not s. 135–138!)</em>: <strong>Aristoteles</strong>'te birey–polis ilişkisi <strong>parça–bütün</strong> ilişkisidir (bütün parçadan önce gelir; bireysel yarar tazmini/kamulaştırma mantığı yok). <strong>Platon</strong>'da polis kimin kiminle evleneceğine ve çocukların alınıp yetiştirilmesine bile karışır. Örnek: <em>komşu polisle savaş oylamasına komşu bölgedeki yurttaşların katılması yasaktır.</em></li>
 </ol></li>
 </ul></li>
 </ul>
 <blockquote>
-<p><strong>Önemli Akademik Düzeltme:</strong> Ders notunun Bölüm 7 sonundaki otomatik <em>Editör Özeti</em>'nde geçen "kamusal alan (<em>agora</em>) vs. özel alan (<em>oikos</em>) ayrımı" ifadesi <strong>Bülent Algan'ın ders anlatımıyla çelişir</strong>. Bülent Algan, Not s. 135–138'de ısrarla <strong>Antik Yunan polisinde kamusal alan–özel alan ayrımının OLMADIĞINI</strong> ve bunun modern devletle en temel farklardan biri olduğunu vurgular. Sınavda mutlaka <strong><em>"ayrım YOKTUR"</em></strong> cevabı yazılmalıdır.</p>
+<p><strong>Önemli Akademik Düzeltme:</strong> Ders notunun Bölüm 7 sonundaki otomatik <em>Editör Özeti</em>'nde geçen "kamusal alan (<em>agora</em>) vs. özel alan (<em>oikos</em>) ayrımı" ifadesi <strong>Bülent Algan'ın ders anlatımıyla çelişir</strong>. Bülent Algan, Not s. 135–138'de ısrarla <strong>Antik Yunan polisinde kamusal alan–özel alan ayrımının OLMADIĞINI</strong> ve bunun modern devletle en temel farklardan biri olduğunu vurgular. Sınavda mutlaka <em><strong>"ayrım YOKTUR"</strong></em> cevabı yazılmalıdır.</p>
 </blockquote>
+<h4 id="aktif-hatirlama-kendini-sina-7">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-7" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>Pierre Clastres'in ilkel toplumlarda saptadığı 4 yoksunluk nedir? “Tarih yoksunluğu” ve “devlet yoksunluğu” neden pasif eksiklik sayılmaz?</li>
+<li>İlkel toplumlarda şef olmanın 4 koşulunu yazın; şeflik neden bir ayrıcalık değil külfettir?</li>
+<li>Antik Yunan Polisi, ilk kent devletlerinden ve modern devletten hangi temel özelliklerle ayrılır?</li>
+<li>Antik Yunan polisinde <em>kamusal alan–özel alan ayrımı</em> var mıdır? Bunu polisin 5 ortak özelliği, Aristoteles–Platon ve <em>polites/idiotes</em> kavramlarıyla açıklayın.</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) Pazar, yazı, tarih, devlet; tarih içeriden değişmemek için aktif mücadeledir, devlet yokluğu ise eşitliği korumaya yönelik bilinçli reddiyedir. (2) Barış mimarı, mülkiyet avantajı yok/cömert, tek silah hitabet–ikna (ceza/yasa yok), külfet (bazen izolasyon/hadım). (3) Kent devletinde kent–kırsal hiyerarşisi varken poliste hukuken eşittir; modern devletten farkı: tüzel kişilik yok, millet değil yurttaşlar topluluğu, toprak vazgeçilebilir (<em>gemiler</em>), modern insan hakları yok. (4) <strong>AYRIM YOKTUR.</strong> Beş özellik: yurttaşlar topluluğu, kendine yeterlilik, partikülarizm, zorunlu katılım (<em>polites</em> vs. <em>idiotes</em>, kura, <em>ostracisme</em>) ve kamusal–özel ayrımının olmaması (Aristoteles parça–bütün; Platon evlilik/çocuk karışması).</li>
+</ul>
 </div>
 <div class="study-subsection" data-sub-id="bolum-8-orta-cag-feodalite-ve-modern-devlete-gecis-not-s-139-163">
 <h3 id="bolum-8-orta-cag-feodalite-ve-modern-devlete-gecis-not-s-139-163">Bölüm 8: Orta Çağ, Feodalite ve Modern Devlete Geçiş <em>(Not s. 139–163)</em> <a class="heading-anchor no-print" href="#bolum-8-orta-cag-feodalite-ve-modern-devlete-gecis-not-s-139-163" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Modern devlet, feodal parçalanmışlığın tam zıddı (<em>antitezi</em>) olarak doğmuştur: tek merkez, seküler düzen ve yurttaş. <strong>Poggi</strong>'ye göre Batı Roma'nın çöküşüyle oluşan güvensizlikte güçsüzler güçlünün korumasına girdi (<em>commendatio</em>), hizmet karşılığı toprak (<em>beneficium</em>) ve bağımsız yargı–maliye yetkisi (<em>immunitas</em>) aldı; tabandaki <strong>serf ise köle değildi</strong>. 1215 <strong>Magna Carta</strong> öznel anlamıyla halka özgürlük değil, <strong>feodal statükoyu ve soylu ayrıcalıklarını koruma</strong> belgesiydi. Ticaret, burjuvazi ve barutla kral–burjuva ittifakı kurulunca hukuki/coğrafi/güç merkezileşmesi gerçekleşti ve <strong>Max Weber</strong>'in deyişiyle modern devletin “motoru” olan rasyonel <strong>bürokrasi</strong> kuruldu.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>Feodaliteyi Doğuran 3 Neden (Poggi) — K-B-T:</strong> <strong>K</strong>avimler Göçü · <strong>B</strong>atı Roma'nın çöküşü · <strong>T</strong>icaret yollarının Akdeniz'den kayması.</li>
+<li><strong>Poggi'nin 3 Latince Kavramı — C-B-I:</strong> <strong>C</strong>ommendatio (korunmaya girme) · <strong>B</strong>eneficium / Fief (toprak imtiyazı) · <strong>I</strong>mmunitas (mali/askeri/yargısal bağışıklık).</li>
+<li><strong>Merkezileşmenin 3 Boyutu — C-S-G:</strong> <strong>C</strong>oğrafi (Çankaya–Yüksekova) · <strong>S</strong>iyasal/hukuki · <strong>G</strong>ücün merkezileşmesi (şiddet tekeli).</li>
+<li><strong>Weber Bürokrasisinin 4 Niteliği — K-U-Y-G:</strong> <strong>K</strong>ural/hiyerarşi/açık görev · <strong>U</strong>zmanlık/sınav/usul · <strong>Y</strong>azılı arşiv/tarafsız uygulama · <strong>G</strong>örev uygulayıcısı (kişisel yetenek değil).</li>
+</ul>
+</div>
+<h4 id="karar-agaci-8">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-8" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>FEODALİTE / ORTA ÇAĞ / BÜROKRASİ SORUSU İNCELENİYOR
+│
+├─► 1. Feodal yapı veya Orta Çağ düşünürü mü?
+│     ├─ Koruma → Toprak → Bağışıklık ──────────► Commendatio / Beneficium / Immunitas
+│     ├─ Piramit tabanı (toprağa bağlı) ───────► SERF (DİKKAT: serf, köle DEĞİLDİR!)
+│     ├─ Doğal hukuk + Kilise üstün + din öz. ret ──► Aquinolu Thomas
+│     └─ Doğal hukuka karşı + yasama halkta + inanç öz. ──► Padovalı Marsilius
+│
+├─► 2. Magna Carta (1215) hangi anlamıyla soruluyor?
+│     ├─ Öznel (o günkü gerçek) ───────────────► Feodal statüko / soylu ayrıcalığı koruma
+│     └─ Nesnel (bugünkü etki) ────────────────► Kralın sınırlanması / özgürlük öncülü
+│
+└─► 3. Modern devletin "makine dairesi" (Weber bürokrasisi)?
+      ├─ Temel: iş bölümü + uzmanlaşma | Mantık: rasyonellik (insan unsurunu dışla)
+      └─ 4 nitelik: K-U-Y-G | Eleştiri: duygusuzluk, hantallık, sürgünle uzmanlık kaybı</code></pre>
 <ul>
 <li><strong>Tek Tip Feodalite Yoktur &amp; Antitez İlkesi (s. 139–141):</strong> İngiltere (yavaş gelişim/çözülme, monarşi sürer), Fransa (aşırı çelişki, 1480'ler ve devrimle kopuş), Almanya (geç çözülme, federal iz). <strong>Modern devlet, feodalitenin antitezidir:</strong> <em>parçalı iktidar → merkezi iktidar</em>, <em>dinsel → seküler</em>, <em>cemaat → birey/yurttaş</em>.</li>
 <li><strong>Poggi'ye Göre Feodaliteyi Doğuran 3 Neden (s. 141–143):</strong> <strong>Gianfranco Poggi (<em>Modern Devletin Gelişimi</em>)</strong>: (1) <strong>Kavimler Göçü</strong>, (2) <strong>Batı Roma'nın çöküşü</strong>, (3) <strong>ticaret yollarının Akdeniz'den kayması</strong> (İslam/Selçuklu–Osmanlı genişlemesi, kapalı tarım ekonomisi, kentlerin çöküşü, barut öncesi sur savunması). Roma sonrası tek örgütlü kurum <strong>Kilise</strong> kaldı (Latince, kütüphaneler, skolastisizm).</li>
 <li><strong>Feodal Piramit ve Poggi'nin 3 Latince Kavramı (s. 143–145):</strong> Tepe: <em>Kral</em> → <em>Soylular</em> + <em>Din adamları</em> → Taban: <strong>Serfler</strong>. <strong>Serf ≠ köle</strong> (toprağa bağlıdır ama köle değildir; <em>ekonomik olarak köle edinmek yaygın değil</em>). Kral ülke çapında egemen olmayıp büyük bir feodal beyden farksızdır.
 <ul>
-<li><strong><em>Commendatio:</em></strong> Özgür ama güçsüz bireyin güçlünün korumasına girip hizmetkârı/müttefiki olması.</li>
-<li><strong><em>Beneficium (Fief):</em></strong> Dinsel/idari hizmet karşılığı verilen toprak imtiyazı.</li>
-<li><strong><em>Immunitas:</em></strong> Verilen toprak üzerinde mali, askeri ve yargısal bağışıklık (merkezden bağımsız küçük kraliyetler).</li>
+<li><em><strong>Commendatio:</strong></em> Özgür ama güçsüz bireyin güçlünün korumasına girip hizmetkârı/müttefiki olması.</li>
+<li><em><strong>Beneficium (Fief):</strong></em> Dinsel/idari hizmet karşılığı verilen toprak imtiyazı.</li>
+<li><em><strong>Immunitas:</strong></em> Verilen toprak üzerinde mali, askeri ve yargısal bağışıklık (merkezden bağımsız küçük kraliyetler).</li>
 </ul></li>
 <li><strong>Kilise ve Düşünce Dünyası (s. 146–154):</strong> <strong>Huberman</strong>'a göre Avrupa tarım arazilerinin <strong>%30–40'ı Kilise'nindir</strong> (en büyük feodal bey). Araçları: <strong>aforoz</strong>, <strong>taç giydirme</strong> ve <strong>endüljans</strong>.
 <ul>
 <li><strong>Aquinolu Thomas (<em>"Orta Çağ'ın Aristoteles'i"</em>):</strong> Aristoteles'i Hristiyanlığa uyarlar (<em>kölelik ve eşitsizliği meşru görür</em>), doğal hukukçudur, <em>"tüm iktidarlar Tanrı'dan halk aracılığıyla gelir"</em> ve direnme hakkı der; <strong>Kilise'yi üstün tutar</strong>, <strong>din–vicdan özgürlüğünü reddeder</strong> (dinden çıkanın idamını savunur).</li>
 <li><strong>Padovalı Marsilius (<em>Barışın Savunucusu</em>):</strong> Doğal hukuka <strong>karşıdır</strong>, kraldan yana/halk egemenliği çizgisindedir: <em>yasama yetkisi halktadır</em>, <em>yürütmeyi yasama belirler, denetler ve azleder</em>; <strong>inanç özgürlüğünü savunur</strong> (<em>zorla Hristiyanlaştırma olmaz</em>).</li>
 </ul></li>
-<li><strong>Feodaliteyi Çökerten Çelişkiler ve <em>Ständestaat</em> (s. 147–156):</strong> İktidar parçalanmışlığı, <strong>nüfus patlaması</strong> (ormanların tarıma açılması), <strong>1347 Kara Ölüm vebası</strong> <em>(Avrupa nüfusunun <strong>%40'ı</strong> ölünce işgücü paralılaştı, tarım kârsızlaştı)</em>, <strong>Haçlı Seferleri ve Coğrafi Keşifler</strong>, ticaretin ve <strong>burjuvazinin</strong> doğuşu, <strong>barutun</strong> surları işlevsizleştirmesi. <strong><em>"Burg"</em></strong> (kale) dışına taşan <strong><em>"faubourg"</em></strong> mahalleleriyle kentler büyüdü (<em>"kent havası insanı özgürleştirir"</em> — cemaatten cemiyete geçiş). <strong>Ständestaat</strong> (zümre devleti): burjuvazinin kral nezdinde temsil/tüzel kişilik kazandığı ara dönem (<em>Poggi feodalitenin sonu, çoğunluk yeni aşaması sayar</em>). Ticaret için <strong>hukuki öngörülebilirlik</strong> ve fiziki güvenlik gerekliliği <strong>kral–burjuva ittifakını</strong> doğurdu (vergi → merkezi bürokrasi + sürekli ordu). Reform/Rönesans/Aydınlanma → <strong>milli kiliseler</strong> → <strong>1648 Westphalia</strong>.</li>
+<li><strong>Feodaliteyi Çökerten Çelişkiler ve <em>Ständestaat</em> (s. 147–156):</strong> İktidar parçalanmışlığı, <strong>nüfus patlaması</strong> (ormanların tarıma açılması), <strong>1347 Kara Ölüm vebası</strong> <em>(Avrupa nüfusunun <strong>%40'ı</strong> ölünce işgücü paralılaştı, tarım kârsızlaştı)</em>, <strong>Haçlı Seferleri ve Coğrafi Keşifler</strong>, ticaretin ve <strong>burjuvazinin</strong> doğuşu, <strong>barutun</strong> surları işlevsizleştirmesi. <em><strong>"Burg"</strong></em> (kale) dışına taşan <em><strong>"faubourg"</strong></em> mahalleleriyle kentler büyüdü (<em>"kent havası insanı özgürleştirir"</em> — cemaatten cemiyete geçiş). <strong>Ständestaat</strong> (zümre devleti): burjuvazinin kral nezdinde temsil/tüzel kişilik kazandığı ara dönem (<em>Poggi feodalitenin sonu, çoğunluk yeni aşaması sayar</em>). Ticaret için <strong>hukuki öngörülebilirlik</strong> ve fiziki güvenlik gerekliliği <strong>kral–burjuva ittifakını</strong> doğurdu (vergi → merkezi bürokrasi + sürekli ordu). Reform/Rönesans/Aydınlanma → <strong>milli kiliseler</strong> → <strong>1648 Westphalia</strong>.</li>
 <li><strong>Magna Carta (1215) ve Sened-i İttifak Kıyaslaması (s. 157–159):</strong> Kral <strong>Yurtsuz John</strong>'a soylular tarafından imzalatıldı; <strong>3 temel madde:</strong> (1) hiçbir hür insan (soylu/din adamı; <em>serfler hariç</em>) kanunsuz tutuklanamaz/sürülemez, (2) adalet satılamaz/geciktirilemez, (3) din adamları ve baronlar kuruluna danışmadan vergi konulamaz (<strong>bütçe hakkı / <em>"temsilsiz vergi olmaz"</em></strong> kökeni).
 <ul>
 <li><strong>Öznel anlam</strong> (<em>o günkü gerçek</em>): halka özgürlük değil, <strong>feodaliteye geri dönüş</strong> ve soylu ayrıcalıklarının korunması.</li>
@@ -1620,30 +2008,107 @@ html[data-theme="dark"] .tip-badge {
 <li><em>Eleştiriler:</em> Duygusuzluk/insan unsurunun dışlanması (<strong>kış günü gecekondu yıkımı</strong>), hantallık, gereksiz istihdam, kurum içi <strong>sürgünlerle</strong> uzmanlık kaybı.</li>
 </ul></li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-8">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-8" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>Poggi'ye göre feodaliteyi doğuran 3 nedeni ve 3 Latince kavramını (<em>commendatio, beneficium, immunitas</em>) tanımlayın; serf neden köle değildir?</li>
+<li>Aquinolu Thomas ile Padovalı Marsilius'u <em>doğal hukuk, Kilise–iktidar ilişkisi ve inanç özgürlüğü</em> bakımından karşılaştırın.</li>
+<li>Magna Carta'nın (1215) öznel ve nesnel anlamı arasındaki fark nedir? 1808 Sened-i İttifak benzetmesine neden itiraz edilir?</li>
+<li>Max Weber bürokrasisinin temel mantığı ile 4 niteliğini sayın; bürokrasiye yöneltilen eleştirilerden ikisini ders notu örneğiyle açıklayın.</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) Kavimler Göçü, Batı Roma çöküşü, ticaretin Akdeniz'den kayması; korunma–toprak imtiyazı–bağışıklık; serf toprağa bağlıdır ama köle değildir (ekonomik olarak kölelik yaygın değildi). (2) Thomas doğal hukukçu, Kilise'yi üstün tutar ve din–vicdan özgürlüğünü reddeder; Marsilius doğal hukuka karşı, yasamayı halka verir/yürütmeyi azledilebilir sayar ve inanç özgürlüğünü savunur. (3) Öznel: soylu ayrıcalıklarını ve feodal statükoyu koruma (serfler hariç); nesnel: kralın sınırlandırılması öncülü; İngiltere merkezileşip güçlenirken Osmanlı dağılmıştır (1821 Mora, 1829 Yunanistan). (4) Rasyonellik/insan unsurunu dışlama + K-U-Y-G (kural–hiyerarşi, uzmanlık–sınav, yazılı arşiv–tarafsızlık, görev uygulayıcısı); eleştiriler: duygusuzluk (<em>kış günü gecekondu yıkımı</em>), hantallık, gereksiz istihdam, sürgünle uzmanlık kaybı.</li>
+</ul>
 </div>
 <div class="study-subsection" data-sub-id="bolum-9-hukuk-devleti-ilkesi-ve-kuvvetler-ayriligi-not-s-164-187">
 <h3 id="bolum-9-hukuk-devleti-ilkesi-ve-kuvvetler-ayriligi-not-s-164-187">Bölüm 9: Hukuk Devleti İlkesi ve Kuvvetler Ayrılığı <em>(Not s. 164–187)</em> <a class="heading-anchor no-print" href="#bolum-9-hukuk-devleti-ilkesi-ve-kuvvetler-ayriligi-not-s-164-187" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Modern devletin dev gücü karşısında birey örgütsüzdür; bu yüzden “her anayasalı devlet anayasal devlet değildir” ve hukuk devleti <em>polis devleti</em>nden <em>Hazine teorisi</em>ne, oradan da gerçek <em>hukuk devleti</em>ne uzanan bir sınırlama tarihidir. <strong>Biçimsel</strong> hukuk devleti sadece kurala uyulup uyulmadığına bakar (<em>yasa devleti</em>ne kayabilir ama ceza hukukunda biçimsel kanunilik bireyi korur); <strong>maddi</strong> model adil hedefi arar ama hedefi kimin belirlediği tehlikelidir; <strong>bütünsel</strong> hukuk devleti ise ikisini birlikte korur. Gücü frenlemenin kurumsal yolu olan kuvvetler ayrılığı <strong>Montesquieu</strong> ile bağımsız yargıya kavuşmuştur ve günümüzde yasama–yürütme iş birliği artsa da vazgeçilmez tek çekirdek <strong>yargı bağımsızlığı</strong>dır.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
 <ul>
-<li><strong>Neden Sınırlama? Terminoloji ve Türkiye (s. 164–170):</strong> Modern devletin teknolojik ve kurumsal gücü karşısında birey örgütsüzdür (nüfus artışı bireye değil, vergi–polis–teknolojiyle iktidara avantaj sağlar). <em>Her anayasalı devlet, anayasal devlet değildir.</em> <strong>Terminoloji:</strong> Almanya <strong><em>Rechtsstaat</em></strong> (devletçe inşa edildiği için adında "devlet" geçen tek terim; biz oradan aldık), İngiltere <strong><em>Rule of Law</em></strong> (yargı içtihadı geleneği), ABD <strong><em>Due Process of Law</em></strong>. Türkiye'de 1924'te yoktu; <strong>1950'lerde</strong> girdi, <strong>1961 ve 1982 md. 2</strong>'de güvenceye alındı (<strong>AYM geniş tanımı</strong> s. 169). Tarihsel olarak <strong>burjuvazinin</strong> öngörülebilirlik/mülkiyet çıkarıyla doğdu ama herkese güvence sağlar; muğlaklığı yüzünden her rejim <em>"hukuk devleti"</em> olduğunu iddia eder.</li>
+<li><strong>Hukuk Devletine 3 Aşamalı Geçiş — P-F-R:</strong> <strong>P</strong>olizeistaat (Polis Devleti) → <strong>F</strong>iskustheorie (Hazine Teorisi) → <strong>R</strong>echtsstaat (Hukuk Devleti).</li>
+<li><strong>Hukuk Devletinin 3 Modeli — B-M-B:</strong> <strong>B</strong>içimsel (Stahl, mevzuat → yasa devleti) · <strong>M</strong>addi (doğru hedef → Schmitt / militan demokrasi) · <strong>B</strong>ütünsel (ikisi birlikte).</li>
+<li><strong>Montesquieu 3 Yönetim Biçimi ve İlkeleri — C-M-D:</strong> <strong>C</strong>umhuriyet (erdem / ölçülülük) · <strong>M</strong>onarşi (şeref) · <strong>D</strong>espotizm (korku).</li>
+<li><strong>Locke vs. Montesquieu — Y-Y-F / Y-Y-Y:</strong> Locke (Yasama, Yürütme, <strong>F</strong>ederatif) · Montesquieu (Yasama, Yürütme, bağımsız <strong>Y</strong>argı).</li>
+</ul>
+</div>
+<h4 id="karar-agaci-9">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-9" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>HUKUK DEVLETİ VEYA KUVVETLER AYRILIĞI DEĞERLENDİRİLİYOR
+│
+├─► 1. Devletin müdahalesi hangi tarihsel aşamayı gösteriyor?
+│     ├─ Hukukla bağlı değil, malı usulsüz alır ────────────────────► Polis Devleti
+│     ├─ Usulsüz alır ama Hazine'ye tazminat davası açılır ────────► Hazine Teorisi
+│     └─ Kamu yararı + rayiç bedel + anayasal usul ────────────────► Hukuk Devleti
+│
+├─► 2. Hangi hukuk devleti anlayışı söz konusu?
+│     ├─ İçeriğe kayıtsız, yalnız mevzuat (Stahl) ────► Biçimsel (yasa devleti)
+│     ├─ Adil/öz içerik (Schmitt istismarı | militan demokrasi) ───► Maddi hukuk devleti
+│     └─ Biçimsel güvence + maddi insan hakları ──────► Bütünsel hukuk devleti
+│
+└─► 3. Kuvvetler ayrılığının bugünkü vazgeçilmez tek çekirdeği?
+      └─ YARGI BAĞIMSIZLIĞI (1789 Bildirisi md. 16: hak güvencesi + ayrılık = anayasa).</code></pre>
+<ul>
+<li><strong>Neden Sınırlama? Terminoloji ve Türkiye (s. 164–170):</strong> Modern devletin teknolojik ve kurumsal gücü karşısında birey örgütsüzdür (nüfus artışı bireye değil, vergi–polis–teknolojiyle iktidara avantaj sağlar). <em>Her anayasalı devlet, anayasal devlet değildir.</em> <strong>Terminoloji:</strong> Almanya <em><strong>Rechtsstaat</strong></em> (devletçe inşa edildiği için adında "devlet" geçen tek terim; biz oradan aldık), İngiltere <em><strong>Rule of Law</strong></em> (yargı içtihadı geleneği), ABD <em><strong>Due Process of Law</strong></em>. Türkiye'de 1924'te yoktu; <strong>1950'lerde</strong> girdi, <strong>1961 ve 1982 md. 2</strong>'de güvenceye alındı (<strong>AYM geniş tanımı</strong> s. 169). Tarihsel olarak <strong>burjuvazinin</strong> öngörülebilirlik/mülkiyet çıkarıyla doğdu ama herkese güvence sağlar; muğlaklığı yüzünden her rejim <em>"hukuk devleti"</em> olduğunu iddia eder.</li>
 <li><strong>Tarihsel Geçiş (s. 167–168):</strong> <strong>Polis Devleti (<em>Polizeistaat</em>)</strong> <em>(hukukla bağlı değil; malı usulsüz alır)</em> → <strong>Hazine Teorisi (<em>Fiskustheorie</em>)</strong> <em>(hâlâ istediğini yapar ama zarar gören Hazine'ye tazminat davası açabilir)</em> → <strong>Hukuk Devleti (<em>Rechtsstaat</em>)</strong> <em>(kamulaştırmada ancak kamu yararı + rayiç bedel + anayasal usul)</em>.</li>
 <li><strong>Unsurları (s. 170):</strong> Devlet gücünün hukukla sınırlanması, hukuksal güvenlik, temel hak güvenceleri, idarenin yargı denetimi, anayasa yargısı, kuvvetler ayrılığı ve <strong>yargı bağımsızlığı/tarafsızlığı</strong> <em>(Nazi yüksek yargıcının "Führer yargıç olsaydı nasıl hükmedecekse öyle hükmederiz" mektubu bağımsızlığın neden şekli denetimden kritik olduğunu gösterir)</em>.</li>
 <li><strong>Biçimsel, Maddi ve Bütünsel Hukuk Devleti (s. 170–178):</strong> Temel gerilim <strong>pozitiflik vs. doğruluk/adilliktir</strong>:
 <ul>
-<li><strong>Biçimsel hukuk devleti:</strong> İçeriği sorgulamaz; <em>mevzuat ne diyorsa uygular</em>. İki versiyonu: (a) <strong>Statükocu/muhafazakâr</strong> (<strong>F. J. Stahl</strong>: hukuk devleti devletin <em>hedef/içeriğini</em> değil <em>dokunulmazlığını/tarzını</em> tanımlar; 3 unsuru: <em>idarenin yasallığı, önceden biçimsel kuralla belirlenmiş ilişki, yargı denetimi</em>; 2 şeye kayıtsız: <em>devletin amaçları ve biçimi</em>), (b) <strong>Devletçi</strong> (<em>hukuk devleti = devletin hukuku</em>). Sonuç: Hukuki pozitivizmle <strong><em>yasa devleti</em></strong>ne dönüşür <em>(ancak ceza hukukunda <strong>biçimsel kanunilik</strong> bireyi koruyan zorunlu ilkedir)</em>.</li>
-<li><strong>Maddi hukuk devleti:</strong> Adil/doğru hedefi esas alır; tehlikesi, hedefi kimin belirlediğidir. <strong>Carl Schmitt</strong>, <strong><em>"Nasyonal Sosyalist / Adolf Hitler'in Alman Hukuk Devleti"</em></strong> ile biçimsel güvenceleri dışlayıp <em>"kanunsuz ceza olmaz"</em> ilkesini <strong><em>"cezasız suç olmaz"</em></strong> (<em>öze ilişkin kanunilik / kıyas</em>) haline getirdi. Özel bir demokratik görünümü <strong>Militan (Mücadeleci) Demokrasi</strong>dir <em>(1937'de Alman siyaset bilimcisi Karl Loewenstein tarafından kavramlaştırılmıştır; ders notunda s. 177'de ad verilmeden anılır)</em>. <strong>Alman Anayasa Mahkemesi:</strong> <em>"temel düzenin düşmanlarına, biçimsel yasallık içinde hareket etseler bile hoşgörü göstermez."</em></li>
+<li><strong>Biçimsel hukuk devleti:</strong> İçeriği sorgulamaz; <em>mevzuat ne diyorsa uygular</em>. İki versiyonu: (a) <strong>Statükocu/muhafazakâr</strong> (<strong>F. J. Stahl</strong>: hukuk devleti devletin <em>hedef/içeriğini</em> değil <em>dokunulmazlığını/tarzını</em> tanımlar; 3 unsuru: <em>idarenin yasallığı, önceden biçimsel kuralla belirlenmiş ilişki, yargı denetimi</em>; 2 şeye kayıtsız: <em>devletin amaçları ve biçimi</em>), (b) <strong>Devletçi</strong> (<em>hukuk devleti = devletin hukuku</em>). Sonuç: Hukuki pozitivizmle <em><strong>yasa devleti</strong></em>ne dönüşür <em>(ancak ceza hukukunda <strong>biçimsel kanunilik</strong> bireyi koruyan zorunlu ilkedir)</em>.</li>
+<li><strong>Maddi hukuk devleti:</strong> Adil/doğru hedefi esas alır; tehlikesi, hedefi kimin belirlediğidir. <strong>Carl Schmitt</strong>, <em><strong>"Nasyonal Sosyalist / Adolf Hitler'in Alman Hukuk Devleti"</strong></em> ile biçimsel güvenceleri dışlayıp <em>"kanunsuz ceza olmaz"</em> ilkesini <em><strong>"cezasız suç olmaz"</strong></em> (<em>öze ilişkin kanunilik / kıyas</em>) haline getirdi. Özel bir demokratik görünümü <strong>Militan (Mücadeleci) Demokrasi</strong>dir <em>(1937'de Alman siyaset bilimcisi Karl Loewenstein tarafından kavramlaştırılmıştır; ders notunda s. 177'de ad verilmeden anılır)</em>. <strong>Alman Anayasa Mahkemesi:</strong> <em>"temel düzenin düşmanlarına, biçimsel yasallık içinde hareket etseler bile hoşgörü göstermez."</em></li>
 <li><strong>Bütünsel (bütüncel) hukuk devleti:</strong> Biçimsel güvenceler ile maddi insan hakları/adalet içeriği <strong>birlikte</strong> korunmalıdır; biri diğeri olmadan özgürlüğü koruyamaz.</li>
 </ul></li>
-<li><strong>Kuvvetler Ayrılığı İlkesi (s. 178–187):</strong> <strong>2 faydası:</strong> (1) <em>gücün merkezileşmesini önleme</em>, (2) <em>güçlerin birbirini denetlemesi</em>. <strong>Ergun Özbudun</strong>'un deyimiyle devlet kudreti tek olduğundan bu aslında <strong><em>"fonksiyonlar ayrılığı"</em></strong>dır. <em>2017 sonrası Türkiye:</em> karşılıklı fesih, kanun vs. CBK üstünlüğü; yargı idari işlem yerine geçemez <em>(1,25 TL ekmek zammını iptal eder, 1,10 TL yapamaz)</em>; <strong>TMK md. 1</strong>'de hâkimin boşluk doldurması kanun koymak değildir.
+<li><strong>Kuvvetler Ayrılığı İlkesi (s. 178–187):</strong> <strong>2 faydası:</strong> (1) <em>gücün merkezileşmesini önleme</em>, (2) <em>güçlerin birbirini denetlemesi</em>. <strong>Ergun Özbudun</strong>'un deyimiyle devlet kudreti tek olduğundan bu aslında <em><strong>"fonksiyonlar ayrılığı"</strong></em>dır. <em>2017 sonrası Türkiye:</em> karşılıklı fesih, kanun vs. CBK üstünlüğü; yargı idari işlem yerine geçemez <em>(1,25 TL ekmek zammını iptal eder, 1,10 TL yapamaz)</em>; <strong>TMK md. 1</strong>'de hâkimin boşluk doldurması kanun koymak değildir.
 <ul>
 <li><strong>John Locke:</strong> <em>Yasama, yürütme, federatif</em> güç (yargıyı yürütme içinde sayar).</li>
-<li><strong>Montesquieu (1748, İngiltere gözlemi):</strong> 3 yönetim biçimi ve ilkesi: <strong>Cumhuriyet</strong> (<em>demokratik = siyasi erdem</em>; <em>aristokratik = ölçülülük</em>), <strong>Monarşi</strong> (<em>şeref</em>), <strong>Despotizm</strong> (<em>korku</em>). Yürütme tek monarkta, <strong>yasama iki mecliste</strong> (soylular + halk temsilcileri, karşılıklı veto), <strong>yargı bağımsız</strong> (<em>belli zümreye ait olmasın; "İİBF/SBF mezunları da olabilsin"</em>). Katı yorumunda yargıçlar <strong><em>"kanunun sözlerini telaffuz eden cansız birer ağız"</em></strong>dır. <em>"Üç iktidar tek elde toplanırsa koyu istibdat doğar"</em>; çözüm <strong><em>"iktidarın iktidarı durdurması"</em></strong> (<em>"iktidar yozlaştırır, mutlak iktidar mutlaka yozlaştırır"</em> — Lord Acton'a atfedilen özdeyiş).</li>
+<li><strong>Montesquieu (1748, İngiltere gözlemi):</strong> 3 yönetim biçimi ve ilkesi: <strong>Cumhuriyet</strong> (<em>demokratik = siyasi erdem</em>; <em>aristokratik = ölçülülük</em>), <strong>Monarşi</strong> (<em>şeref</em>), <strong>Despotizm</strong> (<em>korku</em>). Yürütme tek monarkta, <strong>yasama iki mecliste</strong> (soylular + halk temsilcileri, karşılıklı veto), <strong>yargı bağımsız</strong> (<em>belli zümreye ait olmasın; "İİBF/SBF mezunları da olabilsin"</em>). Katı yorumunda yargıçlar <em><strong>"kanunun sözlerini telaffuz eden cansız birer ağız"</strong></em>dır. <em>"Üç iktidar tek elde toplanırsa koyu istibdat doğar"</em>; çözüm <em><strong>"iktidarın iktidarı durdurması"</strong></em> (<em>"iktidar yozlaştırır, mutlak iktidar mutlaka yozlaştırır"</em> — Lord Acton'a atfedilen özdeyiş).</li>
 <li><strong>1789 Fransız İnsan ve Yurttaş Hakları Bildirisi md. 16:</strong> Hak güvencesi ve kuvvetler ayrılığı yoksa o toplumda <em>"anayasa yoktur"</em>.</li>
 <li><strong>Günümüzdeki sonucu ve tek vazgeçilmez unsur:</strong> Kanunların <strong>genel ve soyutluğu</strong> ilkesini doğurmuştur. Bugün yasama–yürütme iş birliği ve yürütmenin düzenleyici işlemleri (yönetmelikler) kaçınılmazdır; vazgeçilmez tek çekirdek <strong>yargı bağımsızlığıdır</strong>.</li>
 </ul></li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-9">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-9" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li><em>Polis Devleti</em>, <em>Hazine Teorisi</em> ve <em>Hukuk Devleti</em> aşamalarını mülkiyet müdahalesi/kamulaştırma üzerinden karşılaştırın.</li>
+<li>Biçimsel, maddi ve bütünsel hukuk devleti arasındaki temel gerilim ve fark nedir? Ceza hukukunda biçimsel kanunilik neden kritiktir ve Carl Schmitt maddi modeli nasıl çarpıtmıştır?</li>
+<li>Montesquieu'nün 3 yönetim biçimini ilkeleriyle eşleştirin; yargıyı neden “cansız ağız” olarak niteleyip bağımsız tutmuştur?</li>
+<li>Bugün yasama–yürütme arasındaki katı ayrılık neden aşınmıştır? Vazgeçilmez tek çekirdek hangisidir ve 1789 Bildirisi md. 16 ne söyler?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) Polis devleti hukuksuz alır; Hazine teorisinde işlem sürer ama tazminat davası açılır; hukuk devletinde kamu yararı + rayiç bedel + anayasal usul şarttır. (2) Gerilim pozitiflik vs. doğruluk/adilliktir; Stahl'ın biçimsel modeli yasa devletine kayar ama ceza hukukunda bireyi korur; Schmitt "cezasız suç olmaz" / kıyas ile Hitler rejimini meşrulaştırdı; bütünsel model ikisini birleştirir. (3) Cumhuriyet (demokratik: siyasi erdem, aristokratik: ölçülülük), Monarşi (şeref), Despotizm (korku); belli zümreye ait olmayan bağımsız yargıyla iktidarın iktidarı durdurması hedeflenir. (4) İş birliği ve yürütmenin düzenleyici işlemleri kaçınılmazdır; vazgeçilmez çekirdek yargı bağımsızlığıdır; md. 16: hak güvencesi ve kuvvetler ayrılığı yoksa anayasa yoktur.</li>
+</ul>
 </div>
 <div class="study-subsection" data-sub-id="bolum-10-vesayetci-demokrasi-devlet-akli-machiavelli-ve-ibni-haldun-not-s-188-209">
 <h3 id="bolum-10-vesayetci-demokrasi-devlet-akli-machiavelli-ve-ibni-haldun-not-s-188-209">Bölüm 10: Vesayetçi Demokrasi, Devlet Aklı, Machiavelli ve İbni Haldun <em>(Not s. 188–209)</em> <a class="heading-anchor no-print" href="#bolum-10-vesayetci-demokrasi-devlet-akli-machiavelli-ve-ibni-haldun-not-s-188-209" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p><strong>Vesayetçi demokrasi</strong>de seçimler vardır ama halka güvenilmediği için seçilmemiş kurumlar üstün tutulur; çoğulcu demokrasi ise keyfiliği önlemek için sınır çizer. <strong>Devlet aklı</strong> (<em>raison d'État</em>), devletin bekası adına hukuk ve etik sınırını reddeder — ancak devlet bir soyutlama olduğundan bu gerçekte yönetenlerin aklıdır. <strong>Machiavelli</strong> siyaseti ahlak ve dinden ayırdı; Kilise'nin ona asıl tepkisi “her yol mübah” demesi değil, <strong>iktidarın kaynağı konusunda susmasıdır</strong>. Doğu'da <strong>İbni Haldun</strong> ise saf bilimsel amaçla devletleri 5 tavır (~120 yıl) döngüsüyle açıkladı ve dayanışma bağını (<strong>asabiyet</strong>) ırkçı/biyolojik değil tamamen <strong>işlevsel</strong> bir araç saydı.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>Vesayetçi Demokrasinin 5 Özelliği — S-İ-B-G-K:</strong> <strong>S</strong>ıkı/otoriter yürütme · <strong>İ</strong>deolojik kimlikle bütünleşik parti · <strong>B</strong>askıcı/disiplinli ortam · <strong>G</strong>üdümlü/zayıf muhalefet · <strong>K</strong>anun devleti (hukuk devleti değil).</li>
+<li><strong>Asabiyetin 3 Türü (İbni Haldun) — S-D-İ:</strong> <strong>S</strong>oy (işlevsel, biyolojik/ırkçı değil) · <strong>D</strong>in · <strong>İ</strong>deoloji (yöneticiye bağlılık).</li>
+<li><strong>İbni Haldun'un 5 Tavır Kuramı (~120 yıl) — K-E-R-D-Y:</strong> <strong>K</strong>uruluş · <strong>E</strong>gemenliğin kişiselleşmesi · <strong>R</strong>efah ve büyüme · <strong>D</strong>uraklama · <strong>Y</strong>ıkılış (saçıp savurma).</li>
+<li><strong>Devleti Yıkan 3 Neden (İbni Haldun) — S-E-K:</strong> <strong>S</strong>oy dayanışmasının zayıflaması · <strong>E</strong>konominin zayıflaması · <strong>K</strong>entsel yaşam biçimi.</li>
+</ul>
+</div>
+<h4 id="karar-agaci-10">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-10" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>VESAYET / DEVLET AKLI / MACHIAVELLI vs. İBNİ HALDUN ÇÖZÜMLENİYOR
+│
+├─► 1. Seçilmiş irade sınırlandırılıyor: AMAÇ ne?
+│     ├─ Keyfiliği önlemek, hukuk sınırında tutmak ─────────────────► Çoğulcu demokrasi
+│     └─ Halka güvenmemek, kendi çizgisinde tutmak (S-İ-B-G-K) ─────► Vesayetçi demokrasi
+│
+├─► 2. Devletin bekası gerekçesiyle hukuk/etik dışı eylem?
+│     └─ 2 hiyerarşi ilkesi: devlet çıkarı üstün + araç sınırı yok ─► Devlet aklı (Botero)
+│        (Eleştiri: OHAL/savaş hukuku zaten var; "yönetenlerin aklı")
+│
+└─► 3. Machiavelli mi, İbni Haldun mu?
+      ├─ İtalya birliği, "olan", Kilise tepkisi = kaynakta susması,
+      │  Prens (monarşi) vs. Söylevler (karma), süreklilik eksik ───► Niccolò Machiavelli
+      └─ Saf bilimsel amaç, sünnetullah, işlevsel asabiyet (S-D-İ),
+         5 tavır döngüsü (K-E-R-D-Y) ve 3 yıkım nedeni (S-E-K) ─────► İbni Haldun</code></pre>
 <ul>
 <li><strong>Vesayetçi Demokrasi (s. 188–193):</strong> Şeklen çok partili seçimler vardır ama seçilmiş iradeye güvenilmediği için seçimle gelmeyen vesayetçi organlar üstün tutulur. <strong>Ergun Özbudun</strong>'un tanımıyla <em>"seçkinci ve otoriter bir zihniyetle toplum üzerinde tahakküm; hesap vermeyen kurumların (ordu gibi) icazetine ihtiyaç."</em> <strong>Serap Yazıcı (<em>Demokratikleşme Sürecinde Türkiye</em>)</strong>'ye göre <strong>1982 Anayasası'nın 3 temel felsefesi:</strong> <em>vesayetçilik, yasakçılık, otoriterlik.</em>
 <ul>
@@ -1651,22 +2116,32 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>Vesayetçi demokrasinin 5 özelliği (s. 192):</strong> (a) daha sıkı/otoriter yürütme, (b) devletin ideolojik kimliğiyle bütünleşik parti, (c) bireyler üzerinde baskıcı/disiplinli ortam, (d) zayıf/güdümlü muhalefet, (e) hukuk devletinden çok <strong>kanun devleti</strong>.</li>
 <li><strong>Çoğulcu vs. vesayetçi demokrasi farkı:</strong> İkisi de seçilmiş iradeyi sınırlar; çoğulcu demokrasi <em>keyfiliği önlemek ve hukuk sınırında tutmak</em> için, vesayetçi demokrasi ise <em>halka güvenmediği ve kendi çizgisinde tutmak</em> için sınırlar.</li>
 </ul></li>
-<li><strong>Devlet Aklı (<em>Hikmet-i Hükümet / Raison d'État</em>) (s. 193–198):</strong> Kavramı doğrudan ortaya koyan <strong>Botero</strong>'dur (<em>kökleri eskiye gider</em>). Devletin bekası için hukuk ve ahlak dışına çıkılıp çıkılamayacağı sorusuna <em>"evet"</em> yanıtıdır; yargıda <strong><em>"hükümet tasarrufları"</em></strong> (yargı dışı alan) biçimini alır. <em>Hukukçu eleştirisi:</em> Anayasal <strong>OHAL</strong> ve <strong>savaş hukuku</strong> zaten varken hukuk dışına çıkma ihtiyacı ne? Ayrıca devlet soyutlama olduğundan <em>"devlet aklı"</em> gerçekte <strong>yönetenlerin aklıdır</strong>. Kilisenin yerine devleti koyarak <strong>devleti kutsallaştırır</strong> (birey özgürlüğü yok olur, faşizm). <strong>2 hiyerarşi ilkesi (s. 197):</strong> (1) Devletin gerçek veya sözde çıkarları tüm diğer çıkar ve değerlerden önce gelir; (2) bu çıkarlar için araç seçiminde hukuk ve etik sınırı kabul edilmez.</li>
+<li><strong>Devlet Aklı (<em>Hikmet-i Hükümet / Raison d'État</em>) (s. 193–198):</strong> Kavramı doğrudan ortaya koyan <strong>Botero</strong>'dur (<em>kökleri eskiye gider</em>). Devletin bekası için hukuk ve ahlak dışına çıkılıp çıkılamayacağı sorusuna <em>"evet"</em> yanıtıdır; yargıda <em><strong>"hükümet tasarrufları"</strong></em> (yargı dışı alan) biçimini alır. <em>Hukukçu eleştirisi:</em> Anayasal <strong>OHAL</strong> ve <strong>savaş hukuku</strong> zaten varken hukuk dışına çıkma ihtiyacı ne? Ayrıca devlet soyutlama olduğundan <em>"devlet aklı"</em> gerçekte <strong>yönetenlerin aklıdır</strong>. Kilisenin yerine devleti koyarak <strong>devleti kutsallaştırır</strong> (birey özgürlüğü yok olur, faşizm). <strong>2 hiyerarşi ilkesi (s. 197):</strong> (1) Devletin gerçek veya sözde çıkarları tüm diğer çıkar ve değerlerden önce gelir; (2) bu çıkarlar için araç seçiminde hukuk ve etik sınırı kabul edilmez.</li>
 <li><strong>Niccolò Machiavelli (<em>Prens</em> &amp; <em>Söylevler</em>) (s. 195–203):</strong> Parçalanmış İtalya'da Floransalı eski devlet adamı; ideal devleti değil <strong>"olan"ı</strong> ve İtalya'nın birliğini hedefler. <strong>Siyaseti ahlak ve dinden ayırır.</strong>
 <ul>
 <li><strong>Kilisenin asıl tepkisi:</strong> <em>"Her yol mübah"</em> demesi değil, <strong>iktidarın kaynağı konusunda susmasıdır</strong> (Tanrı'dan bahsetmemesi).</li>
-<li><strong>Kötü insan doğası ve hükümdar öğütleri:</strong> <em>Cömertlik yerine <strong>cimrilik</strong></em> (hazine dolu kalsın), <em>sevilmek yerine <strong>korkulmak</strong></em>, <em>şartlar değişirse <strong>sözünde durmamak</strong></em> (I. Dünya Savaşı'nda İngilizlerin Araplara verdiği vaat örneği), <strong><em>aslan postu yetmezse tilki kürkü</em></strong> ve <em>"çocuklar oyunlarla, büyükler yeminlerle aldatılır."</em> <strong>Tek şart:</strong> Kişisel çıkar için değil, <strong>yalnızca devletin bekası için</strong>.</li>
+<li><strong>Kötü insan doğası ve hükümdar öğütleri:</strong> <em>Cömertlik yerine <strong>cimrilik</strong></em> (hazine dolu kalsın), <em>sevilmek yerine <strong>korkulmak</strong></em>, <em>şartlar değişirse <strong>sözünde durmamak</strong></em> (I. Dünya Savaşı'nda İngilizlerin Araplara verdiği vaat örneği), <em><strong>aslan postu yetmezse tilki kürkü</strong></em> ve <em>"çocuklar oyunlarla, büyükler yeminlerle aldatılır."</em> <strong>Tek şart:</strong> Kişisel çıkar için değil, <strong>yalnızca devletin bekası için</strong>.</li>
 <li><strong>Üçlü denklem:</strong> <em>Kral – soylular – halk.</em> Kral tahtta gözü olan soylulara değil <strong>halka dayanmalı</strong> ve paralı asker yerine <strong>ulusal ordu</strong> kurmalıdır.</li>
 <li><strong><em>Prens</em> vs. <em>Söylevler</em>:</strong> <em>Prens</em>'te mutlak monarşi, <em>Söylevler</em>'de <strong>karma yönetim</strong> (<em>monarşi + aristokrasi + demokrasi</em>; Oktay Uygun yorumuyla kuruluşta mutlak güç, devamlılıkta karma yönetim).</li>
-<li><strong>Eksiklikleri:</strong> <strong>Meşruluk</strong> tartışması yoktur ve <strong>devletin sürekliliği</strong> eksiktir (<em>prens ölünce ne olacak?</em>) — bu boşluğu <strong><em>Jean Bodin</em></strong> (<em>"Kral öldü, yaşasın kral"</em>) kapatacaktır.</li>
+<li><strong>Eksiklikleri:</strong> <strong>Meşruluk</strong> tartışması yoktur ve <strong>devletin sürekliliği</strong> eksiktir (<em>prens ölünce ne olacak?</em>) — bu boşluğu <em><strong>Jean Bodin</strong></em> (<em>"Kral öldü, yaşasın kral"</em>) kapatacaktır.</li>
 </ul></li>
 <li><strong>İbni Haldun (<em>Mukaddime</em>) (s. 203–209):</strong> 14. yüzyıl sonu Kuzey Afrika emirlikleri gözlemi. Machiavelli'den <strong>üstünlüğü:</strong> Prensin gözüne girmek için değil, <strong>saf bilimsel amaçla</strong> yazmıştır (<em>"Çağdaş düşünce Batı'da Machiavelli ile, Doğu'da İbni Haldun'la başlar"</em>).
 <ul>
-<li><strong>Din–devlet ayrımı:</strong> İktidar insanın doğuştan saldırganlık/hayvani yönüne karşı <strong>doğal bir düzenleyici</strong> ihtiyacıdır. <em>Peygamberlik merkezli görüşü eleştirir:</em> <strong><em>"Kitapları, peygamberleri olmadığı halde ateşe tapanların da yönetimleri ve uygarlıkları vardır."</em></strong> Devlet akılla kavranır; Tanrı toplumsal yasalara doğrudan müdahale etmez (<em>sünnetullah / doğal yasalar</em>).</li>
+<li><strong>Din–devlet ayrımı:</strong> İktidar insanın doğuştan saldırganlık/hayvani yönüne karşı <strong>doğal bir düzenleyici</strong> ihtiyacıdır. <em>Peygamberlik merkezli görüşü eleştirir:</em> <em><strong>"Kitapları, peygamberleri olmadığı halde ateşe tapanların da yönetimleri ve uygarlıkları vardır."</strong></em> Devlet akılla kavranır; Tanrı toplumsal yasalara doğrudan müdahale etmez (<em>sünnetullah / doğal yasalar</em>).</li>
 <li><strong>Asabiyet (dayanışma) ve 3 türü:</strong> Toplumsal başarıyı <strong>kahramanlar değil dayanışma</strong> getirir <em>(peygamberler bile güçlü dayanışma grubuna ihtiyaç duymuştur — Machiavelli'nin "silahlı peygamberler başarılıdır" sözüyle koşut)</em>. 3 türü: <strong>(1) soy, (2) din, (3) ideoloji</strong> <em>(bilinen ideoloji değil, baştaki yöneticiye bağlılık)</em>. <strong>Kritik nokta:</strong> Soybağı biyolojik veya ırkçı değildir, <strong>işlevseldir</strong> (<em>"Soy, bilinmesinde yarar ve bilinmemesinde zarar olmayan bir şeydir"</em>).</li>
 <li><strong>5 Dönem / Tavırlar Kuramı (~120 yıl):</strong> (1) <strong>Kuruluş</strong> (<em>kır kentte galip gelir; asabiyet paylaşılır</em>), (2) <strong>Egemenliğin kişiselleşmesi</strong> (<em>"Ululuğu paylaşmayıp egemen olmak, devletin doğal gereklerindendir"</em>; kendi soyu uzaklaştırılır, yabancılar/köleler kullanılır), (3) <strong>Refah ve büyüme</strong> (<em>bayındırlık, bilim, sanat</em>), (4) <strong>Duraklama</strong> (<em>barışçıl/savunmacı tutum, savaşçılık ve ekonomik güç kaybı</em>), (5) <strong>Yıkılış (<em>saçıp savurma</em>)</strong> (<em>geçmiş birikimin zevk/israfla tüketilmesi; süreğen hastalık, önlemler yıkılışı yalnız geciktirir</em>).</li>
 <li><strong>Devleti yıkan 3 neden:</strong> (1) <strong>soy dayanışmasının zayıflaması</strong>, (2) <strong>ekonominin zayıflaması</strong> (<em>gösterişli yaşam, gelir–gider dengesizliği</em>), (3) <strong>kentsel yaşam biçimi</strong> (<em>sadeliği, cesareti ve özveriyi köreltmesi; israf ve ahlaki çöküntü</em>).</li>
 </ul></li>
+</ul>
+<h4 id="aktif-hatirlama-kendini-sina-10">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-10" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>Vesayetçi demokrasinin 5 özelliğini sayın; seçilmiş iradeyi sınırlaması bakımından çoğulcu demokrasiden hangi amaç farkıyla ayrılır?</li>
+<li>Devlet aklının (<em>raison d'État</em>) 2 hiyerarşi ilkesi nedir? Hukukçuların bu anlayışa yönelttiği 3 itirazı yazın.</li>
+<li>Kilise'nin Machiavelli'ye asıl tepkisi neydi? <em>Prens</em> ile <em>Söylevler</em> farkı ve Jean Bodin'in kapattığı 2 eksiklik nedir?</li>
+<li>İbni Haldun'da <em>asabiyet</em> neden biyolojik veya ırkçı değildir? 5 Tavırlar Kuramını ve devleti yıkan 3 nedeni özetleyin.</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) S-İ-B-G-K (sıkı yürütme, ideolojik parti, baskıcı ortam, güdümlü muhalefet, kanun devleti); çoğulcu keyfiliği önlemek, vesayetçi halka güvenmediği için sınırlar. (2) Devlet çıkarı tüm değerlerden önce gelir ve araçta hukuk/etik sınırı tanınmaz; itirazlar: OHAL/savaş hukuku zaten var, devlet soyut olduğu için yönetenlerin aklıdır, devleti kutsallaştırır. (3) “Her yol mübah” değil, iktidarın kaynağı konusunda susmasıdır; <em>Prens</em> mutlak monarşi, <em>Söylevler</em> karma yönetim; eksikler: meşruluk ve devletin sürekliliği. (4) İşlevsel dayanışma aracıdır (<em>"bilinmesinde yarar ve bilinmemesinde zarar olmayan"</em>); K-E-R-D-Y (kuruluş, kişiselleşme, refah, duraklama, yıkılış) ve S-E-K (soy dayanışması, ekonomi, kentsel yaşam).</li>
 </ul>
 <hr/>
 </div>
@@ -1709,7 +2184,7 @@ html[data-theme="dark"] .tip-badge {
 <tr><td class="align-left"><strong>1</strong></td><td class="align-left"><strong>Çaresizlik</strong></td><td class="align-left">Doğrudan güç dengesizliği, yaptırım ve zor korkusu; <em>"başka seçenek yok"</em></td><td class="align-left">Açık <strong>zor / baskı</strong></td><td class="align-left">İtaatsizlik halinde doğrudan cezalandırılma bilgisiyle uyma.</td></tr>
 <tr><td class="align-left"><strong>2</strong></td><td class="align-left"><strong>Gelenek</strong></td><td class="align-left">Üzerinde düşünülmemiş alışkanlık; <em>"atadan öyle görüldüğü / hep öyle yapıldığı"</em> için sorgusuz uyma</td><td class="align-left"><strong>Zor ve rıza dışı</strong> (alışkanlık)</td><td class="align-left">Hoşnutsuzluk vurgusundan ziyade sorgulanmamış köklü süreklilik esastır.</td></tr>
 <tr><td class="align-left"><strong>3</strong></td><td class="align-left"><strong>Apati</strong></td><td class="align-left">Siyasal yaşama ve iktidar kararlarına karşı tam kayıtsızlık/ilgisizlik</td><td class="align-left"><strong>Zor ve rıza dışı</strong> (kayıtsızlık)</td><td class="align-left">Antik Yunan'daki <em>idiotes</em> tutumuna benzer biçimde siyasetten kopuştur.</td></tr>
-<tr><td class="align-left"><strong>4</strong></td><td class="align-left"><strong>Pragmatik Teslimiyet</strong></td><td class="align-left">Düzenden <strong>memnun olunmamasına</strong> rağmen, <strong>var olandan başka türlü bir düzenin olabileceğini hayal edememe</strong> / kader gibi kabullenme</td><td class="align-left"><strong>Zor ve rıza dışı</strong> (alternatif yokluğu / teslimiyet)</td><td class="align-left"><strong><em>07.01.2005 S1 pasajının doğrudan karşılığı:</em></strong> <em>"Memnun olmasalar da direniş göstermezler; başka türlü bir iktidar biçimi düşüncesi henüz gelişmemiştir."</em></td></tr>
+<tr><td class="align-left"><strong>4</strong></td><td class="align-left"><strong>Pragmatik Teslimiyet</strong></td><td class="align-left">Düzenden <strong>memnun olunmamasına</strong> rağmen, <strong>var olandan başka türlü bir düzenin olabileceğini hayal edememe</strong> / kader gibi kabullenme</td><td class="align-left"><strong>Zor ve rıza dışı</strong> (alternatif yokluğu / teslimiyet)</td><td class="align-left"><em><strong>07.01.2005 S1 pasajının doğrudan karşılığı:</strong></em> <em>"Memnun olmasalar da direniş göstermezler; başka türlü bir iktidar biçimi düşüncesi henüz gelişmemiştir."</em></td></tr>
 <tr><td class="align-left"><strong>5</strong></td><td class="align-left"><strong>Koşullu Rıza (Araçsal Kabul)</strong></td><td class="align-left">Tam hoşnut olunmasa da düzenin, güvenliğin ve istikrarın sürmesi uzun vadede yarara görüldüğü için kabullenme</td><td class="align-left"><strong>Sınırlı / araçsal rıza</strong></td><td class="align-left">İktidar bir amacı/istikrarı sağladığı sürece rıza gösterilir (şartlı onay).</td></tr>
 <tr><td class="align-left"><strong>6</strong></td><td class="align-left"><strong>Normatif Mutabakat</strong></td><td class="align-left">Mevcut koşul ve kurallar altında iktidara itaatin <em>"haklı, doğru ve uygun"</em> olduğu inancı</td><td class="align-left"><strong>İçselleştirilmiş rıza</strong></td><td class="align-left">Yapılması gerekenin bu olduğuna inanarak verilen bilinçli onay.</td></tr>
 <tr><td class="align-left"><strong>7</strong></td><td class="align-left"><strong>İdeal Normatif Mutabakat</strong></td><td class="align-left">Mevcut siyasal düzenin <em>"olabileceklerin en iyisi, daha iyisi olamazdı"</em> biçiminde tam benimsenmesi</td><td class="align-left"><strong>En yüksek rıza</strong></td><td class="align-left">Uygulamada nadir görülen ideal uç nokta (<em>consensus</em> zirvesi).</td></tr>
@@ -1727,11 +2202,11 @@ html[data-theme="dark"] .tip-badge {
 <tr><th class="align-left">Ölçüt</th><th class="align-left">Yasallık (Hukuki Meşruluk)</th><th class="align-left">Sosyopolitik Meşruluk</th></tr>
 </thead>
 <tbody>
-<tr><td class="align-left"><strong>Tanım</strong></td><td class="align-left">Yürürlükteki pozitif hukuka ve anayasaya uygunluk</td><td class="align-left">Yönetilenlerin subjektif inancındaki <strong><em>"tanınma değeri"</em></strong></td></tr>
+<tr><td class="align-left"><strong>Tanım</strong></td><td class="align-left">Yürürlükteki pozitif hukuka ve anayasaya uygunluk</td><td class="align-left">Yönetilenlerin subjektif inancındaki <em><strong>"tanınma değeri"</strong></em></td></tr>
 <tr><td class="align-left"><strong>Dayanak</strong></td><td class="align-left">Anayasa, kanun, şekli prosedür (pozitivist yaklaşım)</td><td class="align-left">Değerler, rıza, yönetme hakkı algısı (hukuktan bağımsız)</td></tr>
 <tr><td class="align-left"><strong>Hükümet vs. Sistem</strong></td><td class="align-left">Belirli iktidarın hukuki geliş/yetki usulü</td><td class="align-left">Hükümeti sevmekten öte <strong>sistemin kendisini</strong> meşru görme</td></tr>
 <tr><td class="align-left"><strong>İlişki Kuralı</strong></td><td class="align-left"><strong>Meşruluğa karinedir</strong> (aksi kanıtlanmadıkça)</td><td class="align-left">Her yasal iktidar meşru değildir (<em>Saddam %100 plebisit, 1917 Çarlık, 1789 Fransa</em>)</td></tr>
-<tr><td class="align-left"><strong>Ölçüt / Sayısal Eşik</strong></td><td class="align-left">Normlara uygunluk (ikili: uygun / aykırı)</td><td class="align-left">Basit çoğunluk (%51) yetmez; yüksek <strong><em>consensus</em></strong> gerekir</td></tr>
+<tr><td class="align-left"><strong>Ölçüt / Sayısal Eşik</strong></td><td class="align-left">Normlara uygunluk (ikili: uygun / aykırı)</td><td class="align-left">Basit çoğunluk (%51) yetmez; yüksek <em><strong>consensus</strong></em> gerekir</td></tr>
 </tbody>
 </table>
 </div>
@@ -1873,7 +2348,7 @@ html[data-theme="dark"] .tip-badge {
 <tr><td class="align-left"><strong>İlişkinin Yönü</strong></td><td class="align-left">Tek yönlü: <strong>itaat ve tabi olma</strong></td><td class="align-left"><strong>Karşılıklı</strong> haklar, borçlar ve sadakat bağı</td></tr>
 <tr><td class="align-left"><strong>Hak Talebi</strong></td><td class="align-left">Talep edilebilen temel/siyasal hak yok</td><td class="align-left">Sınır dışı edilememe, ülkeye dönme, siyasal haklar (<em>istisna: AY md. 74</em>)</td></tr>
 <tr><td class="align-left"><strong>Eşitlik / Derece</strong></td><td class="align-left">Derece farkları olabilir (<em>Osmanlı Müslüman–gayrimüslim</em>)</td><td class="align-left">Eşit hukuki statü (ancak içerik anayasa/kanunla değişebilir)</td></tr>
-<tr><td class="align-left"><strong>Kazanım Modelleri</strong></td><td class="align-left">—</td><td class="align-left"><strong><em>Ius sanguinis</em></strong> (kan esası — Türkiye) / <strong><em>Ius soli</em></strong> (toprak esası)</td></tr>
+<tr><td class="align-left"><strong>Kazanım Modelleri</strong></td><td class="align-left">—</td><td class="align-left"><em><strong>Ius sanguinis</strong></em> (kan esası — Türkiye) / <em><strong>Ius soli</strong></em> (toprak esası)</td></tr>
 </tbody>
 </table>
 </div>
@@ -1981,7 +2456,7 @@ html[data-theme="dark"] .tip-badge {
 <tbody>
 <tr><td class="align-left"><strong>Polis Devleti (<em>Polizeistaat</em>)</strong></td><td class="align-left">Hiç bağlı değil</td><td class="align-left">Malı usulsüz, bedelsiz alır</td><td class="align-left"><em>"Kamu refahı"</em> adına sınırsız keyfi iktidar</td></tr>
 <tr><td class="align-left"><strong>Hazine Teorisi (<em>Fiskustheorie</em>)</strong></td><td class="align-left">İdare bağlı değil; Hazine ayrı tüzel kişi</td><td class="align-left">Malı yine alır ama <strong>Hazine'ye tazminat davası</strong> açılır</td><td class="align-left">Polis devleti ile hukuk devleti arası <strong>ara aşama</strong></td></tr>
-<tr><td class="align-left"><strong>Biçimsel Hukuk Devleti</strong></td><td class="align-left">Pozitif kurala şeklen bağlı (<em>içerik sorgulanmaz</em>)</td><td class="align-left"><strong>Biçimsel kanunilik</strong> (<em>suç/ceza kanunda yazılı olmalı</em>)</td><td class="align-left"><strong>Stahl (statükocu)</strong> &amp; <strong>devletçi</strong> → <strong><em>yasa devleti</em></strong> riski</td></tr>
+<tr><td class="align-left"><strong>Biçimsel Hukuk Devleti</strong></td><td class="align-left">Pozitif kurala şeklen bağlı (<em>içerik sorgulanmaz</em>)</td><td class="align-left"><strong>Biçimsel kanunilik</strong> (<em>suç/ceza kanunda yazılı olmalı</em>)</td><td class="align-left"><strong>Stahl (statükocu)</strong> &amp; <strong>devletçi</strong> → <em><strong>yasa devleti</strong></em> riski</td></tr>
 <tr><td class="align-left"><strong>Maddi Hukuk Devleti</strong></td><td class="align-left">Adalet/değer içeriğini esas alır</td><td class="align-left"><strong>Schmitt:</strong> <em>"Cezasız suç olmaz"</em> (kıyas/öze ilişkin kanunilik)</td><td class="align-left"><em>Adolf Hitler'in Alman Hukuk Devleti</em> &amp; <strong>Militan Demokrasi (1937)</strong> — şekli güvenceyi ezme riski</td></tr>
 <tr><td class="align-left"><strong>Bütünsel Hukuk Devleti</strong></td><td class="align-left"><strong>Biçimsel güvence + maddi özgürlük/hak içeriği</strong> birlikte</td><td class="align-left">Kamu yararı + rayiç bedel + anayasal usul + bağımsız yargı</td><td class="align-left">İktidarı gerçek anlamda sınırlayan tek dengeli model</td></tr>
 </tbody>
@@ -2027,8 +2502,8 @@ html[data-theme="dark"] .tip-badge {
 </table>
 </div>
 </div>
-<div class="qa-item" data-qa-id="tablo-10b-niccolo-machiavelli-vs-ibni-haldun-not-s-195-209">
-<h4 id="tablo-10b-niccolo-machiavelli-vs-ibni-haldun-not-s-195-209">Tablo 10B: Niccolò Machiavelli vs. İbni Haldun <em>(Not s. 195–209)</em> <a class="heading-anchor no-print" href="#tablo-10b-niccolo-machiavelli-vs-ibni-haldun-not-s-195-209" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<div class="qa-item" data-qa-id="tablo-10b-niccol-machiavelli-vs-ibni-haldun-not-s-195-209">
+<h4 id="tablo-10b-niccol-machiavelli-vs-ibni-haldun-not-s-195-209">Tablo 10B: Niccolò Machiavelli vs. İbni Haldun <em>(Not s. 195–209)</em> <a class="heading-anchor no-print" href="#tablo-10b-niccol-machiavelli-vs-ibni-haldun-not-s-195-209" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <div class="table-wrap">
 <table>
 <thead>
@@ -2039,8 +2514,8 @@ html[data-theme="dark"] .tip-badge {
 <tr><td class="align-left"><strong>Yazarın Amacı</strong></td><td class="align-left"><strong>Prensin gözüne girmek</strong>, İtalya birliği için öğüt</td><td class="align-left"><strong>Saf bilimsel</strong>; sistemli tarih ve devlet felsefesi (<strong>üstünlük</strong>)</td></tr>
 <tr><td class="align-left"><strong>Ortak Yön</strong></td><td class="align-left">Siyaset ve devleti <strong>din ve ahlaktan ayırma</strong>; gerçekçi <em>"olan"</em> gözlemi</td><td class="align-left">Din ve devleti ayırma (<em>"kitapsız/ateşe tapanların da devleti var"</em>); doğal yasalar</td></tr>
 <tr><td class="align-left"><strong>İnsan Doğası</strong></td><td class="align-left">Kötü, menfaatçi, çıkarcı</td><td class="align-left">Hayvani eğilimde doğuştan düşmanlık ve zulüm → düzenleyici şart</td></tr>
-<tr><td class="align-left"><strong>Anahtar Kavramlar</strong></td><td class="align-left"><em>Devletin bekası</em>, <em>aslan–tilki</em>, <em>cimrilik/korkulma</em>, <em>ulusal ordu</em>, <em>karma yönetim</em> (<em>Söylevler</em>)</td><td class="align-left"><strong><em>Asabiyet</em></strong> (3 tür: soy, din, yöneticiye bağlılık/ideoloji; <strong>ırkçı değil işlevsel</strong>), <em>5 Dönem</em></td></tr>
-<tr><td class="align-left"><strong>Başarının Sırrı</strong></td><td class="align-left">Kararlı prens + halka dayanma + <em>"silahlı peygamber"</em></td><td class="align-left"><strong><em>"Toplumsal başarıyı kahramanlar değil, dayanışma getirir."</em></strong></td></tr>
+<tr><td class="align-left"><strong>Anahtar Kavramlar</strong></td><td class="align-left"><em>Devletin bekası</em>, <em>aslan–tilki</em>, <em>cimrilik/korkulma</em>, <em>ulusal ordu</em>, <em>karma yönetim</em> (<em>Söylevler</em>)</td><td class="align-left"><em><strong>Asabiyet</strong></em> (3 tür: soy, din, yöneticiye bağlılık/ideoloji; <strong>ırkçı değil işlevsel</strong>), <em>5 Dönem</em></td></tr>
+<tr><td class="align-left"><strong>Başarının Sırrı</strong></td><td class="align-left">Kararlı prens + halka dayanma + <em>"silahlı peygamber"</em></td><td class="align-left"><em><strong>"Toplumsal başarıyı kahramanlar değil, dayanışma getirir."</strong></em></td></tr>
 <tr><td class="align-left"><strong>Eksiklik / Öngörü</strong></td><td class="align-left"><strong>Meşruluk</strong> ve <strong>devletin sürekliliği</strong> eksik (<em>Bodin tamamlar</em>)</td><td class="align-left">~120 yıllık determinist ömür eleştirilir; önlemler yalnız geciktirir</td></tr>
 </tbody>
 </table>
@@ -2437,7 +2912,7 @@ html[data-theme="dark"] .tip-badge {
 <p><strong>Puan Anahtarı (Olmazsa Olmaz Noktalar)</strong></p>
 <ul>
 <li><strong>Dönemin genel anlayışı (Orta Çağ Hristiyan dünyası):</strong> Dinsel kaynaklı kuram ve <strong>Doğaüstü İlahi Hukuk Öğretisi</strong> — <em>"Tüm iktidarlar Tanrı'dan gelir."</em> Tanrı, egemenliği bizzat seçtiği hükümdara verir; itaat bir <strong>ibadet/kulluk</strong> borcudur; hükümdar yalnızca Tanrı'ya karşı sorumludur, <strong>halka hesap vermez</strong>; mutlak ve sınırsız itaat esastır, direnme hakkı yoktur. (Bu anlayışın iktidara sağladığı olağanüstü meşruluk gücü.)</li>
-<li><strong>Aquinolu Thomas'ın katkısı (</strong>Providansiyel İlahi Hukuk Öğretisi<strong>):</strong> <em>"Tüm iktidarlar Tanrı'dan, <strong>halk aracılığıyla</strong> gelir."</em> İktidarın kökeni yine Tanrı'dadır ancak egemeni belirleme işini Tanrı halka bırakmıştır (veraset, seçim, kendi kendini yönetme vb. beşeri usuller).</li>
+<li><strong>Aquinolu Thomas'ın katkısı (<strong>Providansiyel İlahi Hukuk Öğretisi</strong>):</strong> <em>"Tüm iktidarlar Tanrı'dan, <strong>halk aracılığıyla</strong> gelir."</em> İktidarın kökeni yine Tanrı'dadır ancak egemeni belirleme işini Tanrı halka bırakmıştır (veraset, seçim, kendi kendini yönetme vb. beşeri usuller).</li>
 <li><strong>Siyasal ve hukuki sonuçları:</strong> (1) Yöneten artık yalnızca Tanrı'ya değil <strong>halka karşı da sorumludur</strong>; (2) mutlak/sınırsız iktidar reddedilir; (3) hükümdar doğal hukuka/adalete aykırı davranıp zulmederse itaat borcu kalkar ve yönetilenlerin <strong>yumuşak/sınırlı direnme hakkı</strong> doğar.</li>
 <li><strong>Tarihsel önemi ve karşılaştırma:</strong> Orta Çağ koşullarında büyük bir düşünsel kırılma olması; görüşlerinin zamanla Katolik Kilisesi'nin <strong>resmi öğretisi</strong> haline gelmesi; aynı dönemin <strong>İslam düşüncesiyle</strong> paralellik (egemenlik Allah'ındır, ümmet–halife–şeriat–biat ve şeriata aykırılıkta itaat yükümlülüğünün kalkması).</li>
 </ul>
@@ -3918,7 +4393,6 @@ html[data-theme="dark"] .tip-badge {
   <div class="heraldic-bar heraldic-bar--bottom" aria-hidden="true"></div>
 
   <script>
-
 (function () {
   // Tema düğmesi (portal ile ortak localStorage anahtarı)
   var themeBtn = document.getElementById('themeToggle');
@@ -4050,7 +4524,6 @@ html[data-theme="dark"] .tip-badge {
       var anySecVisible = false;
 
       if (qaItems.length > 0) {
-        // Soru tabanlı bölümler: soru kartı bazlı filtrele
         qaItems.forEach(function (item) {
           var hit = secHeadingHit || matches(item.textContent);
           item.classList.toggle('is-hidden', !hit);
@@ -4062,6 +4535,7 @@ html[data-theme="dark"] .tip-badge {
           }
         });
         subsections.forEach(function (sub) {
+          if (sub.classList.contains('qa-item')) return;
           var subHead = sub.querySelector(':scope > h3');
           var subHit = subHead && matches(subHead.textContent);
           var subQas = Array.prototype.slice.call(sub.querySelectorAll('.qa-item'));
@@ -4071,11 +4545,12 @@ html[data-theme="dark"] .tip-badge {
             anySecVisible = true;
           } else {
             var anyChild = subQas.some(function (qi) { return !qi.classList.contains('is-hidden'); });
-            sub.classList.toggle('is-hidden', !anyChild);
+            var ownHit = subQas.length === 0 && matches(sub.textContent);
+            if (ownHit) visibleHits += 1;
+            sub.classList.toggle('is-hidden', !(anyChild || ownHit));
           }
         });
       } else if (subsections.length > 0) {
-        // Alt bölümlü özet/tablo/sözlük alanları
         subsections.forEach(function (sub) {
           var subHead = sub.querySelector(':scope > h3');
           var subHeadHit = secHeadingHit || (subHead && matches(subHead.textContent));
@@ -4153,7 +4628,6 @@ html[data-theme="dark"] .tip-badge {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 })();
-
   </script>
 </body>
 </html>

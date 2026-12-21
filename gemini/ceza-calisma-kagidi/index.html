@@ -4,15 +4,14 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <title>Ceza Hukuku Genel Hükümler — Sınav Çalışma Kağıdı, Gerçek Sınav Çözümleri ve Olası Sorular — AÜHF 1925</title>
-  <meta name="description" content="Ankara Üniversitesi Hukuk Fakültesi (AÜHF 1925) Ceza Hukuku Genel Hükümler sınav çalışma kağıdı, 10 karşılaştırma tablosu, 2019 Ara Sınav ve 2018-2019 Güz Pratik çözümleri, 30 olası soru, kritik TCK/6706 SK madde dizini ve 25 Doğru/Yanlış tuzağı."/>
+  <meta name="description" content="Ankara Üniversitesi Hukuk Fakültesi (AÜHF 1925) Ceza Hukuku Genel Hükümler sınav çalışma kağıdı, 10 karşılaştırma tablosu, 2019 Ara Sınav ve 2018-2019 Güz Pratik çözümleri, 30 olası soru, kritik TCK/6706 SK madde dizini ve 25 Doğru/Yanlış tuzağı; 5 öğrenme tekniği (Feynman özeti, akrostiş, karar ağaçları, aktif hatırlama, 7 günlük aralıklı tekrar)."/>
   <link rel="icon" type="image/png" href="../../assets/auhf_favicon.png"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
   <link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&amp;family=Carlito:wght@400;700&amp;display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="../../assets/portal.css"/>
   <style>
-
-/* Çalışma Kağıdı Düzeni — AÜHF 1925 portal.css değişkenleriyle uyumlu */
+/* Çalışma Notu Düzeni — AÜHF 1925 portal.css değişkenleriyle uyumlu */
 .study-topbar-nav {
   display: inline-flex;
   align-items: center;
@@ -80,14 +79,14 @@
   font-weight: 700;
   line-height: 1.18;
   color: var(--auhf-blue);
-  max-width: 50rem;
+  max-width: 52rem;
 }
 
 .study-hero__meta {
   font-size: 0.96rem;
   line-height: 1.58;
   color: var(--auhf-muted);
-  max-width: 54rem;
+  max-width: 56rem;
 }
 
 .study-hero__meta blockquote {
@@ -170,6 +169,13 @@
   background: var(--auhf-green-soft);
   border-color: var(--auhf-green);
   color: var(--auhf-green-dark);
+}
+
+.action-link--pdf:hover,
+.action-link--pdf:focus-visible {
+  background: var(--auhf-red-soft);
+  border-color: var(--auhf-red);
+  color: var(--auhf-red);
 }
 
 .action-size {
@@ -456,7 +462,8 @@ html[data-theme="dark"] .tool-btn--print:hover {
 
 .study-article h2,
 .study-article h3,
-.study-article h4 {
+.study-article h4,
+.study-article h5 {
   font-family: var(--font-sans);
   color: var(--auhf-blue);
   scroll-margin-top: 5.2rem;
@@ -489,6 +496,13 @@ html[data-theme="dark"] .tool-btn--print:hover {
   margin: 1.35rem 0 0.5rem;
 }
 
+.study-article h5 {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--auhf-blue);
+  margin: 1.1rem 0 0.4rem;
+}
+
 .heading-anchor {
   opacity: 0;
   margin-left: 0.35rem;
@@ -501,6 +515,7 @@ html[data-theme="dark"] .tool-btn--print:hover {
 h2:hover .heading-anchor,
 h3:hover .heading-anchor,
 h4:hover .heading-anchor,
+h5:hover .heading-anchor,
 .heading-anchor:focus-visible {
   opacity: 1;
 }
@@ -557,23 +572,44 @@ h4:hover .heading-anchor,
   padding: 0.08rem 0.32rem;
 }
 
+/* Karar Ağacı Kod Blokları (Açık/Koyu Tema & A4 Baskı Uyumlu) */
+.study-article pre.decision-tree,
 .study-article pre {
   font-family: var(--font-mono);
-  font-size: 0.86rem;
-  line-height: 1.5;
+  font-size: 0.84rem;
+  line-height: 1.48;
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0;
+  tab-size: 4;
+  white-space: pre;
   overflow-x: auto;
-  padding: 0.85rem 1rem;
-  background: var(--auhf-surface);
+  padding: 0.95rem 1.1rem;
+  background: #F4F9FE;
+  color: #162230;
   border: 1px solid var(--auhf-rule);
   border-left: 4px solid var(--auhf-blue);
   border-radius: 6px;
-  margin: 1rem 0;
+  margin: 1.05rem 0 1.25rem;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
 }
 
+html[data-theme="dark"] .study-article pre.decision-tree,
+html[data-theme="dark"] .study-article pre {
+  background: #101A26;
+  color: #DDE8F4;
+  border-color: #2A3F54;
+  border-left-color: var(--auhf-azure);
+  box-shadow: none;
+}
+
+.study-article pre.decision-tree code,
 .study-article pre code {
   background: transparent;
   border: none;
   padding: 0;
+  color: inherit;
+  font-size: inherit;
+  font-family: inherit;
 }
 
 .study-article img {
@@ -581,7 +617,7 @@ h4:hover .heading-anchor,
   height: auto;
 }
 
-/* Soru Kartı */
+/* Pratik / Olay Kartı */
 .qa-item {
   margin: 1.2rem 0 1.5rem;
   padding: 0.25rem 1.05rem 0.8rem;
@@ -591,6 +627,7 @@ h4:hover .heading-anchor,
   background: var(--auhf-paper);
 }
 
+.qa-item > h3,
 .qa-item > h4 {
   margin-top: 0.85rem;
 }
@@ -729,7 +766,7 @@ details.answer-box[open] > summary .answer-chevron {
   margin-bottom: 0.5rem;
 }
 
-/* İpucu Kutusu */
+/* İpucu / Feynman / Akrostiş Kutusu */
 .tip-box {
   margin: 1rem 0 1.25rem;
   padding: 0.78rem 1rem 0.65rem;
@@ -759,6 +796,7 @@ details.answer-box[open] > summary .answer-chevron {
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
+  flex-shrink: 0;
 }
 
 html[data-theme="dark"] .tip-badge {
@@ -1037,6 +1075,13 @@ html[data-theme="dark"] .tip-badge {
     page-break-after: avoid !important;
   }
 
+  .study-article h5 {
+    font-size: 9.2pt !important;
+    margin: 6pt 0 2.5pt !important;
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+  }
+
   p,
   li {
     orphans: 3;
@@ -1061,6 +1106,26 @@ html[data-theme="dark"] .tip-badge {
   .study-article tr {
     break-inside: avoid !important;
     page-break-inside: avoid !important;
+  }
+
+  .study-article pre.decision-tree,
+  .study-article pre {
+    background: #F4F9FE !important;
+    color: #111111 !important;
+    border: 1px solid #B8D0E8 !important;
+    border-left: 3pt solid #004482 !important;
+    border-radius: 0 !important;
+    padding: 5pt 7pt !important;
+    margin: 6pt 0 8pt !important;
+    font-size: 7.4pt !important;
+    line-height: 1.32 !important;
+    white-space: pre-wrap !important;
+    word-break: break-word !important;
+    overflow: visible !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   .qa-item {
@@ -1121,7 +1186,6 @@ html[data-theme="dark"] .tip-badge {
     font-size: 8pt !important;
   }
 }
-
   </style>
   <script>
     (function () {
@@ -1165,11 +1229,7 @@ html[data-theme="dark"] .tip-badge {
           <h1 class="study-hero__title">Ceza Hukuku Genel Hükümler — Sınav Çalışma Kağıdı, Gerçek Sınav Çözümleri ve Olası Sorular</h1>
           <div class="study-hero__meta">
 <blockquote>
-<p><strong>Ders:</strong> Ankara Üniversitesi Hukuk Fakültesi (AÜHF 1925) — Ceza Hukuku Genel Hükümler (2/B, 1. ve 2. Dönem — Prof. Dr. Muharrem Özen &amp; Ar. Gör. Eylem Baş, 2018–2019)<br/>
-<strong>Kapsam:</strong> 25 Bölüm Ders Notu (Toplam 515 Sayfa: 1. Dönem 1.–13. Hafta + 2. Dönem 1.–14. Hafta), 2019 Ara Sınavı (6 Gerçek Soru), 2018–2019 Güz Pratik Çalışması (6 Geçmiş Yıl Sınav Sorusu) ve 30 Olası Sınav Sorusu (<em>haksız tahrik hariç</em>)<br/>
-<strong>İçerik:</strong> Sınav DNA'sı &amp; Puan Stratejisi • 1. ve 2. Dönem Yoğunlaştırılmış Ders Özeti • 10 Büyük Karşılaştırma Tablosu • 42 Gerekçeli Cevap Kutusu (12 Gerçek + 8 D1 Olası + 22 D2 Olası) • Kritik TCK/6706 SK Maddeleri Dizini • 25 Doğru/Yanlış Sınav Tuzağı<br/>
-<strong>Biçimler:</strong> Web / Yazdırılabilir A4 HTML • Tek Kaynak Markdown • EPUB3<br/>
-<strong>Sorumluluk Notu:</strong> Ham ders notlarındaki OCR, yazım ve konuşma dili sürçmeleri temizlenmiş; ders içi düzeltmeler ve İtalyan / Teknik Ceza Hukuku Okulu (Prof. Dr. Zeki Hafızoğulları &amp; Prof. Dr. Muharrem Özen) sistematiği doğru haliyle yansıtılmıştır. Asıl kaynak <a href="../../ceza/index.html">Tam Ders Notları</a> arşividir.</p>
+<p><strong>Ders:</strong> Ankara Üniversitesi Hukuk Fakültesi (AÜHF 1925) — Ceza Hukuku Genel Hükümler (2/B, 1. ve 2. Dönem — Prof. Dr. Muharrem Özen &amp; Ar. Gör. Eylem Baş, 2018–2019)<br/><strong>Kapsam:</strong> 25 Bölüm Ders Notu (Toplam 515 Sayfa: 1. Dönem 1.–13. Hafta + 2. Dönem 1.–14. Hafta), 2019 Ara Sınavı (6 Gerçek Soru), 2018–2019 Güz Pratik Çalışması (6 Geçmiş Yıl Sınav Sorusu) ve 30 Olası Sınav Sorusu (<em>haksız tahrik hariç</em>)<br/><strong>İçerik:</strong> Sınav DNA'sı &amp; Puan Stratejisi • 5 Öğrenme Tekniği (Feynman 30 sn Özeti, Akrostiş/Hafıza Kodları, Karar Ağaçları, Aktif Hatırlama, 7 Günlük Aralıklı Tekrar) • 1. ve 2. Dönem Yoğunlaştırılmış Ders Özeti • 10 Büyük Karşılaştırma Tablosu • 42 Gerekçeli Cevap Kutusu (12 Gerçek + 8 D1 Olası + 22 D2 Olası) • Kritik TCK/6706 SK Maddeleri Dizini • 25 Doğru/Yanlış Sınav Tuzağı<br/><strong>Biçimler:</strong> Web / Yazdırılabilir A4 HTML • Tek Kaynak Markdown • EPUB3<br/><strong>Sorumluluk Notu:</strong> Ham ders notlarındaki OCR, yazım ve konuşma dili sürçmeleri temizlenmiş; ders içi düzeltmeler ve İtalyan / Teknik Ceza Hukuku Okulu (Prof. Dr. Zeki Hafızoğulları &amp; Prof. Dr. Muharrem Özen) sistematiği doğru haliyle yansıtılmıştır. Asıl kaynak <a href="../../ceza/index.html">Tam Ders Notları</a> arşividir.</p>
 </blockquote>
 <hr/>
           </div>
@@ -1178,14 +1238,15 @@ html[data-theme="dark"] .tip-badge {
       <div class="study-stats" role="status">
         <span class="study-chip">6 Ana Kısım</span>
         <span class="study-chip study-chip--green">42 Gerekçeli Cevap Kutusu</span>
-        <span class="study-chip">25 Tablo</span>
+        <span class="study-chip">9 Karar Ağacı</span>
+        <span class="study-chip">27 Tablo</span>
         <span class="study-chip">Güncelleme: 21 Aralık 2026</span>
       </div>
       <div class="hero__actions">
         <a class="action-link" href="../index.html">← Gemini Portalı</a>
         <a class="action-link" href="../../ceza/index.html">Tam Ders Notları</a>
-        <a class="action-link" href="../downloads/ceza-hukuku-genel-hukumler-calisma-kagidi.md" download="">Markdown İndir <span class="action-size">(350 KB)</span></a>
-        <a class="action-link action-link--epub" href="../downloads/ceza-hukuku-genel-hukumler-calisma-kagidi.epub" download="">EPUB3 İndir <span class="action-size">(290 KB)</span></a>
+        <a class="action-link" href="../downloads/ceza-hukuku-genel-hukumler-calisma-kagidi.md" download="">Markdown İndir <span class="action-size">(390 KB)</span></a>
+        <a class="action-link action-link--epub" href="../downloads/ceza-hukuku-genel-hukumler-calisma-kagidi.epub" download="">EPUB3 İndir <span class="action-size">(314 KB)</span></a>
       </div>
     </div>
   </section>
@@ -1193,7 +1254,7 @@ html[data-theme="dark"] .tip-badge {
   <div class="study-toolbar" role="region" aria-label="Arama ve görüntüleme araçları">
     <div class="container study-toolbar__inner">
       <div class="search-wrap">
-        <input type="search" id="searchInput" class="search-input" placeholder="Başlık, TCK maddesi, kurum, kavram veya soru ara..." aria-label="Çalışma kağıdında ara"/>
+        <input type="search" id="searchInput" class="search-input" placeholder="Başlık, TCK/6706 SK maddesi, kavram, sınav veya soru ara..." aria-label="Çalışma kağıdında ara"/>
         <span class="search-count" id="searchCount" aria-live="polite"></span>
         <button type="button" class="search-clear" id="searchClear" aria-label="Aramayı temizle">×</button>
       </div>
@@ -1218,11 +1279,19 @@ html[data-theme="dark"] .tip-badge {
 <ul class="toc-sublist">
 <li><a class="toc-link toc-link--sub" data-toc-target="final-ve-butunleme-sinavinin-yapisi" href="#final-ve-butunleme-sinavinin-yapisi">Final ve Bütünleme Sınavının Yapısı</a></li>
 <li><a class="toc-link toc-link--sub" data-toc-target="b-2019-ara-sinavinin-diger-3-sorusu-ve-donem-ici-favori-soru-kaliplari" href="#b-2019-ara-sinavinin-diger-3-sorusu-ve-donem-ici-favori-soru-kaliplari">2019 Ara Sınavının Diğer 3 Sorusu ve Dönem İçi Favori Soru Kalıpları</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="ogrenme-teknikleri-rehberi-ve-7-gunluk-aralikli-tekrar-cizelgesi" href="#ogrenme-teknikleri-rehberi-ve-7-gunluk-aralikli-tekrar-cizelgesi">Öğrenme Teknikleri Rehberi ve 7 Günlük Aralıklı Tekrar Çizelgesi</a></li>
 </ul></li>
 <li class="toc-item"><a class="toc-link toc-link--main" data-toc-target="ders-ozeti" href="#ders-ozeti">2. 1. ve 2. Dönem Yoğunlaştırılmış Ders Özeti (515 Sayfa)</a>
 <ul class="toc-sublist">
-<li><a class="toc-link toc-link--sub" data-toc-target="b-1-donem-1-13-hafta-temel-ilkeler-uygulama-alani-ceza-normu-ve-sucun-maddi-unsuru" href="#b-1-donem-1-13-hafta-temel-ilkeler-uygulama-alani-ceza-normu-ve-sucun-maddi-unsuru">1. Dönem (1.–13. Hafta): Temel İlkeler, Uygulama Alanı, Ceza Normu ve Suçun Maddi Unsuru</a></li>
-<li><a class="toc-link toc-link--sub" data-toc-target="b-2-donem-2-14-hafta-hukuka-aykirilik-kusurluluk-yaptirimlar-ve-sucun-ozel-gorunus-bicimleri" href="#b-2-donem-2-14-hafta-hukuka-aykirilik-kusurluluk-yaptirimlar-ve-sucun-ozel-gorunus-bicimleri">2. Dönem (2.–14. Hafta): Hukuka Aykırılık, Kusurluluk, Yaptırımlar ve Suçun Özel Görünüş Biçimleri</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="modul-1-1-donem-hafta-1-3-ceza-hukukunun-ozellikleri-kaynaklar-ve-kanunilik-ilkesi" href="#modul-1-1-donem-hafta-1-3-ceza-hukukunun-ozellikleri-kaynaklar-ve-kanunilik-ilkesi">Modül 1 (1. Dönem, Hafta 1–3): Ceza Hukukunun Özellikleri, Kaynaklar ve Kanunilik İlkesi</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="modul-2-1-donem-hafta-4-6-zaman-yer-ve-kisi-bakimindan-uygulama-tck-m-5-7-14" href="#modul-2-1-donem-hafta-4-6-zaman-yer-ve-kisi-bakimindan-uygulama-tck-m-5-7-14">Modül 2 (1. Dönem, Hafta 4–6): Zaman, Yer ve Kişi Bakımından Uygulama (TCK m. 5, 7–14)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="modul-3-1-donem-hafta-7-8-ceza-hukuku-okullari-uluslararasi-bagisikliklar-ve-geri-verme-6706-sk" href="#modul-3-1-donem-hafta-7-8-ceza-hukuku-okullari-uluslararasi-bagisikliklar-ve-geri-verme-6706-sk">Modül 3 (1. Dönem, Hafta 7–8): Ceza Hukuku Okulları, Uluslararası Bağışıklıklar ve Geri Verme (6706 SK)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="modul-4-1-donem-hafta-9-13-ceza-normu-yorum-kiyas-ve-sucun-maddi-unsuru" href="#modul-4-1-donem-hafta-9-13-ceza-normu-yorum-kiyas-ve-sucun-maddi-unsuru">Modül 4 (1. Dönem, Hafta 9–13): Ceza Normu, Yorum–Kıyas ve Suçun Maddi Unsuru</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="modul-5-2-donem-konu-1-3-sucun-kurucu-unsurlari-hukuka-aykirilik-fail-ve-isnat-yetenegi" href="#modul-5-2-donem-konu-1-3-sucun-kurucu-unsurlari-hukuka-aykirilik-fail-ve-isnat-yetenegi">Modül 5 (2. Dönem, Konu 1–3): Suçun Kurucu Unsurları, Hukuka Aykırılık, Fail ve İsnat Yeteneği</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="modul-6-2-donem-konu-4-5-cezalandirma-iliskisini-sona-erdiren-nedenler-ve-hukuka-uygunluk-nedenleri" href="#modul-6-2-donem-konu-4-5-cezalandirma-iliskisini-sona-erdiren-nedenler-ve-hukuka-uygunluk-nedenleri">Modül 6 (2. Dönem, Konu 4–5): Cezalandırma İlişkisini Sona Erdiren Nedenler ve Hukuka Uygunluk Nedenleri</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="modul-7-2-donem-konu-6-7-suclarin-ictimai-ceza-yaptirimlari-ve-bireysellestirme-tck-m-42-63" href="#modul-7-2-donem-konu-6-7-suclarin-ictimai-ceza-yaptirimlari-ve-bireysellestirme-tck-m-42-63">Modül 7 (2. Dönem, Konu 6–7): Suçların İçtimaı, Ceza Yaptırımları ve Bireyselleştirme (TCK m. 42–63)</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="modul-8-2-donem-konu-8-9-kusurluluk-kast-taksir-m-23-hata-ve-sapma" href="#modul-8-2-donem-konu-8-9-kusurluluk-kast-taksir-m-23-hata-ve-sapma">Modül 8 (2. Dönem, Konu 8–9): Kusurluluk (Kast–Taksir–m. 23), Hata ve Sapma</a></li>
+<li><a class="toc-link toc-link--sub" data-toc-target="modul-9-2-donem-konu-10-sucun-ozel-gorunus-bicimleri-tesebbus-gonullu-vazgecme-ve-istirak" href="#modul-9-2-donem-konu-10-sucun-ozel-gorunus-bicimleri-tesebbus-gonullu-vazgecme-ve-istirak">Modül 9 (2. Dönem, Konu 10): Suçun Özel Görünüş Biçimleri — Teşebbüs, Gönüllü Vazgeçme ve İştirak</a></li>
 </ul></li>
 <li class="toc-item"><a class="toc-link toc-link--main" data-toc-target="karsilastirma-tablolari" href="#karsilastirma-tablolari">3. Sınavlık 10 Büyük Karşılaştırma Tablosu</a>
 <ul class="toc-sublist">
@@ -1255,16 +1324,15 @@ html[data-theme="dark"] .tip-badge {
       </ul>
       <div class="toc-quick-links">
         <a href="../index.html">← Gemini Portalı</a>
-        <a href="../../ceza/index.html">Tam Ders Notları (ceza/)</a>
+        <a href="../../ceza/index.html">Tam Ders Notları</a>
         <a href="../downloads/ceza-hukuku-genel-hukumler-calisma-kagidi.md" download="">Markdown İndir</a>
         <a href="../downloads/ceza-hukuku-genel-hukumler-calisma-kagidi.epub" download="">EPUB3 İndir</a>
       </div>
     </aside>
 
     <main class="study-article" id="studyContent">
-      <div class="search-empty" id="searchEmpty">
-        Aramanızla eşleşen bölüm veya soru bulunamadı. Farklı bir anahtar kelime deneyin.
-      </div>
+      <div class="search-empty" id="searchEmpty">Aramanızla eşleşen başlık, soru veya tablo satırı bulunamadı.</div>
+
 <section class="study-section" data-section-id="sinav-stratejisi">
 <h2 id="sinav-stratejisi">1. Muharrem Özen &amp; Eylem Baş Sınav DNA'sı ve Puan Stratejisi <a class="heading-anchor no-print" href="#sinav-stratejisi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h2>
 <p>Ankara Üniversitesi Hukuk Fakültesi (AÜHF) 2/B şubesi 2018–2019 <em>Ceza Hukuku Genel Hükümler</em> dersinde dersler Prof. Dr. Muharrem Özen ve Ar. Gör. Eylem Baş tarafından yürütülmüş; anlatımda temel başvuru kaynağı olarak <strong>Prof. Dr. Zeki Hafızoğulları – Prof. Dr. Muharrem Özen</strong>, <em>Türk Ceza Hukuku Genel Hükümler</em> esas alınmış, yardımcı kaynak olarak <em>Emin Artuk – Ahmet Gökcen, Ceza Hukuku Genel Hükümler</em> önerilmiştir (Not s. 1).</p>
@@ -1288,7 +1356,7 @@ html[data-theme="dark"] .tip-badge {
 </ul>
 <div class="tip-box">
 <p class="tip-title"><span class="tip-badge">İpucu</span><span>2019 Ara Sınavı Analizi: Eylem Hoca'nın Tespit Ettiği En Yaygın 3 Hata</span></p>
-<ol start="2">
+<ol>
 <li>dönem 1. haftada Ar. Gör. Eylem Baş'ın çözdüğü <strong>2019 Ara Sınavında</strong> (6 soru, 100 puan — Not s. 190–197) öğrencilerin en sık puan kaybettiği tuzaklar şunlardır:</li>
 <li><strong>“Lehte kıyas” yanılgısı (Soru 1 — TCK m. 7/2, 20 puan):</strong> 25.01.2005'te işlenen çocuk düşürme suçunda yargılama 25.01.2006'da başlamıştır (765 SK m. 469: 1–4 yıl hapis vs. 5237 SK m. 100: 1 yıla kadar hapis <em>veya</em> adli para cezası). Kâğıtların büyük çoğunluğunda <strong>“lehte kıyas”</strong> yazılmıştır. Oysa <em>kıyas</em>, kanunda düzenlenmiş A durumuna benzeyen ancak <strong>kanunda düzenlenmemiş B durumunu</strong> çözümler. Burada her iki kanun da aynı suçu düzenlediğinden kıyas yok, <strong>TCK m. 7/2 lehe kanunun geriye yürümesi</strong> ve <strong>5252 SK m. 9</strong> bütün olarak karşılaştırma vardır. (Ayrıca TCK m. 49/1 gereği alt sınır 1 ay; üst sınır 1 yıla düşmüş ve “veya” ile adli para cezası eklenmiştir.)</li>
 <li><strong>TCK m. 11/12 yerine 6706 SK m. 22 (Soru 2 — Geri verme, 20 puan):</strong> Türk vatandaşı (A), Ankara'da Türk vatandaşları (B) ve (C)'yi öldürüp Ukrayna'ya kaçmıştır. Pek çok öğrenci <strong>TCK m. 11 veya m. 12</strong> yazarak puan kaybetmiştir: <em>m. 12</em> zaten “yabancı tarafından işlenen suç”tur; <em>m. 11</em> ise “vatandaşın <strong>yabancı ülkede</strong> işlediği suç”tur. Suç Türkiye'de işlendiği için TCK m. 8 uygulanır; fail yurt dışına kaçtığından işletilecek kurum <strong>suçluların geri verilmesi</strong> ve dayanağı <strong>6706 sayılı Cezai Konularda Uluslararası Adli İşbirliği Kanunu m. 22</strong> (Türkiye'nin dışarıdan iade talebi: soruşturma/kovuşturmada üst sınır ≥1 yıl, mahkûmiyette ≥4 ay; adli mercilerce talep, Adalet Bakanı kararı) ile <em>Suçluların Geri Verilmesine Dair Avrupa Sözleşmesi</em>'dir.</li>
@@ -1304,16 +1372,80 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>Ara Sınav Soru 5 (10 puan — TCK m. 109):</strong> <em>“Kişiyi hürriyetinden yoksun kılma”</em> suçunun harekete göre tasnifi. <em>Cevap ekseni:</em> <strong>Kesintisiz (mütemadi) suç</strong> (iki şart + birden çok evlilik karşılaştırması) ve <strong>serbest hareketli suç</strong> (Not s. 195).</li>
 <li><strong>Hoca tarafından ayrıca “sınavda çıkabilir” diye işaretlenen 1. dönem başlıkları:</strong> <em>Örf ve âdetin kaynaklık değeri</em> (Not s. 15, 38), <em>5 Haziran 2005 tarihli öldürme / olmayan sonraki kanunu uygulama tuzağı</em> (Not s. 33–34), <em>Teknik Okulun Klasik ve Pozitivist Okullara eleştirileri</em> (Not s. 75), <em>siyasi suç tanımı ve</em> <strong>Belçika şartı</strong> (Not s. 94–96), <em>suçun kurucu vs. tali unsurları</em> (Not s. 172–173), <em>serbest/bağlı/seçimlik hareketli suçlar</em> (Not s. 181, 188) ve <em>ihmal suretiyle icrada m. 83/2-b</em> (Not s. 151–159).</li>
 </ul>
+</div>
+<div class="study-subsection" data-sub-id="ogrenme-teknikleri-rehberi-ve-7-gunluk-aralikli-tekrar-cizelgesi">
+<h3 id="ogrenme-teknikleri-rehberi-ve-7-gunluk-aralikli-tekrar-cizelgesi">Öğrenme Teknikleri Rehberi ve 7 Günlük Aralıklı Tekrar Çizelgesi <a class="heading-anchor no-print" href="#ogrenme-teknikleri-rehberi-ve-7-gunluk-aralikli-tekrar-cizelgesi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<p>Bu çalışma kağıdı, finalin <strong>%20 1. Dönem / %80 2. Dönem</strong> ağırlığını ve tek pratikte en fazla 1–2 odaklı kurum sorulması yapısını dikkate alarak 9 tematik modüle ayrılmıştır (<em>haksız tahrik sınav dışıdır</em>). Her modülün başındaki ve sonundaki öğrenme araçlarını aşağıdaki yöntemle kullanın:</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th class="align-left">Teknik</th><th class="align-left">Nasıl Kullanılır?</th><th class="align-left">Ceza Genel'de (%20 D1 / %80 D2) Neden İşe Yarar?</th></tr>
+</thead>
+<tbody>
+<tr><td class="align-left"><strong>1. Feynman Özeti (30 sn)</strong></td><td class="align-left">Her modülün başındaki ipucu kutusunu kapatıp konuyu hukuk bilmeyen birine 3–4 cümlede anlatın.</td><td class="align-left">İtalyan/Teknik ekolün kritik ayrımlarını (<em>beşeri nedensellik</em>, <em>isnat yeteneğinin fail niteliği olması</em>, <em>TCK m. 25/2 zorunluluk hali</em>) ezberden çıkarıp sezgiye oturtur.</td></tr>
+<tr><td class="align-left"><strong>2. Akrostiş / Hafıza Kodları</strong></td><td class="align-left">Çok şartlı kurumları her modülün ikinci ipucu kutusundaki kısa harf kodlarıyla zihinde çağırın.</td><td class="align-left">Klasik sınavda 6706 SK şartları, meşru savunma–zorunluluk farkları, zincirleme suç istisnaları veya teşebbüs unsurlarından tekini bile atlamayı önler.</td></tr>
+<tr><td class="align-left"><strong>3. Karar Ağaçları</strong></td><td class="align-left">Olay okurken karar ağacı kutularındaki dalları yukarıdan aşağıya sırayla izleyin.</td><td class="align-left"><em>TCK m. 11–12 vs. 6706 SK m. 22</em>, <em>gerçek vs. fikri içtima</em>, <em>hata vs. sapma</em> ve <em>teşebbüs vs. gönüllü vazgeçme</em> teşhisini hızlandırır.</td></tr>
+<tr><td class="align-left"><strong>4. Aktif Hatırlama</strong></td><td class="align-left">Modül sonundaki 4 soruyu nota bakmadan yanıtlayıp kısa kontrol anahtarıyla karşılaştırın.</td><td class="align-left">2019 Ara Sınavındaki <em>“lehte kıyas”</em> ve <em>genişletici yorum–genişletici norm</em> karışıklığı gibi klasik puan tuzaklarını önceden kırar.</td></tr>
+<tr><td class="align-left"><strong>5. Aralıklı Tekrar</strong></td><td class="align-left">Aşağıdaki 7 günlük çizelgeyle %20 D1 / %80 D2 dengesini koruyarak modül, tablo ve açılır cevap kutusu pratiklerini tekrar edin.</td><td class="align-left">515 sayfalık birikimi son gece ezberinden çıkarır; madde atıflarını ve ekol kırmızı çizgilerini kalıcı hafızaya taşır.</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="b-7-gunluk-aralikli-tekrar-cizelgesi">7 Günlük Aralıklı Tekrar Çizelgesi <a class="heading-anchor no-print" href="#b-7-gunluk-aralikli-tekrar-cizelgesi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th class="align-left">Gün</th><th class="align-left">Ana Odak</th><th class="align-left">Aktif Görev</th><th class="align-left">Süre</th></tr>
+</thead>
+<tbody>
+<tr><td class="align-left"><strong>1. Gün</strong></td><td class="align-left">Modül 1–2 (1. Dönem H1–6) + Tablo 1–2</td><td class="align-left">Kanunilik, kaynaklar ve <em>TCK m. 5, 7–14</em> karar ağacını kapatıp çiz; <em>5 Haziran 2005</em> tuzağını ve <em>5252 SK m. 9</em> bütün karşılaştırmasını kendi cümlelerinle anlat.</td><td class="align-left">90 dk</td></tr>
+<tr><td class="align-left"><strong>2. Gün</strong></td><td class="align-left">Modül 3–4 (1. Dönem H7–13) + Tablo 3 + 8 D1 Olası Soru</td><td class="align-left">İlk günü 10 dk hızlı tekrar et; <em>okullar</em>, <em>6706 SK m. 10–11–22</em>, <em>Belçika şartı</em>, <em>açık vs. eksik norm</em>, <em>yorum–kıyas</em> ve <em>beşeri nedensellik</em> çalış; <strong>8 D1 Olası Soruyu</strong> çöz.</td><td class="align-left">90 dk</td></tr>
+<tr><td class="align-left"><strong>3. Gün</strong></td><td class="align-left">Modül 5–6 (2. Dönem K1–5) + Tablo 4–5</td><td class="align-left">3 kurucu unsuru ve <em>isnat yeteneği</em> uyarısını yaz; dava/ceza zamanaşımı farkı ile <em>TCK m. 24–27</em> ve <em>m. 25/2 hukuka uygunluk nedeni</em> karar ağacını doğrula.</td><td class="align-left">100 dk</td></tr>
+<tr><td class="align-left"><strong>4. Gün</strong></td><td class="align-left">Modül 7 (2. Dönem K6–7) + Tablo 6–7 + 7 D2 Olası Soru</td><td class="align-left">İçtima altın kuralını (neticeli/neticesiz) ezberden yaz; <em>bileşik–zincirleme–fikri içtima</em>, <em>TCK m. 50–51–58–61</em> ve <em>HAGB</em> ayrımını çalış; ilk <strong>7 D2 Olası Soruyu</strong> çöz.</td><td class="align-left">100 dk</td></tr>
+<tr><td class="align-left"><strong>5. Gün</strong></td><td class="align-left">Modül 8 (2. Dönem K8–9) + Tablo 8–9 + 8 D2 Olası Soru</td><td class="align-left">Kast–olası kast–bilinçli taksir–basit taksir basamaklarını, <em>m. 87/4</em> açığını, <em>m. 30</em> hata türlerini ve çift neticeli <em>sapma</em> 4 ihtimalini çiz; sonraki <strong>8 D2 Olası Soruyu</strong> çöz.</td><td class="align-left">100 dk</td></tr>
+<tr><td class="align-left"><strong>6. Gün</strong></td><td class="align-left">Modül 9 (2. Dönem K10) + Tablo 10 + 7 D2 Olası Soru</td><td class="align-left">Teşebbüs, işlenemez/sözde suç, gönüllü vazgeçme ve <em>iştirak bağlılık kuralı (m. 40–41)</em> ağacını kapatıp çiz; kalan <strong>7 D2 Olası Soruyu</strong> çöz (toplam <strong>30 Olası Soru</strong> tamam).</td><td class="align-left">100 dk</td></tr>
+<tr><td class="align-left"><strong>7. Gün</strong></td><td class="align-left">Tam Prova: 12 Gerçek Soru + 25 D/Y + TCK/6706 SK Dizini</td><td class="align-left"><strong>12 Gerçek Sınav Sorusunu</strong> açılır cevap kutusuna bakmadan süre tutarak yaz; <strong>25 Doğru/Yanlış</strong> tuzağını çöz; eksik madde ve kırmızı çizgileri <strong>TCK/6706 SK Dizini</strong> üzerinden kapat.</td><td class="align-left">110–120 dk</td></tr>
+</tbody>
+</table>
+</div>
 <hr/>
 </div>
 <nav class="chapter-pager no-print" aria-label="Bölüm geçişleri">
 <a class="pager-link pager-link--next" href="#ders-ozeti"><span class="pager-label">Sonraki Bölüm →</span><span class="pager-title">2. 1. ve 2. Dönem Yoğunlaştırılmış Ders Özeti (515 Sayfa)</span></a>
 </nav>
 </section>
+
 <section class="study-section" data-section-id="ders-ozeti">
 <h2 id="ders-ozeti">2. 1. ve 2. Dönem Yoğunlaştırılmış Ders Özeti (515 Sayfa) <a class="heading-anchor no-print" href="#ders-ozeti" aria-label="Bu başlığa doğrudan bağlantı">#</a></h2>
-<div class="study-subsection" data-sub-id="b-1-donem-1-13-hafta-temel-ilkeler-uygulama-alani-ceza-normu-ve-sucun-maddi-unsuru">
-<h3 id="b-1-donem-1-13-hafta-temel-ilkeler-uygulama-alani-ceza-normu-ve-sucun-maddi-unsuru">1. Dönem (1.–13. Hafta): Temel İlkeler, Uygulama Alanı, Ceza Normu ve Suçun Maddi Unsuru <a class="heading-anchor no-print" href="#b-1-donem-1-13-hafta-temel-ilkeler-uygulama-alani-ceza-normu-ve-sucun-maddi-unsuru" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="study-subsection" data-sub-id="modul-1-1-donem-hafta-1-3-ceza-hukukunun-ozellikleri-kaynaklar-ve-kanunilik-ilkesi">
+<h3 id="modul-1-1-donem-hafta-1-3-ceza-hukukunun-ozellikleri-kaynaklar-ve-kanunilik-ilkesi">Modül 1 (1. Dönem, Hafta 1–3): Ceza Hukukunun Özellikleri, Kaynaklar ve Kanunilik İlkesi <a class="heading-anchor no-print" href="#modul-1-1-donem-hafta-1-3-ceza-hukukunun-ozellikleri-kaynaklar-ve-kanunilik-ilkesi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Ceza hukuku, devletin toplumun hem güvenliği hem gelişmesi için emir ve yasaklarla kurduğu bir değerler sistemidir. Temel güvencesi <em>“kanunsuz suç ve ceza olmaz”</em> ilkesidir: Türkiye <strong>biçimsel kanuniliği</strong> benimsediğinden yalnızca yürürlükteki kanun suç ve ceza yaratabilir; yürütme düzenleyici işlemle, hâkim ise aleyhe kıyasla bu alanı genişletemez. Bu yüzden suç yaratmayan veya sorumluluğu azaltan normlarda <strong>lehe kıyas</strong> mümkündür; ayrıca kabahatlerde yaptırım kanunda kalmak şartıyla çerçeve içi ayrıntıyı idare doldurabilir.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>Kanuniliğin 3 Yansıması — <code>A-Y-B</code>:</strong> Kanunda <strong>A</strong>çıkça suç sayılma · <strong>Y</strong>alnız o suç için öngörülen yaptırım · <strong>B</strong>elirlilik (sarih olma).</li>
+<li><strong>3 Doğrudan (Asli) Kaynak — <code>A-U-K</code>:</strong> <strong>A</strong>nayasa · <strong>U</strong>luslararası sözleşmeler (temel haklara ilişkin, AY m. 90/5) · <strong>K</strong>anunlar (+ tek bağlayıcı içtihat istisnası: Yargıtay İBK, Yargıtay K. m. 45/5).</li>
+<li><strong>6 Dolaylı Kaynak — <code>Ö-İ-U-M-D-Y</code>:</strong> <strong>Ö</strong>rf-âdet · <strong>İ</strong>dari düzenleyici işlemler · <strong>U</strong>luslararası teamül · <strong>M</strong>ahkeme içtihatları (İBK hariç) · <strong>D</strong>oktrin · <strong>Y</strong>abancı ülke hukuku.</li>
+<li><strong>Açık Norm İstisnaları — <code>K-195</code>:</strong> <strong>K</strong>abahatler K. m. 4 (yaptırım kanunda, içerik idarede) · TCK m. <strong>195</strong> (bulaşıcı hastalık tedbirleri).</li>
+</ul>
+</div>
+<h4 id="karar-agaci">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>BİR KURAL SUÇ, CEZA VEYA SORUMLULUK ALANINA MÜDAHALE EDİYOR
+│
+├─► 1. Suç veya ceza YARATAN bir kural mı?
+│     ├─ İdare / yönetmelik / KHK mı koymuş?
+│     │    ├─ Çerçevesi kanunda çizili kabahat mi? → 5326 SK m. 4 (UYGUN)
+│     │    ├─ TCK m. 195 karantina tedbiri mi? → İSTİSNAİ AÇIK NORM (UYGUN)
+│     │    └─ Diğer hâller → TCK m. 2/2 GEREĞİ YASAK
+│     ├─ Örf-âdet veya içtihat (İBK dışı) mı?
+│     │    └─ Suç/ceza yaratamaz; yalnız kanun atıf yapmışsa dolaylı etki
+│     └─ Kanun veya AY m. 90/5 kapsamındaki sözleşme mi? → DOĞRUDAN KAYNAK
+│
+└─► 2. Hâkim bir boşluğu KIYASLA mı dolduruyor?
+      ├─ Suç/ceza yaratıyor veya artırıyor mu? → ALEYHE KIYAS YASAK (TCK m. 2/3)
+      └─ Sorumluluğu kaldırıyor/azaltıyor mu? → LEHE KIYAS MÜMKÜN</code></pre>
 <h4 id="hafta-1-2-not-s-1-8-ceza-hukukunun-ozellikleri-kaynaklar-ve-kanunilik-ilkesi">Hafta 1–2 (Not s. 1–8): Ceza Hukukunun Özellikleri, Kaynaklar ve Kanunilik İlkesi <a class="heading-anchor no-print" href="#hafta-1-2-not-s-1-8-ceza-hukukunun-ozellikleri-kaynaklar-ve-kanunilik-ilkesi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <ul>
 <li><strong>Karakteristik özellikler (Not s. 1–4):</strong> Ceza hukuku yalnızca toplumun varlığı ve güvenliğini sağlamaz (<em>“jandarma devleti”</em> eleştirisi); toplumun ilerlemesi ve gelişmesi için de kural koyar. Emir, yasak ve buyruklardan oluşan bir <strong>değerler sistemidir</strong> (tespitten çok değerlendirmedir; ör. zina ceza hukukunda suç değilken Medeni Kanunda boşanma sebebidir). Temel üst norm <strong>Anayasa m. 1–3, m. 5, m. 10, m. 15, m. 17, m. 38</strong> ile 1954'ten beri iç hukukun parçası olan <strong>AİHS</strong> ve AİHM içtihatlarıdır (AYM, 1961 <em>“insan haklarına dayalı”</em> ile 1982 <em>“insan haklarına saygılı”</em> arasında fark görmemiştir).</li>
@@ -1349,6 +1481,54 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>Yargısal denetim (Not s. 20):</strong> Soyut ve somut norm denetimi. Somut norm denetiminde mahkeme AYM'ye gider; <strong>5 ay içinde</strong> karar gelmezse hâkim 1961 Anayasasındaki gibi normu uygulamakla geri duramaz, yürürlükteki normu uygulamak zorundadır. AYM iptal kararlarının geriye yürüme ve kaynaklık değeri tartışmalıdır.</li>
 <li><strong>Sınırlar ve teselsül (Not s. 21):</strong> Ceza normları <strong>zaman</strong>, <strong>yer</strong> ve <strong>kişi</strong> bakımından sınırlıdır. Normların açık veya zımni ilga ile birbirini izlemesine <strong>kanunların teselsülü</strong> denir.</li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>Geçerli fakat etkin olmayan bir ceza normuna örnek verin; dogmatik ceza hukuku hangisiyle ilgilenir?</li>
+<li>Biçimsel kanunilik ile öze ilişkin kanunilik arasındaki temel özgürlük farkı nedir; AY m. 38 ve TCK m. 2 hangisini benimser?</li>
+<li>Yargı kararları Kıta Avrupası sisteminde neden dolaylı kaynaktır ve bunun tek bağlayıcı istisnası hangisidir?</li>
+<li>Örf ve âdet doğrudan suç veya ceza yaratabilir mi? Hangi örneklerde dolaylı kaynak olarak devreye girer?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) I. Dünya Savaşı düğün masrafı yasağı veya <em>Şapka Kanunu</em>; etkin olmama geçersizlik doğurmaz, dogmatik ceza hukuku <strong>geçerli</strong> normla ilgilenir. (2) Biçimsel kanunilik hukuki güvenliği korur, öze ilişkin kanunilik anti-sosyal fiil ölçütüyle haklar için tehlike doğurur; Türkiye <strong>biçimsel kanuniliği</strong> benimser. (3) Bağlayıcı olmama ilkesi; tek istisna <strong>Yargıtay K. m. 45/5</strong> uyarınca <strong>İçtihadı Birleştirme Kararları (İBK)</strong>. (4) Hayır; yalnız kanunun gönderme yaptığı alanlarda (<em>göz hakkı</em>, <em>müsamaha edilen zimmet</em>, yöresel hakaret/müstehcenlik ölçütü) dolaylı etkilidir.</li>
+</ul>
+<hr/>
+</div>
+<div class="study-subsection" data-sub-id="modul-2-1-donem-hafta-4-6-zaman-yer-ve-kisi-bakimindan-uygulama-tck-m-5-7-14">
+<h3 id="modul-2-1-donem-hafta-4-6-zaman-yer-ve-kisi-bakimindan-uygulama-tck-m-5-7-14">Modül 2 (1. Dönem, Hafta 4–6): Zaman, Yer ve Kişi Bakımından Uygulama (TCK m. 5, 7–14) <a class="heading-anchor no-print" href="#modul-2-1-donem-hafta-4-6-zaman-yer-ve-kisi-bakimindan-uygulama-tck-m-5-7-14" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Bir ceza kanununun uygulanması için fiilin <strong>zaman</strong>, <strong>yer</strong> ve <strong>kişi</strong> sınırları içine girmesi gerekir. Zamanda maddi ceza normları lehe ise geriye yürürken, muhakeme normları (ör. şikâyet) tamamlanmamış işlemlerde <strong>derhal</strong> uygulanır ve suçun işlendiği an olarak Prof. Özen <strong>hareketin yapıldığı anı</strong> esas alır. Yerde ana ilke ülkeselliktir (hareketin bir kısmının <strong>veya</strong> neticenin Türkiye'de olması yeterlidir); yurt dışı suçlarda fail/mağdur ve suç tipine göre TCK m. 10–14 işletilir, kişide ise yasama sorumsuzluğu, dokunulmazlığı ve Cumhurbaşkanı usulü gözetilir.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>İnfazda Derhal Uygulanırlığın 3 İstisnası (m. 7/3) — <code>E-K-T</code>:</strong> <strong>E</strong>rteleme · <strong>K</strong>oşullu salıverme · <strong>T</strong>ekerrür (lehe kanun uygulanır!).</li>
+<li><strong>Yer Bakımından 4 İlke — <code>M-Ş-K-E</code>:</strong> <strong>M</strong>ülkilik (m. 8) · <strong>Ş</strong>ahsilik (faile m. 11, mağdura m. 12/2) · <strong>K</strong>oruma (m. 12/1, m. 13/1-b) · <strong>E</strong>vrensellik (m. 13, sınırlı m. 12/3).</li>
+<li><strong>Yurt Dışı Maddeleri — <code>10-11-12-13-14</code>:</strong> m. <strong>10</strong> görevli (yeniden yargılama) · m. <strong>11</strong> vatandaş · m. <strong>12</strong> yabancı · m. <strong>13</strong> katalog suçlar · m. <strong>14</strong> seçimlik hapis/adli parada dava yok.</li>
+<li><strong>Yasama Korumaları (AY m. 83) — <code>S-D</code>:</strong> <strong>S</strong>orumsuzluk (mutlak, sürekli, kaldırılamaz) · <strong>D</strong>okunulmazlık (nispi, geçici, kaldırılabilir).</li>
+<li><strong>Cumhurbaşkanı Eşikleri (AY m. 105) — <code>301-360-400</code>:</strong> <strong>301</strong> önerge · <strong>360</strong> soruşturma · <strong>400</strong> Yüce Divana sevk.</li>
+</ul>
+</div>
+<h4 id="karar-agaci-2">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-2" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>ZAMAN VE YER BAKIMINDAN UYGULAMA KONTROLÜ
+│
+├─► A. ZAMAN: Normun türü nedir?
+│     ├─ Muhakeme normu (şikâyet, izin) → Bitmemiş işlemde DERHAL (ölmüş hak canlanmaz)
+│     ├─ İnfaz normu → DERHAL; istisna E-K-T (erteleme, koşullu salıverme, tekerrür)
+│     └─ Maddi ceza normu (zamanaşımı dâhil) → Suçun zamanı = HAREKETİN yapıldığı an
+│          ├─ Suç olmaktan çıktı → KYOK / düşme / infazda re'sen tahliye
+│          ├─ Yeni suç oldu → GERİYE YÜRÜMEZ (TCK m. 7/1)
+│          └─ İkisinde de suç → TCK m. 7/2 LEHE KANUN + 5252 SK m. 9 BÜTÜN karşılaştır
+│               (DİKKAT: Suçtan önce kalkmış mülga kanun uygulanmaz — 5 Haziran 2005!)
+│
+└─► B. YER: Suç nerede işlendi?
+      ├─ Hareket kısmen/tamamen VEYA netice Türkiye'de (farazi ülke dâhil) → TCK m. 8
+      └─ Tamamen yurt dışında işlendi:
+           ├─ Katalog suç mu? → TCK m. 13 (m. 13/2 Bakan talebi kontrolü)
+           ├─ Görevli mi? → TCK m. 10 (yabancı mahkûmiyet olsa da yeniden yargılama)
+           └─ Seçimlik hapis veya adli para mı? → TCK m. 14 (dava AÇILAMAZ!)
+                ├─ Vatandaş → m. 11 (hüküm yok; &gt;=1 yıl re'sen, &lt;1 yıl 6 ay şikâyet)
+                └─ Yabancı → m. 12 (TR zarar &gt;=1 yıl istem; vatandaş &gt;=1 yıl şikâyet)</code></pre>
 <h4 id="hafta-4-not-s-22-38-zaman-bakimindan-uygulama-tck-m-7-m-5-ve-5252-sk-m-9">Hafta 4 (Not s. 22–38): Zaman Bakımından Uygulama (TCK m. 7, m. 5 ve 5252 SK m. 9) <a class="heading-anchor no-print" href="#hafta-4-not-s-22-38-zaman-bakimindan-uygulama-tck-m-7-m-5-ve-5252-sk-m-9" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <ul>
 <li><strong>Maddi ceza hukuku vs. muhakeme hukuku (Not s. 22–25):</strong>
@@ -1396,6 +1576,48 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>Cumhurbaşkanı (AY m. 105):</strong> 2017 öncesinde görev suçlarında <em>vatana ihanet</em> dışında sorumsuzluk (<em>“kral suç işlemez”</em>), kişisel suçlarda hukuk devleti gereği sorumluluk (görev sonu yargılama) tartışması vardı. <strong>2017 değişikliği sonrası</strong> hem görev hem kişisel suçlar için: <strong>301</strong> MV önerge → <strong>360</strong> MV gizli oyla soruşturma açılması → 15 kişilik komisyon (2+1 ay) → <strong>400</strong> MV gizli oyla <strong>Yüce Divana sevk</strong> (3+3 ay); seçilmeye engel suçtan mahkûmiyette görev biter.</li>
 </ul></li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-2">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-2" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>01.01.2018 tarihli hafif yaralama suçunda 01.04.2018'de şikâyet süresi 4 aya inerse, 20.06.2018 başvurusu ne olur? 10.07.2018'de süre 9 aya çıkarsa sonuç değişir mi?</li>
+<li>05.06.2005'te işlenen öldürme suçunda müdafi mülga 765 SK m. 448'in lehe uygulanmasını isteyebilir mi? Neden?</li>
+<li>Türk vatandaşı yurt dışında sahte Euro (TCK m. 197) bastı; hangi madde ve ek koşul uygulanır? Peki yurt dışındaki suç m. 105 cinsel taciz olsaydı şikâyetle dava açılır mıydı?</li>
+<li>TCK m. 8/1'deki <em>“veya”</em> bağlacı mesafe suçlarında ne sağlar? Bu durum suçun işlendiği anda hareketin esas alınmasıyla çelişir mi?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) Muhakeme normu derhal uygulanır: 01.05.2018'de dolduğundan 20.06 reddedilir; 10.07'de süre zaten dolduğu için <em>ölmüş hak canlanmaz</em>, yine reddedilir. (2) Hayır; lehe kanun suçtan <em>sonra</em> yürürlüğe giren kanunla kıyaslanır, suçtan önce ilga edilmiş kanun diriltilemez. (3) m. 11 değil <strong>TCK m. 13/1-f</strong> + <strong>m. 13/2 Adalet Bakanı talebi</strong>; m. 105'te hapis/adli para seçimlik olduğundan <strong>TCK m. 14</strong> gereği dava açılamaz. (4) Hareketin bir kısmı <strong>veya</strong> yalnız netice Türkiye'de olsa bile yetki doğar (ikisi birden aranmaz); çelişmez çünkü amaç egemenlik ve cezasızlığı önlemektir.</li>
+</ul>
+<hr/>
+</div>
+<div class="study-subsection" data-sub-id="modul-3-1-donem-hafta-7-8-ceza-hukuku-okullari-uluslararasi-bagisikliklar-ve-geri-verme-6706-sk">
+<h3 id="modul-3-1-donem-hafta-7-8-ceza-hukuku-okullari-uluslararasi-bagisikliklar-ve-geri-verme-6706-sk">Modül 3 (1. Dönem, Hafta 7–8): Ceza Hukuku Okulları, Uluslararası Bağışıklıklar ve Geri Verme (6706 SK) <a class="heading-anchor no-print" href="#modul-3-1-donem-hafta-7-8-ceza-hukuku-okullari-uluslararasi-bagisikliklar-ve-geri-verme-6706-sk" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Ceza hukuku okulları suç ve yaptırımı üç farklı mercekten okur: <strong>Klasik okul</strong> irade serbestisi ve kanuniliği, <strong>Pozitivist okul</strong> determinizm ve güvenlik tedbirlerini öne çıkarırken, Özen–Hafızoğulları'nın izlediği <strong>Teknik Okul</strong> yürürlükteki pozitif norma ve <em>suçun hukuki konusuna</em> odaklanır. Uluslararası alanda diplomatik bağışıklık ve antlaşmalar yargı yetkisini sınırlar; yabancı hükümler ise TCK m. 9, 16, 17 ve 19 ile sınırlı sonuç doğurur. Türkiye'ye sığınan veya yurt dışına kaçan failler için TCK m. 11–12 değil, <strong>6706 SK</strong> geri verme mekanizması (<em>“ya iade et ya yargıla”</em>) çalıştırılır.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>3 Büyük Okul — <code>K-P-T</code>:</strong> <strong>K</strong>lasik (irade serbestisi, doğal hukuk, orantılılık) · <strong>P</strong>ozitivist (determinizm, güvenlik tedbiri) · <strong>T</strong>eknik (pozitif norm, hukuki konu, unsurlara ayırma).</li>
+<li><strong>Geri Vermede 3 Olumlu Şart (6706 SK m. 10) — <code>Ç-1-4</code>:</strong> <strong>Ç</strong>ifte cezalandırılabilirlik · Soruşturmada en az <strong>1</strong> yıl hapis · Mahkûmiyette en az <strong>4</strong> ay hapis.</li>
+<li><strong>Geri Vermede 4 Engel (6706 SK m. 11) — <code>D-G-Y-Z</code>:</strong> <strong>D</strong>üşünce/siyasi/askeri suç · <strong>G</strong>üvenlik/devlet/vatandaş/tüzel kişi zararı · <strong>Y</strong>argılama yetkisi TR'de · <strong>Z</strong>amanaşımı veya af (+ vatandaşlık &amp; m. 11/4 orantısızlık).</li>
+<li><strong>Yabancı Karar Kuralları — <code>9-16-17-19</code>:</strong> m. <strong>9</strong> TR suçunda yeniden yargılama · m. <strong>16</strong> dışarıdaki sürenin mahsubu · m. <strong>17</strong> hak yoksunluğu tanıma · m. <strong>19</strong> yabancı üst sınır (m. 19/2 istisna).</li>
+</ul>
+</div>
+<h4 id="karar-agaci-3">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-3" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>YABANCI UNSUR / SUÇLULARIN GERİ VERİLMESİ (6706 SK) KONTROLÜ
+│
+├─► 1. Türkiye'de işlenen suçta fail yurt dışına mı kaçtı?
+│     └─ EVET → TCK m. 8 yetkili; m. 11/12 DEĞİL → 6706 SK m. 22 (dışarıdan iade talebi)
+│
+├─► 2. Yabancı devlet Türkiye'den iade mi istiyor? (Karma Sistem)
+│     ├─ İstenen kişi Türk vatandaşı mı? → AY m. 38/son: İADE EDİLMEZ (UCD hariç)
+│     ├─ Olumlu 3 şart tam mı (6706 SK m. 10)? → Çifte suç + &gt;=1 yıl / &gt;=4 ay
+│     ├─ Engel var mı (6706 SK m. 11)? → Siyasi suç mu?
+│     │    ├─ Devlet başkanına suikast mi? → BELÇİKA ŞARTI (adi suç sayılır, iade edilir)
+│     │    └─ Diğer engeller / orantısızlık → İADE YOK
+│     └─ Ağır Ceza Mahkemesi kararı → "Hayır": İade yasak | "Evet": Siyasi makam takdiri
+│
+└─► 3. Diplomatik bağışıklık (1961 Viyana) → Yargılanamaz; persona non grata ilan edilir</code></pre>
 <h4 id="hafta-7-not-s-69-82-ceza-hukuku-okullari-ve-1-donem-pratik-calismasi-ar-gor-eylem-bas">Hafta 7 (Not s. 69–82): Ceza Hukuku Okulları ve 1. Dönem Pratik Çalışması <em>(Ar. Gör. Eylem Baş)</em> <a class="heading-anchor no-print" href="#hafta-7-not-s-69-82-ceza-hukuku-okullari-ve-1-donem-pratik-calismasi-ar-gor-eylem-bas" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <ul>
 <li><strong>Klasik Ceza Hukuku Okulu (Not s. 69–70):</strong> Aydınlanma, hümanizm; kurucular <em>Cesare Beccaria</em> (<em>Suçlar ve Cezalar Hakkında</em>) ve <em>Francesco Carrara</em>. Temel kavramlar: akılcılık, <strong>irade serbestisi</strong>, doğal/olması gereken hukuk, <strong>kanunilik</strong>, <strong>suç ve cezada orantılılık</strong>, <em>fiilsiz suç olmaz</em>, <em>cürüm–kabahat</em> ayrımı.</li>
@@ -1422,6 +1644,51 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>Siyasi suç tanımı ve Belçika şartı (Not s. 94–96):</strong> İtalyan CK m. 8'e göre siyasi suç, devletin siyasi çıkarlarını veya vatandaşın siyasi hakkını ihlal eden (veya tamamen/kısmen siyasi maksatla işlenen bağlantılı adi) suçtur. <strong>Belçika şartı (suikast klozu):</strong> devlet başkanı, eş ve çocuklarına karşı suikast, öldürme veya öldürmeye teşebbüs fiillerinin <strong>siyasi suç sayılmayıp adi suç gibi iadeye konu edilmesi</strong> kuralıdır. (<em>Sabancı suikastı</em> terör suçlarının iadesinde gri alanı gösterir.)</li>
 </ul></li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-3">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-3" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>Teknik Ceza Hukuku Okulu, Klasik ve Pozitivist okulları hangi noktalarda eleştirmiş ve alana hangi özgün kavramı kazandırmıştır?</li>
+<li>Türk vatandaşı (A), Ankara'da (B) ve (C)'yi öldürüp Ukrayna'ya kaçarsa neden TCK m. 11 veya m. 12 değil 6706 SK m. 22 uygulanır?</li>
+<li><em>Belçika şartı (suikast klozu)</em> siyasi suç yasağına nasıl bir istisna getirir?</li>
+<li>TCK m. 19 uyarınca yurt dışı suçtan Türkiye'de verilen cezanın yabancı üst sınırı aşamaması kuralının istisnaları (m. 19/2) nelerdir?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) Klasiği <em>doğal hukuk</em> yerine pozitif norma dönmediği için; Pozitivisti ise suçun sosyolojik/psikolojik nedenlerini hukukçunun görevi saydığı için eleştirir. Özgün katkısı <strong>suçun hukuki konusu</strong> ve unsurlara ayırmadır. (2) Suç Türkiye'de işlendiği için <strong>TCK m. 8</strong> uygulanır (m. 11 yurt dışı vatandaş, m. 12 yabancı fail içindir); kaçan faili istemek <strong>6706 SK m. 22</strong> kapsamındadır. (3) Devlet başkanı, eş ve çocuklarına karşı suikast, öldürme veya teşebbüs siyasi suç sayılmaz, adi suç gibi iadeye konu olur. (4) Türkiye'nin güvenliği/zararına, Türk vatandaşına veya Türk özel hukuk tüzel kişisi zararına işlenen suçlar.</li>
+</ul>
+<hr/>
+</div>
+<div class="study-subsection" data-sub-id="modul-4-1-donem-hafta-9-13-ceza-normu-yorum-kiyas-ve-sucun-maddi-unsuru">
+<h3 id="modul-4-1-donem-hafta-9-13-ceza-normu-yorum-kiyas-ve-sucun-maddi-unsuru">Modül 4 (1. Dönem, Hafta 9–13): Ceza Normu, Yorum–Kıyas ve Suçun Maddi Unsuru <a class="heading-anchor no-print" href="#modul-4-1-donem-hafta-9-13-ceza-normu-yorum-kiyas-ve-sucun-maddi-unsuru" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Ceza normu <em>davranış kuralı</em> ve <em>müeyyideden</em> oluşur: bağımsız normlar (tam, eksik, açık) suç yaratırken, bağımlı normlar bunları tamamlar, daraltır veya genişletir. <strong>Yorum</strong> normun lafzı içinde anlam aramaktır; <strong>kıyas</strong> ise kanunda olmayan boşluğu benzer normla doldurmaktır ve suç/ceza yaratan alanda yasaktır. Suçun ilk kurucu unsuru olan <strong>maddi unsur</strong> hareket (icrai veya ihmali), tabiatçı anlamda netice ve <strong>beşeri/insani nedensellik bağından</strong> kurulur; ihmal bir kusurluluk türü değil, hareketin biçimidir.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>3 Bağımsız Norm — <code>T-E-A</code>:</strong> <strong>T</strong>am (m. 81) · <strong>E</strong>ksik (farklı madde/kanun, m. 257) · <strong>A</strong>çık/beyaz (idare doldurur, m. 195).</li>
+<li><strong>3 Yorum Türü — <code>D-G-İ</code>:</strong> <strong>D</strong>araltıcı (m. 6/1-c kamu görevlisi) · <strong>G</strong>enişletici (m. 26/2 örtülü rıza) · <strong>İ</strong>lerletici (eski TCK elektrik enerjisi).</li>
+<li><strong>Garantörlük Kaynakları (TCK m. 83/2) — <code>K-S-Ö</code>:</strong> <strong>K</strong>anun · <strong>S</strong>özleşme (bakıcı, cankurtaran) · <strong>Ö</strong>nceden tehlikeli davranış.</li>
+<li><strong>Kesintisiz Suç 2 Şartı — <code>S-İ</code>:</strong> <strong>S</strong>üreklilik (ihlal devam eder) · <strong>İ</strong>rade (fail kendi iradesiyle bitirebilir; çok evlilik kesintisiz değildir!).</li>
+<li><strong>3 Nedensellik Teorisi — <code>Ş-U-B</code>:</strong> <strong>Ş</strong>artların eşitliği (çok geniş) · <strong>U</strong>ygun (çok dar, <em>zeki eczacı</em>) · <strong>B</strong>eşeri/insani (Özen–Hafızoğulları tercihi).</li>
+</ul>
+</div>
+<h4 id="karar-agaci-4">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-4" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>NORM TÜRÜ, YORUM–KIYAS VE MADDİ UNSUR KONTROLÜ
+│
+├─► 1. Norm ve yorum ayrımı:
+│     ├─ Kural ve ceza aynı maddede eksiksiz → TAM | Farklı maddede → EKSİK (m. 257)
+│     ├─ Kuralın içeriğini idare dolduruyor → AÇIK/BEYAZ NORM (TCK m. 195)
+│     └─ Lafız içi anlam arama → YORUM | Boşluk doldurma → KIYAS (m. 2/3 aleyhe yasak)
+│
+└─► 2. Maddi unsur (hareket → netice → nedensellik):
+      ├─ İradi insan hareketi var mı? (Refleks/uyurgezerlik/habersiz uyuşturucu = YOK)
+      ├─ Hareket yapmama mı? → Garantörlük var mı (K-S-Ö)?
+      │    ├─ EVET → İhmal suretiyle icra (TCK m. 83, 88)
+      │    └─ HAYIR → Sırf ihmal (TCK m. 98, 257/2, 278–280)
+      ├─ Tabiatçı netice (dış dünyada ayrı değişiklik) var mı?
+      │    ├─ HAYIR → Neticesiz suç | EVET → Zarar / Somut tehlike / Soyut tehlike
+      └─ Beşeri nedensellik: (1) Olmazsa olmaz şart + (2) İstisnai değil mi?
+           └─ Yangın, yıldırım, hastane mikrobu, ambulans kazası → BAĞ KESİLİR</code></pre>
 <h4 id="hafta-9-not-s-99-114-ceza-normu-ve-tasnifleri">Hafta 9 (Not s. 99–114): Ceza Normu ve Tasnifleri <a class="heading-anchor no-print" href="#hafta-9-not-s-99-114-ceza-normu-ve-tasnifleri" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <ul>
 <li><strong>Özellikleri ve unsurları (Not s. 99):</strong> 3 özellik: <em>devlet tarafından konulma</em>, <em>emredicilik</em>, <em>değerlendiricilik</em>. 2 unsur: <strong>davranış kuralı</strong> (emir/yasak) ve <strong>müeyyide</strong>.</li>
@@ -1486,9 +1753,50 @@ html[data-theme="dark"] .tip-badge {
 <li><em>Neticeye göre:</em> <strong>Neticeli (maddi)</strong> vs. <strong>neticesiz (şekli/hareket)</strong>. Neticeli suçlar: <strong>zarar suçu</strong> (hukuki değerin fiilen zedelenmesi) vs. <strong>tehlike suçu</strong> — <em>somut tehlike suçu</em> (<strong>zarar tehlikesi suçu</strong>) ve <em>soyut tehlike suçu</em> (<strong>salt tehlike suçu</strong>).</li>
 </ul></li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-4">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-4" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>TCK m. 195 neden açık ceza normudur, TCK m. 257 neden eksik ceza normudur? Genişletici yorum ile genişletici ceza normunu birer örnekle ayırın.</li>
+<li>Ehliyetsiz sürücünün çarpma anında ölümüne yol açması ile yaralıyı bırakıp gitmesi sonucu iç kanamadan ölüm hangi maddelere girer?</li>
+<li><em>Zeki eczacı</em> bilinmeyen bir zehirle mağduru öldürse <em>uygun nedensellik</em> ile <em>beşeri nedensellik</em> nasıl farklı sonuca ulaşır?</li>
+<li>Kişiyi hürriyetinden yoksun kılma (TCK m. 109) neden kesintisiz ve serbest hareketlidir? Birden çok evlilik neden kesintisiz suç sayılmaz?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) m. 195'te içeriği idare doldurur; m. 257'de kural/müeyyide farklı madde/kanunlardadır. Genişletici yorum: <strong>TCK m. 26/2</strong> örtülü rıza; genişletici norm: <strong>teşebbüs (m. 35)</strong> veya <strong>iştirak (m. 37–39)</strong>. (2) Çarpma anında ölüm <strong>m. 85 taksir</strong>, hastaneye götürmeme sonucu ölüm <strong>m. 83/2-b</strong> (<em>önceden tehlikeli davranış</em>). (3) Uygun nedensellik <em>olağan akışa</em> bakıp eczacıyı kurtarır; beşeri nedensellik <em>en ileri bilim/teknik</em> gereği istisnai saymayıp sorumlu tutar. (4) İhlal sürer, fail iradesiyle bitirebilir ve her vasıtayla işlenebilir; çok evlilikte fail tek iradeyle evliliği bitiremediğinden kesintisiz değildir.</li>
+</ul>
+<hr/>
 </div>
-<div class="study-subsection" data-sub-id="b-2-donem-2-14-hafta-hukuka-aykirilik-kusurluluk-yaptirimlar-ve-sucun-ozel-gorunus-bicimleri">
-<h3 id="b-2-donem-2-14-hafta-hukuka-aykirilik-kusurluluk-yaptirimlar-ve-sucun-ozel-gorunus-bicimleri">2. Dönem (2.–14. Hafta): Hukuka Aykırılık, Kusurluluk, Yaptırımlar ve Suçun Özel Görünüş Biçimleri <a class="heading-anchor no-print" href="#b-2-donem-2-14-hafta-hukuka-aykirilik-kusurluluk-yaptirimlar-ve-sucun-ozel-gorunus-bicimleri" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="study-subsection" data-sub-id="modul-5-2-donem-konu-1-3-sucun-kurucu-unsurlari-hukuka-aykirilik-fail-ve-isnat-yetenegi">
+<h3 id="modul-5-2-donem-konu-1-3-sucun-kurucu-unsurlari-hukuka-aykirilik-fail-ve-isnat-yetenegi">Modül 5 (2. Dönem, Konu 1–3): Suçun Kurucu Unsurları, Hukuka Aykırılık, Fail ve İsnat Yeteneği <a class="heading-anchor no-print" href="#modul-5-2-donem-konu-1-3-sucun-kurucu-unsurlari-hukuka-aykirilik-fail-ve-isnat-yetenegi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Hafızoğulları–Özen ekolünde suçun yalnızca <strong>3 kurucu unsuru</strong> vardır: maddi unsur (fiil), hukuka aykırılık ve manevi unsur (kusurluluk); <em>tipiklik</em> ve <em>cezalandırılabilirlik</em> ayrı kurucu unsur değildir. Hukuka aykırılık tüm hukuk düzeniyle çatışmayı ifade eder; korunan değer (<em>hukuki konu</em>) ile üzerinde işlenen varlık (<em>maddi konu</em>) birbirinden ayrılır. Fail yalnızca <strong>gerçek kişidir</strong>; <strong>isnat yeteneği</strong> kusurluluğun ön şartı veya unsuru DEĞİL, yalnız failin anlama ve isteme niteliğidir — 11 yaşındaki çocuk veya tam akıl hastası da kasten/taksirle suç işleyebilir ama cezalandırılmaz.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>3 Kurucu Unsur — <code>F-İ-K</code>:</strong> <strong>F</strong>iil (fiilsiz suç olmaz) · <strong>İ</strong>hlal/hukuka aykırılık (ihlalsiz suç olmaz) · <strong>K</strong>usurluluk/manevi unsur (kusursuz suç olmaz).</li>
+<li><strong>İtalyan Ekolünde 5 Mağdur — <code>G-T-A-D-U</code>:</strong> <strong>G</strong>erçek/tüzel kişi · <strong>A</strong>ile · <strong>T</strong>oplum · <strong>D</strong>evlet · <strong>U</strong>luslararası kuruluşlar (hayvan süje değil objedir).</li>
+<li><strong>Özel Hukuk Tüzel Kişilerine 2 Tedbir (m. 60) — <code>F-M</code>:</strong> <strong>F</strong>aaliyet izninin iptali · <strong>M</strong>üsadere (kamu hukuku tüzel kişilerine uygulanmaz).</li>
+<li><strong>İsnat Yeteneğini Etkileyen 4 Hâl — <code>Y-S-A-G</code>:</strong> <strong>Y</strong>aş (m. 31) · <strong>S</strong>ağır-dilsizlik (m. 33: <strong>+3 yaş!</strong>) · <strong>A</strong>kıl hastalığı (m. 32) · <strong>G</strong>eçici neden/alkol-uyuşturucu (m. 34, irade dışı).</li>
+</ul>
+</div>
+<h4 id="karar-agaci-5">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-5" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>FAİL, 3 KURUCU UNSUR VE İSNAT YETENEĞİ KONTROLÜ
+│
+├─► 1. Fiili yapan kim?
+│     ├─ Hayvan → Süje değil obje (ceza hukuku faili/mağduru olamaz)
+│     ├─ Tüzel kişi → Fail olamaz (TCK m. 20/2); özel hukuksa yalnız m. 60 (F-M)
+│     └─ Gerçek kişi → 3 kurucu unsur var mı? (Fiil + Hukuka aykırılık + Kusurluluk)
+│
+└─► 2. İsnat yeteneği var mı? (UYARI: Failin niteliğidir, kusurluluk unsuru DEĞİLDİR!)
+      ├─ Yaş (m. 31; sağır-dilsizde m. 33 ile +3 yaş → 0–15 / 15–18 / 18–21):
+      │    ├─ 0–12 yaş → Ceza/kovuşturma yok; tedbir TAKDİRİ (suç yoksa tedbir de yok)
+      │    ├─ 12–15 yaş → Kural yetenek yok (tedbir ZORUNLU); varsa indirimli ceza
+      │    └─ 15–18 yaş → Kural yetenek var (indirimli ceza)
+      ├─ Akıl hastalığı (m. 32): Nedensel bağ şart (tam → tedbir zorunlu; kısmi → indirim)
+      └─ Alkol/uyuşturucu/geçici neden (m. 34): İrade dışı mı?
+           ├─ EVET (taksir dahi yok) → Ceza yok
+           └─ İradi / bilerek alındı → TAM SORUMLULUK (sebebinde serbest hareket!)</code></pre>
 <blockquote>
 <p><strong>Kaynak ve Ekol Notu:</strong> Bu özet, AÜHF 2/B <em>Ceza Hukuku Genel Hükümler</em> (2018–2019, Prof. Dr. Muharrem Özen &amp; Ar. Gör. Eylem Baş) 2. dönem 2.–14. hafta ders notlarına (<em>Not s. 198–516</em>) ve <em>Hafızoğulları–Özen</em> sistematiğine dayanır. Notlardaki tekrarlar ve OCR/yazım hataları temizlenmiş; ham notların editör özetlerinde ekolle çelişen ifadeler (özellikle <em>isnat yeteneği</em>, <em>zorunluluk hali</em>, <em>fikri içtima</em>) ders anlatımına göre düzeltilmiştir.</p>
 </blockquote>
@@ -1541,7 +1849,50 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>Akıl Hastalığı</strong> (TCK m. 32; <em>Not s. 228–229</em>): Fiil ile hastalık arasında <strong>nedensel bağ</strong> şarttır (<em>kleptoman</em> hırsızlıkta sorumsuz, yaralamada sorumlu; <em>pedofili</em> türüne göre tartışmalı). <em>Tam akıl hastalığı (m. 32/1):</em> ceza yok, güvenlik tedbiri zorunlu <em>(“veya” bağlacı Prof. Özen tarafından eleştirilir)</em>. <em>Kısmi akıl hastalığı (m. 32/2):</em> indirimli ceza (ağır. müebbet → 25, müebbet → 20, diğerleri 1/6’ya kadar indirim); süresi aynı kalmak üzere kısmen/tamamen güvenlik tedbiri olarak uygulanabilir.</li>
 <li><strong>Geçici Nedenler, Alkol ve Uyuşturucu</strong> (TCK m. 34; <em>Not s. 230–232</em>): Yalnızca <strong>irade dışı</strong> (taksir dahi bulunmamalı) alım ve geçici nedenlerde (ağır şeker krizi, istisnai hormonal bozukluk) ceza verilmez. İradi alım sorumluluğu kaldırmaz. <strong>Sebebinde serbest hareketler</strong> (<em>actio libera in causa</em>): Kişinin suç işlemek için bilerek kendisini isnat yeteneğinden yoksun bırakıp kendisini araç olarak kullanması (gerekçe: m. 37/2 ve m. 28; ör. makinist, bebeğini yanına alıp üstüne yatan anne → m. 82) hâlinde tam sorumluluk doğar.</li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-5">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-5" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li><em>“İsnat yeteneği kusurluluğun ön şartıdır”</em> önermesi Hafızoğulları–Özen ekolüne göre neden yanlıştır? İki kanıt gösterin.</li>
+<li>Suçun <em>hukuki konusu</em> ile <em>maddi konusu</em> arasındaki farkı kalp krizinden ölmüş kimseye ateş etme örneğiyle açıklayın.</li>
+<li>Sağır ve dilsiz bir failde TCK m. 33 yaş dilimleri nedir? 0–12 yaş diliminde çocuklara özgü güvenlik tedbiri zorunlu mudur, takdiri midir?</li>
+<li>Suç işlemek için bilerek kendini sarhoş eden fail TCK m. 34'ten yararlanır mı? Bu durum hangi kavramla açıklanır?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) İsnat yeteneği yalnız <strong>failin niteliğidir</strong>; 11 yaşındaki çocuk/tam akıl hastası da kasten/taksirle suç işleyebilir. Kanıt: yaş sınırının 11→12 çıkması, TCK m. 4 ayrımı ve <em>“fail, faili olduğu suçun unsuru olamaz”</em> ilkesi. (2) Hukuki konu korunan değer (yaşam hakkı), maddi konu suçun üzerinde işlendiği şey/kişidir; ölüde maddi konu yoktur. (3) <strong>0–15, 15–18 ve 18–21</strong> yaş; 0–12 yaşta tedbir <strong>takdiridir</strong> (12–15 yeteneksizlikte zorunlu). (4) Hayır; tam sorumluluk doğar — <strong>sebebinde serbest hareketler</strong> (<em>actio libera in causa</em>, m. 37/2 ve m. 28).</li>
+</ul>
 <hr/>
+</div>
+<div class="study-subsection" data-sub-id="modul-6-2-donem-konu-4-5-cezalandirma-iliskisini-sona-erdiren-nedenler-ve-hukuka-uygunluk-nedenleri">
+<h3 id="modul-6-2-donem-konu-4-5-cezalandirma-iliskisini-sona-erdiren-nedenler-ve-hukuka-uygunluk-nedenleri">Modül 6 (2. Dönem, Konu 4–5): Cezalandırma İlişkisini Sona Erdiren Nedenler ve Hukuka Uygunluk Nedenleri <a class="heading-anchor no-print" href="#modul-6-2-donem-konu-4-5-cezalandirma-iliskisini-sona-erdiren-nedenler-ve-hukuka-uygunluk-nedenleri" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Suç işlendiğinde fail ile devlet arasında <strong>cezalandırma hukuki ilişkisi</strong> kurulur; ölüm, af, zamanaşımı, şikâyet, uzlaşma ve önödeme bu ilişkiyi bitirebilir. Öte yandan <strong>hukuka uygunluk nedenleri</strong> (TCK m. 24–26) fiili en baştan tüm hukuk düzeninde hukuka uygun kılar ve objektif etki doğurur. Hafızoğulları–Özen ekolünde <strong>TCK m. 25/2 zorunluluk hali de bir hukuka uygunluk nedenidir</strong> (karar: beraat, CMK m. 223/2-d); özel hükümlerdeki m. 92 ve m. 147 ise kusurluluğa etki eder.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>İlişkiyi Bitiren 6 Neden — <code>Ö-A-Z-Ş-U-Ö</code>:</strong> <strong>Ö</strong>lüm (m. 64) · <strong>A</strong>f (m. 65, TBMM 3/5) · <strong>Z</strong>amanaşımı (m. 66–72) · <strong>Ş</strong>ikâyet (m. 73) · <strong>U</strong>zlaşma (CMK m. 253) · <strong>Ö</strong>nödeme (m. 75).</li>
+<li><strong>6 Genel Hukuka Uygunluk Nedeni (m. 24–26) — <code>K-A-M-Z-H-R</code>:</strong> <strong>K</strong>anun hükmü · <strong>A</strong>mirin emri · <strong>M</strong>eşru savunma · <strong>Z</strong>orunluluk hali (m. 25/2!) · <strong>H</strong>akkın kullanımı · <strong>R</strong>ıza.</li>
+<li><strong>Meşru Savunma vs. Zorunluluk — <code>H-K-T</code>:</strong> <strong>H</strong>aksız insan fiili vs. insan/hayvan/doğa · <strong>K</strong>açma yükümlülüğü yok vs. var · <strong>T</strong>azminat yok vs. TBK m. 64 hakkaniyet tazminatı.</li>
+<li><strong>Basın Haber Verme 4 Şartı — <code>G-G-K-D</code>:</strong> <strong>G</strong>erçeklik (görünen) · <strong>G</strong>üncellik · <strong>K</strong>amusal ilgi/yarar · <strong>D</strong>üşünsel bağ.</li>
+</ul>
+</div>
+<h4 id="karar-agaci-6">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-6" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>CEZALANDIRMA İLİŞKİSİ VE HUKUKA UYGUNLUK KONTROLÜ
+│
+├─► 1. İlişkiyi sona erdiren neden var mı?
+│     ├─ Ölüm (m. 64): Kesinleşmiş müsadere ve yargılama gideri sürer
+│     ├─ Af (m. 65): Genel (hepsi kalkar) | Özel (yalnız hapis; hak yoksunluğu sürer)
+│     ├─ Zamanaşımı: Dava (durma + kesilme var) | Ceza (DURMA YOK, yalnız kesilme var!)
+│     └─ Şikâyet (m. 73, 6 ay, sirayet) / Uzlaşma (cinsel suç hariç) / Önödeme (m. 75)
+│
+├─► 2. Hukuka uygunluk nedeni var mı? (Objektif etki + lehe kıyas mümkün)
+│     ├─ Emir (m. 24/2–4): Uygun | Aykırı-suçsuz (yazılı ısrar→amir) | SUÇ EMİR YASAK
+│     ├─ Meşru savunma (m. 25/1): Haksız insan saldırısı + kaçma yok + orantı (beraat)
+│     ├─ Zorunluluk (m. 25/2): İnsan/hayvan/doğa + bilerek değil + kaçma var → BERAAT!
+│     │    (Özel hâller: m. 92 ve m. 147 kusurluluğa etki eder → CVYO, CMK m. 223/3-b)
+│     └─ Hakkın kullanımı (m. 26/1) veya İlgilinin rızası (m. 26/2; ötenazi geçersiz!)
+│
+└─► 3. Sınır aşımı (m. 27): Tümü m. 27/1 (taksir 1/6–1/3) | m. 27/2: YALNIZ MEŞRU!</code></pre>
 <h4 id="b-4-cezalandirma-hukuki-iliskisi-ve-sona-erdiren-nedenler-not-s-233-264-4-hafta">4. Cezalandırma Hukuki İlişkisi ve Sona Erdiren Nedenler (<em>Not s. 233–264; 4. Hafta</em>) <a class="heading-anchor no-print" href="#b-4-cezalandirma-hukuki-iliskisi-ve-sona-erdiren-nedenler-not-s-233-264-4-hafta" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>Cezalandırma hukuki ilişkisi <strong>Fail ⇄ Devlet</strong> arasında kurulur; ceza normunun muhatabı <strong>istisnasız herkes</strong>tir (çocuk, akıl hastası, milletvekili dâhil). İki aşamalıdır: suç öncesi <em>kaçınma yükümlülüğü</em>, suç sonrası devletin <em>cezalandırma hak/görevi</em> ve failin <em>katlanma yükümlülüğü</em> (savcı devleti / kamu haklarını temsil eder).</p>
 <ul>
@@ -1595,7 +1946,50 @@ html[data-theme="dark"] .tip-badge {
 <li><em>m. 27/2 (Yalnızca meşru savunma):</em> Sınırın mazur görülebilecek <strong>heyecan, korku veya telaş</strong>tan aşılması hâlinde ceza verilmez <em>(Alman K.’da tüm hukuka uygunluk nedenlerini kapsarken TCK’da yalnız meşru savunmaya özgüdür; Prof. Özen saldırı karşısında korku/heyecan duymayan insan düşünülemeyeceğini vurgular)</em>.</li>
 </ul></li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-6">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-6" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>Dava zamanaşımı ile ceza zamanaşımı arasındaki <em>durma nedeni</em> farkı ve genel af ile özel af arasındaki <em>hak yoksunluğu</em> farkı nedir?</li>
+<li>Hafızoğulları–Özen ekolüne göre TCK m. 25/2 zorunluluk hali ile TCK m. 92 ve m. 147 arasındaki sistematik ve hüküm (CMK m. 223) farkı nedir?</li>
+<li>Yaban domuzu saldırısından kaçarken başkasının kapısını kırmakta neden meşru savunma değil zorunluluk hali uygulanır? Tehlikeye basit taksirle neden olan yararlanabilir mi?</li>
+<li>TCK m. 27/1 ile m. 27/2'nin kapsam farkı nedir? Amirin konusu suç teşkil eden yazılı emri yerine getirilirse kim sorumlu olur?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) Dava zamanaşımında durma ve kesilme vardır; <strong>ceza zamanaşımında durma yoktur</strong>, yalnız kesilme vardır. Genel af hak yoksunluklarını kaldırır; özel af yalnız hapis cezasını etkiler, hak yoksunluğu sürer. (2) <strong>m. 25/2 hukuka uygunluk nedenidir</strong> (<em>beraat</em>, CMK m. 223/2-d); <strong>m. 92 ve m. 147</strong> kusurluluğa etki eder (<em>CVYO</em>, CMK m. 223/3-b). (3) Meşru savunma yalnız <em>insan fiiline</em> karşıdır, hayvan saldırısı zorunluluk halidir; <strong>kasıt ve bilinçli taksir</strong> engeller ama <strong>basit taksir</strong> engellemez. (4) m. 27/1 tüm hukuka uygunluk nedenlerini, m. 27/2 yalnız <strong>meşru savunmayı</strong> kapsar; suç teşkil eden emir yerine getirilirse <strong>hem amir hem memur</strong> sorumludur.</li>
+</ul>
 <hr/>
+</div>
+<div class="study-subsection" data-sub-id="modul-7-2-donem-konu-6-7-suclarin-ictimai-ceza-yaptirimlari-ve-bireysellestirme-tck-m-42-63">
+<h3 id="modul-7-2-donem-konu-6-7-suclarin-ictimai-ceza-yaptirimlari-ve-bireysellestirme-tck-m-42-63">Modül 7 (2. Dönem, Konu 6–7): Suçların İçtimaı, Ceza Yaptırımları ve Bireyselleştirme (TCK m. 42–63) <a class="heading-anchor no-print" href="#modul-7-2-donem-konu-6-7-suclarin-ictimai-ceza-yaptirimlari-ve-bireysellestirme-tck-m-42-63" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p>Ceza hukukunda kural <strong>gerçek içtimadır</strong> (her suçun cezası toplanır); suçların içtimaı (TCK m. 42–44) istisnadır. Suç sayısını tek altın kural belirler: <strong>neticeli suçta netice sayısı, neticesiz suçta hareket sayısı</strong> fiil ve suç sayısını verir (tek kurşunla A ölü B yaralı = gerçek içtima!). Yaptırım alanında ise cezaların yanında önleyici güvenlik tedbirleri bulunur; TCK m. 50, 51, 58 ve 61 bireyselleştirme, erteleme, tekerrür ve indirim–artırım sırasını kurar.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>Altın Kural — <code>N=F=S / H=F=S</code>:</strong> <strong>N</strong>eticeli suçta netice sayısı = fiil = suç · Neticesizde <strong>H</strong>areket sayısı = fiil = suç.</li>
+<li><strong>3 İstisnai İçtima — <code>B-Z-F</code>:</strong> <strong>B</strong>ileşik (m. 42, bölünmez kanuni birlik) · <strong>Z</strong>incirleme (m. 43, 3 yerde farazi birlik) · <strong>F</strong>ikri (m. 44, tek fiil + farklı suçlar, en ağır ceza).</li>
+<li><strong>Zincirleme Suç 4 İstisnası (m. 43/3) — <code>Ö-Y-İ-Y</code>:</strong> Kasten <strong>Ö</strong>ldürme · Kasten <strong>Y</strong>aralama · <strong>İ</strong>şkence · <strong>Y</strong>ağma (+ taksirli suçlarda olmaz!).</li>
+<li><strong>TCK m. 61/5 Sırası — <code>T-İ-Z-H-Y-A-Ş-T</code>:</strong> <strong>T</strong>eşebbüs → <strong>İ</strong>ştirak → <strong>Z</strong>incirleme → <strong>H</strong>aksız tahrik (sınav dışı) → <strong>Y</strong>aş → <strong>A</strong>kıl hastalığı → <strong>Ş</strong>ahsi indirim → <strong>T</strong>akdiri indirim (m. 62).</li>
+<li><strong>Erteleme vs. HAGB — <code>2/3 vs 5</code>:</strong> Erteleme ≤<strong>2</strong> yıl (18 altı/65 üstü ≤<strong>3</strong> yıl), denetim 1–3 yıl, kabul şart değil, sabıka görünür; HAGB denetim <strong>5</strong> yıl, kabul şart, sonunda düşme.</li>
+</ul>
+</div>
+<h4 id="karar-agaci-7">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-7" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>İÇTİMA VE YAPTIRIM BİREYSELLEŞTİRME KONTROLÜ
+│
+├─► 1. Kaç suç var? (Neticeli → netice sayısı | Neticesiz → hareket sayısı)
+│     ├─ Unsur/ağırlaştırıcı → BİLEŞİK (m. 42; m. 82/h ve m. 142/2-h DEĞİL)
+│     ├─ Tek karar + aynı kişi + aynı suç → ZİNCİRLEME (m. 43; Ö-Y-İ-Y hariç)
+│     ├─ Tek fiille birden çok FARKLI suç → FİKRİ İÇTİMA (m. 44; en ağır ceza)
+│     └─ Diğerleri (ör. tek kurşun A ölü + B yaralı) → GERÇEK İÇTİMA (her biri ayrı)
+│
+└─► 2. Hapis cezası bireyselleştirme (m. 50–51, m. 58):
+      ├─ &lt;=1 yıl (kısa süreli): Seçenek yaptırım m. 50
+      │    ├─ Seçenekli suçta hapis verildi → m. 50/2 PARA CEZASINA ÇEVRİLMEZ
+      │    ├─ 18 altı / 65 üstü (&lt;=1 yıl) veya sabıkasız (&lt;=30 gün) → m. 50/3 ZORUNLU
+      │    └─ Uzun süreli taksirli suç → m. 50/4 (BİLİNÇLİ TAKSİRDE UYGULANMAZ!)
+      ├─ Erteleme (m. 51): &lt;=2 yıl (18-/65+: &lt;=3) | HAGB (CMK m. 231): Kabul + 5 yıl
+      └─ Tekerrür (m. 58): Cezayı artırmaz, yalnız İNFAZ ŞEKLİNİ değiştirir!</code></pre>
 <h4 id="b-6-suclarin-ictimai-not-s-310-332-7-hafta-duzeltme-8-hafta-s-366">6. Suçların İçtimaı (<em>Not s. 310–332; 7. Hafta; düzeltme: 8. Hafta s. 366</em>) <a class="heading-anchor no-print" href="#b-6-suclarin-ictimai-not-s-310-332-7-hafta-duzeltme-8-hafta-s-366" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>Kural <strong>gerçek içtima</strong>dır (cezaların toplanması); suçların içtimaı (m. 42–44) istisnadır (<em>maddi içtima</em> vs. <em>şekli içtima</em> [m. 43/2]). Suç sayısı şu altın kuralla belirlenir (<em>Not s. 311–312</em>): <strong>Neticeli suçlarda netice sayısı fiil sayısını, fiil sayısı suç sayısını; neticesiz suçlarda hareket sayısı fiil sayısını, fiil sayısı suç sayısını belirler.</strong> <em>(Tek kurşunla A ölü, B yaralı → 2 netice, 2 fiil, 2 suç → gerçek içtima! Yargıtay’ın fikri içtima görüşü reddedilir.)</em></p>
 <ul>
@@ -1644,7 +2038,52 @@ html[data-theme="dark"] .tip-badge {
 </ul></li>
 <li><strong>Cezanın Belirlenmesi ve Bireyselleştirilmesi</strong> (TCK m. 61–63; <em>Not s. 411–415</em>): m. 61/1’deki 7 ölçüt <em>(amaç = geleceğe, saik = geçmişe dönük)</em>; m. 61/2 olası kast/bilinçli taksir; m. 61/3 çifte değerlendirme yasağı; m. 61/4 <strong>önce artırma sonra indirme</strong>; m. 61/5 sıra <em>(teşebbüs → iştirak → zincirleme → haksız tahrik → yaş → akıl → şahsi indirim → takdiri indirim [m. 62])</em>; m. 61/7 sonuç süreli hapis üst sınırı <strong>30 yıl</strong>; m. 61/10 kanunda yazmadıkça değiştirilemez. <strong>Mahsup (m. 63):</strong> hüküm öncesi hürriyeti sınırlayan her süre indirilir (adli parada <strong>1 gün = 100 TL</strong>). <em>(Not: m. 62 derste ayrıca işlenmemiştir.)</em></li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-7">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-7" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>Tek kurşunla A'nın öldürülmesi ve B'nin yaralanması hâlinde Özen–Hafızoğulları ekolüne göre neden fikri içtima değil gerçek içtima uygulanır?</li>
+<li>Zincirleme suçun (m. 43) <em>farazi birlik</em> olması ne demektir? Hangi 3 yerde birleşir ve m. 43/3 hangi suçları kapsam dışı bırakır?</li>
+<li>Hâkim seçenek yaptırımlı bir suçta (ör. m. 125 hakaret) 6 ay hapis verdiğinde bunu adli para cezasına çevirebilir mi? Bilinçli taksirde m. 50/4 uygulanır mı?</li>
+<li>TCK m. 58 tekerrürün 765 SK'ya göre değişen niteliği nedir? Hapis cezasının ertelenmesinde 18 yaş altı / 65 yaş üstü üst sınırı kaç yıldır?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) Neticeli suçta <strong>2 netice = 2 fiil = 2 suç</strong> vardır; m. 44 hem tek fiil hem <em>farklı</em> suç aradığından uygulanmaz, sonuç <strong>gerçek içtimadır</strong>. (2) Yalnız <strong>cezanın belirlenmesi</strong>, <strong>dava zamanaşımı başlangıcı (m. 66/6)</strong> ve <strong>yetkili mahkemede (CMK m. 12/2)</strong> birleşir; af/şikâyet/teşebbüs ayrıdır. m. 43/3 istisnaları: kasten öldürme, yaralama, işkence, yağma. (3) Hayır (<strong>TCK m. 50/2</strong> yasağı); bilinçli taksirde <strong>m. 50/4 uygulanmaz</strong>. (4) Cezayı artıran neden olmaktan çıkıp <strong>infaz şeklini değiştiren</strong> neden olmuştur; m. 51/1 sınırı 2 yıl yerine <strong>3 yıldır</strong>.</li>
+</ul>
 <hr/>
+</div>
+<div class="study-subsection" data-sub-id="modul-8-2-donem-konu-8-9-kusurluluk-kast-taksir-m-23-hata-ve-sapma">
+<h3 id="modul-8-2-donem-konu-8-9-kusurluluk-kast-taksir-m-23-hata-ve-sapma">Modül 8 (2. Dönem, Konu 8–9): Kusurluluk (Kast–Taksir–m. 23), Hata ve Sapma <a class="heading-anchor no-print" href="#modul-8-2-donem-konu-8-9-kusurluluk-kast-taksir-m-23-hata-ve-sapma" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p><em>“Kusursuz suç olmaz”</em> ilkesi fiilin bilme–isteme (<strong>kast</strong>) ya da özen ihlali ve öngörülebilirlik (<strong>taksir</strong>) üzerinden faile bağlanmasını gerektirir. Doğrudan kastta sonuç istenir, olası kastta öngörülüp kabullenilir, bilinçli taksirde öngörülüp maharete güvenilerek istenmez; taksirli suçlara <strong>teşebbüs ve iştirak (m. 22/5) olmaz</strong>. Hata iradenin oluşumunda (m. 4, m. 30), <strong>sapma</strong> ise icra aşamasında çıkar; 5237 SK sapmayı düzenlemediğinden tek ve çift neticeli sapmada genel kurallar uygulanır ve çift neticede diğer mağdur yönünden <strong>4 ihtimalin tümü</strong> tartışılır.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>Kast–Taksir 4 Basamağı — <code>İ-K-G-Ö</code>:</strong> <strong>İ</strong>stiyor (doğrudan kast) · <strong>K</strong>abulleniyor (olası kast) · <strong>G</strong>üvenip istemiyor (bilinçli taksir, +1/3–1/2) · <strong>Ö</strong>ngörmüyor (basit taksir).</li>
+<li><strong>Taksirin 5 Unsuru (m. 22) — <code>K-İ-D-Ö-N</code>:</strong> <strong>K</strong>anunda taksirli suç · <strong>İ</strong>radi hareket + istenmeyen netice · <strong>D</strong>avranış kuralı ihlali · <strong>Ö</strong>ngörülebilirlik (model-ajan) · <strong>N</strong>edensellik.</li>
+<li><strong>TCK m. 30 Fiili Hata — <code>M-N-H-K</code>:</strong> m. 30/1 <strong>M</strong>addi unsur · m. 30/2 <strong>N</strong>itelikli hâl (lehe) · m. 30/3 <strong>H</strong>ukuka uygunluk koşulu · m. 30/4 <strong>K</strong>açınılmaz haksızlık hatası.</li>
+<li><strong>Çift Neticeli Sapmada 4 İhtimal (C için) — <code>O-B-B-K</code>:</strong> <strong>O</strong>lası kast · <strong>B</strong>ilinçli taksir · <strong>B</strong>asit taksir · <strong>K</strong>usursuzluk.</li>
+</ul>
+</div>
+<h4 id="karar-agaci-8">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-8" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>KUSURLULUK, TCK m. 23/m. 87-4, HATA VE SAPMA KONTROLÜ
+│
+├─► 1. Sonuç istendi mi?
+│     ├─ EVET → Doğrudan kast (m. 21/1) | Öngörüp kabullenme → Olası kast (m. 21/2)
+│     └─ HAYIR → Öngördü + maharete güvendi → Bilinçli taksir | Öngörmedi → Basit taksir
+│          (Taksirde: Teşebbüs YOK, İştirak YOK [m. 22/5]! m. 86/2 → ölüm = m. 85!)
+│
+├─► 2. İradenin OLUŞUMUNDA yanılma mı?
+│     ├─ Ceza kanunu kuralı → TCK m. 4 (mazeret değil; özel hukuk normu hatası fiilidir)
+│     └─ Maddi/nitelikli/hukuka uygunluk/haksızlık → TCK m. 30/1–4
+│
+└─► 3. İradenin İCRASINDA sapma mı? (5237 SK'da açık hüküm YOK!)
+      ├─ Kimlikte yanılma (tek kişi) → ŞAHISTA HATA
+      ├─ Nedensellik bağında sapma → SORUMLULUĞA ETKİSİ YOK
+      ├─ Suçta sapma (baston→cam) → Kastettiğine teşebbüs + diğerine kusuruna göre
+      ├─ Tek neticeli hedefte sapma (B'siz, C ölü) → B'ye teşebbüs + C'ye kusuruna göre
+      └─ Çift neticeli hedefte sapma (B yaralı/ölü + C ölü):
+           └─ B: kast yaralamaya çevrilmez | C: 4 ihtimalin TÜMÜ tartışılır (O-B-B-K)</code></pre>
 <h4 id="b-8-kusurluluk-kusursuz-suc-olmaz-kast-taksir-ve-objektif-sorumluluk-not-s-367-381-417-458-9-11-12-ve-13-hafta">8. Kusurluluk: “Kusursuz Suç Olmaz”, Kast, Taksir ve Objektif Sorumluluk (<em>Not s. 367–381, 417–458; 9., 11.–12. ve 13. Hafta</em>) <a class="heading-anchor no-print" href="#b-8-kusurluluk-kusursuz-suc-olmaz-kast-taksir-ve-objektif-sorumluluk-not-s-367-381-417-458-9-11-12-ve-13-hafta" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <ul>
 <li><strong>Tarihsel Süreç ve İlke</strong> (<em>Not s. 368–372</em>): Başkasının fiilinden sorumluluk → objektif sorumluluk → <strong>kusurlu sorumluluk</strong> (An. m. 38, TCK m. 20: <strong>fiilin sübjektifliği</strong>). Nazi Almanyası kaynaklı <em>fail kusuru / yaşam biçimi kusurluluğu</em> reddedilir. <strong>Kusurluluğun esası:</strong> psikolojik ve normatif anlayışların birleşimiyle <em>“suçu oluşturan maddi fiile neden olan iradenin ödeve aykırı bir davranışı”</em>. <strong>Fiilin şuurlu ve iradi olması</strong> mutlak ve istisnasızdır (iradenin iktidarının ulaştığı alana dek uzanır).</li>
@@ -1694,7 +2133,52 @@ html[data-theme="dark"] .tip-badge {
 <li><strong>Nedensellik bağında sapma</strong> <em>(boğmak için dereye attı, taşa çarpıp öldü)</em>: <strong>Cezai sorumluluğa etkisi yoktur</strong> → kasten öldürme!</li>
 </ul></li>
 </ul>
+<h4 id="aktif-hatirlama-kendini-sina-8">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-8" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>Taksirli suçlarda neden teşebbüs ve iştirak (TCK m. 22/5) mümkün değildir? 765 SK'dan hangi kural değişmiştir?</li>
+<li>Basit tokat (TCK m. 86/2) sonucu düşüp ölme hâlinde neden TCK m. 87/4 değil m. 85 uygulanır? Hemofili/kalp rahatsızlığı biliniyorsa kusur türü ne olur?</li>
+<li>A, B'yi öldürmek için ateş ederken B yaralanıyor ve yanındaki C ölüyorsa B ve C bakımından sorumluluk nasıl belirlenir?</li>
+<li><em>Şahısta hata</em>, <em>tek neticeli hedefte sapma</em> ve <em>nedensellik bağında sapma</em> arasındaki temel fark nedir?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) Teşebbüs doğrudan kast ister (mantıksal bağdaşmazlık); 765 SK'da taksire iştirak varken 5237 SK <strong>m. 22/5</strong> herkesi kendi kusurundan sorumlu tutup iştiraki kaldırmıştır. (2) <strong>m. 87/4 yalnız m. 86/1 ve m. 86/3</strong>'e atıf yapar, <strong>m. 86/2'yi atlar</strong>; bünyesel durum biliniyorsa <em>bilinçli taksir</em>, bilinmiyorsa <em>basit taksir</em> olur. (3) B'ye kast yaralamaya çevrilemez (<strong>öldürmeye teşebbüs</strong>); C için peşinen olası kast denmez, <strong>O-B-B-K</strong> dört ihtimali tartışılır. (4) Şahısta hata tek hedefte kimlik yanılmasıdır; tek neticeli sapmada hedef şaşar (B'ye teşebbüs + C'ye kusuruna göre); nedensellik bağında sapmanın <strong>cezai sorumluluğa etkisi yoktur</strong>.</li>
+</ul>
 <hr/>
+</div>
+<div class="study-subsection" data-sub-id="modul-9-2-donem-konu-10-sucun-ozel-gorunus-bicimleri-tesebbus-gonullu-vazgecme-ve-istirak">
+<h3 id="modul-9-2-donem-konu-10-sucun-ozel-gorunus-bicimleri-tesebbus-gonullu-vazgecme-ve-istirak">Modül 9 (2. Dönem, Konu 10): Suçun Özel Görünüş Biçimleri — Teşebbüs, Gönüllü Vazgeçme ve İştirak <a class="heading-anchor no-print" href="#modul-9-2-donem-konu-10-sucun-ozel-gorunus-bicimleri-tesebbus-gonullu-vazgecme-ve-istirak" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Feynman Özeti — 30 Saniyede Özü</span></p>
+<p><strong>Teşebbüs</strong> ve <strong>iştirak</strong>, ceza sorumluluğunu tamamlanmadan önceki aşamaya veya diğer katılanlara genişleten bağımlı ceza normlarıdır. Teşebbüs için doğrudan kast, <em>iltibasa yer vermeyen</em> icra hareketi, elverişli hareket ve elde olmayan neden gerekir; bu yüzden <strong>taksire ve olası kasta teşebbüs olmaz</strong>, mutlak elverişsizlikte işlenemez suç doğar ve gönüllü vazgeçme (m. 36) teşebbüsten cezayı kaldırır. İştirakte ise bağlılık kuralı (m. 40) uyarınca en az iki isnat yetenekli kişi, en az teşebbüs aşamasındaki kasten/hukuka aykırı fiil, nedensel katkı ve ortak irade aranır; özgü suçlarda niteliği taşımayan yalnız şerik olabilir.</p>
+</div>
+<div class="tip-box">
+<p class="tip-title"><span class="tip-badge">İpucu</span><span>Hafıza Kodu / Akrostiş</span></p>
+<ul>
+<li><strong>Teşebbüsün 4 Unsuru (m. 35) — <code>D-İ-E-E</code>:</strong> <strong>D</strong>oğrudan kast · <strong>İ</strong>craya başlama (iltibasa yer vermeme) · <strong>E</strong>lverişli hareket (yeterlilik değil!) · <strong>E</strong>lde olmayan neden.</li>
+<li><strong>Teşebbüs Olmayan Hâller — <code>T-O-S-İ</code>:</strong> <strong>T</strong>aksir · <strong>O</strong>lası kast · <strong>S</strong>ırf ihmal (ve bölünemeyen sırf hareket/tehlike) · <strong>İ</strong>şlenemez ve sözde suç.</li>
+<li><strong>İştirakin 4 Koşulu (m. 40) — <code>2-T-N-İ</code>:</strong> En az <strong>2</strong> isnat yetenekli fail · en az <strong>T</strong>eşebbüs (kasten+hukuka aykırı) · <strong>N</strong>edensel katkı · <strong>İ</strong>ştirak iradesi.</li>
+<li><strong>3 İştirak Türü (m. 37–39) — <code>F-A-Y</code>:</strong> <strong>F</strong>aillik (müstakil, müşterek, dolaylı) · <strong>A</strong>zmettirme (m. 38) · <strong>Y</strong>ardım etme (m. 39).</li>
+</ul>
+</div>
+<h4 id="karar-agaci-9">Karar Ağacı <a class="heading-anchor no-print" href="#karar-agaci-9" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<pre class="decision-tree"><code>TEŞEBBÜS, İŞLENEMEZ/SÖZDE SUÇ VE İŞTİRAK KONTROLÜ
+│
+├─► 1. Suç tamamlanmadı mı?
+│     ├─ Taksir veya olası kast mı? → TEŞEBBÜS OLMAZ!
+│     ├─ Suçun unsurları zaten yok ama fail suç sandı → SÖZDE SUÇ (ceza yok)
+│     ├─ İcra başladı mı (iltibasa yer vermeme)? → HAYIR: Hazırlık (ceza yok)
+│     ├─ Hareket/konu elverişsiz mi?
+│     │    ├─ Mutlak (tebeşir tozu, ölüye ateş) → İŞLENEMEZ SUÇ (ceza yok)
+│     │    └─ Nispi (çelik yelek, boş cep, az zehir) → Elverişli!
+│     └─ Neden tamamlanmadı?
+│          ├─ Elde olmayan neden → TEŞEBBÜS (TCK m. 35)
+│          └─ Gönüllü vazgeçme/önleme → TCK m. 36 (yalnız tamam olan kısım cezalanır)
+│
+└─► 2. Birden çok kişi mi var?
+      ├─ Taksirli suç mu? → TCK m. 22/5: İŞTİRAK OLMAZ!
+      ├─ Araç kişi isnat yeteneksiz mi? → İştirak değil, m. 37/2 DOLAYLI FAİLLİK
+      └─ 4 koşul (m. 40) → Özgü suçta (m. 40/2) niteliği yok: azmettiren/yardım
+           └─ Vazgeçme (m. 41): Katkı kalkmalı / tüm gayrete rağmen sonuç doğmalı</code></pre>
 <h4 id="b-10-sucun-ozel-gorunus-bicimleri-tesebbus-gonullu-vazgecme-islenemez-sozde-suc-ve-istirak-not-s-477-516-14-hafta">10. Suçun Özel Görünüş Biçimleri: Teşebbüs, Gönüllü Vazgeçme, İşlenemez/Sözde Suç ve İştirak (<em>Not s. 477–516; 14. Hafta</em>) <a class="heading-anchor no-print" href="#b-10-sucun-ozel-gorunus-bicimleri-tesebbus-gonullu-vazgecme-islenemez-sozde-suc-ve-istirak-not-s-477-516-14-hafta" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <ul>
 <li><strong>Suça Teşebbüs</strong> (TCK m. 35; <em>Not s. 477–495</em>): <em>Genişletici ceza normudur</em>; suç yolu (<em>iter criminis</em>): düşünce → karar → hazırlık (özgürlük alanı) → icra → tamamlanma → son bulma. 765’teki eksik/tam teşebbüs kaldırılmış görünse de m. 35/2’de <em>“zarar veya tehlikenin ağırlığına göre”</em> denilerek fiilen sürer (ağır. müebbet → 13–20, müebbet → 9–15 yıl, diğerleri 1/4–3/4 indirim).
@@ -1717,12 +2201,23 @@ html[data-theme="dark"] .tip-badge {
 <blockquote>
 <p><strong>Final Sınavı Notu</strong> (<em>Not s. 514–515</em>): Final klasik (%20 1. dönem, %80 2. dönem), bütünleme büyük olasılıkla testtir. <em>Haksız tahrik</em> dışında kitabın tamamından sorumluluk vardır (<em>Suçu Etkileyen Haller</em> ve <em>kastın bilme–isteme unsurları</em> kitaptan okunmalıdır). Bir pratikte genellikle en fazla 1–2 kurum sorulur.</p>
 </blockquote>
+<h4 id="aktif-hatirlama-kendini-sina-9">Aktif Hatırlama — Kendini Sına <a class="heading-anchor no-print" href="#aktif-hatirlama-kendini-sina-9" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
+<ol>
+<li>Olası kasta neden teşebbüs olmaz? <em>Elverişli hareket</em> ile <em>yeterli hareket</em> farkını az zehir ve çelik yelek/tebeşir tozu örnekleriyle açıklayın.</li>
+<li>Gönüllü vazgeçme (TCK m. 36) ile etkin pişmanlık arasındaki temel fark nedir? Prof. Özen m. 36'ya hangi eleştiriyi getirir?</li>
+<li>İştirakte isnat yeteneği olmayan bir çocuk araç olarak kullanılırsa neden dolaylı faillik (m. 37/2) uygulanır? Özgü suçlarda (m. 40/2) niteliği taşımayan kişi fail olabilir mi?</li>
+<li>Kararlaştırılandan farklı suç işlendiğinde (<em>metruk olmayan evde yağma</em> vs. <em>hürriyeti tahdit sırasında cinsel saldırı</em>) diğer şeriklerin sorumluluğu nasıl değişir?</li>
+</ol>
+<ul>
+<li><strong>Kısa ipucu / kontrol anahtarı:</strong> (1) <em>“Netice kastı belirler”</em>: olası kastta kabullenilen netice yoksa sorumluluk da doğmaz. Az zehir veya çelik yelek <strong>nispi elverişsizlik/elverişli hareket</strong> → teşebbüs; tebeşir tozu <strong>mutlak elverişsizlik</strong> → işlenemez suç. (2) Gönüllü vazgeçme tamamlanmadan önce, etkin pişmanlık tamamlandıktan sonra (özel hükümlerde) uygulanır; Özen, öldürme kastıyla ateş edip kurtaranın yaralamadan sorumlu tutulmasını <em>kastın değiştirilmesi</em> olarak eleştirir. (3) m. 40 gereği isnat yeteneği olmayanlar fail sayısına katılmaz (<strong>m. 37/2 +1/3–1/2</strong>); özgü suçta niteliği olmayan yalnız <strong>azmettiren veya yardım eden</strong> olabilir. (4) Kararlaştırılan suçun sınırı içindeyse (<em>metruk olmayan ev</em>) hepsi sorumludur; sınırı aşıyorsa (<em>cinsel saldırı</em>) <strong>yalnız işleyen</strong> sorumludur.</li>
+</ul>
 </div>
 <nav class="chapter-pager no-print" aria-label="Bölüm geçişleri">
 <a class="pager-link pager-link--prev" href="#sinav-stratejisi"><span class="pager-label">← Önceki Bölüm</span><span class="pager-title">1. Muharrem Özen &amp; Eylem Baş Sınav DNA'sı ve Puan Stratejisi</span></a>
 <a class="pager-link pager-link--next" href="#karsilastirma-tablolari"><span class="pager-label">Sonraki Bölüm →</span><span class="pager-title">3. Sınavlık 10 Büyük Karşılaştırma Tablosu</span></a>
 </nav>
 </section>
+
 <section class="study-section" data-section-id="karsilastirma-tablolari">
 <h2 id="karsilastirma-tablolari">3. Sınavlık 10 Büyük Karşılaştırma Tablosu <a class="heading-anchor no-print" href="#karsilastirma-tablolari" aria-label="Bu başlığa doğrudan bağlantı">#</a></h2>
 <div class="study-subsection" data-sub-id="tablo-1-ceza-hukuku-okullari-ve-bicimsel-vs-oze-iliskin-kanunilik">
@@ -2139,6 +2634,7 @@ html[data-theme="dark"] .tip-badge {
 <a class="pager-link pager-link--next" href="#cikmis-sorular"><span class="pager-label">Sonraki Bölüm →</span><span class="pager-title">4. Gerçek 2019 Ara Sınavı ve Güz Dönemi Pratik Çalışması Çözümleri (12 Gerçek Soru)</span></a>
 </nav>
 </section>
+
 <section class="study-section" data-section-id="cikmis-sorular">
 <h2 id="cikmis-sorular">4. Gerçek 2019 Ara Sınavı ve Güz Dönemi Pratik Çalışması Çözümleri (12 Gerçek Soru) <a class="heading-anchor no-print" href="#cikmis-sorular" aria-label="Bu başlığa doğrudan bağlantı">#</a></h2>
 <blockquote>
@@ -2148,7 +2644,7 @@ html[data-theme="dark"] .tip-badge {
 <h3 id="b-2019-ceza-hukuku-genel-hukumler-2-b-ara-sinavi-6-soru">2019 Ceza Hukuku Genel Hükümler (2/B) Ara Sınavı (6 Soru) <a class="heading-anchor no-print" href="#b-2019-ceza-hukuku-genel-hukumler-2-b-ara-sinavi-6-soru" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
 <p><em>Not: 2. Dönem 1. Hafta dersinde yeni konu işlenmemiş; Ar. Gör. Eylem Baş, 2019 Ara Sınavı sorularını çözerken öğrencilerin en sık yaptığı hataları paylaşmıştır. Sınavda kanun metni kullanmak yasak olduğundan madde numarası yazılması zorunlu tutulmamış, ancak kurumların ve gerekçelerin doğru kurulması esas alınmıştır.</em></p>
 <hr/>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="b-2019-vize-soru-1-20-puan">
 <h4 id="b-2019-vize-soru-1-20-puan">2019 Vize — Soru 1 (20 Puan) <a class="heading-anchor no-print" href="#b-2019-vize-soru-1-20-puan" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>(A), 25.1.2005 tarihinde çocuk düşürme suçunu işlemiştir. 765 sayılı TCK döneminde bu suç 469. maddede şu şekilde düzenlenmiştir: “Gebelik süresi on haftadan fazla olan çocuğunu isteyerek düşüren kadına bir yıldan dört yıla kadar hapis cezası verilir.” 5237 sayılı TCK döneminde ise bu suç 100. maddede “Gebelik süresi on haftadan fazla olan kadının çocuğunu isteyerek düşürmesi halinde, bir yıla kadar hapis veya adli para cezasına hükmolunur.” şeklinde düzenlenmiştir. (A) hakkında yargılamaya 25.1.2006 tarihinde başlanmıştır. Hâkim olsaydınız (A)'nın ceza sorumluluğunu bahsi geçen hükümlerden hangisine dayanarak belirleyeceğinizi gerekçeli olarak açıklayınız. (20 puan)</p>
 <details class="answer-box">
@@ -2171,7 +2667,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="b-2019-vize-soru-2-20-puan">
 <h4 id="b-2019-vize-soru-2-20-puan">2019 Vize — Soru 2 (20 Puan) <a class="heading-anchor no-print" href="#b-2019-vize-soru-2-20-puan" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>Türk vatandaşı (A), 31.12.2018 tarihinde Ankara'da, Türk vatandaşı olan ve aynı evde yaşayan (B) ve (C)'yi tasarlayarak öldürmüş ve 1.1.2019 tarihinde Ukrayna'ya kaçmıştır. (A)'nın Türkiye'de yargılanmasının mümkün olup olmadığını ve eğer mümkünse (A)'nın Ukrayna'dan istenmesine ilişkin süreci gerekçeli olarak açıklayınız. (20 puan)</p>
 <details class="answer-box">
@@ -2198,7 +2694,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="b-2019-vize-soru-3-20-puan">
 <h4 id="b-2019-vize-soru-3-20-puan">2019 Vize — Soru 3 (20 Puan) <a class="heading-anchor no-print" href="#b-2019-vize-soru-3-20-puan" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>(A), alzheimer ve şeker hastası olan annesi (B) ile birlikte yaşamaktadır. Ancak hafta içi işe gittiği saatlerde (B)'yle ilgilenmesi, ilaçlarını vermesi ve evin temizliğini yapması için Özbek asıllı (Ö) ile aylık 1.500 TL'ye anlaşmıştır. (Ö), (B)'ye bakmaktan çok sıkılmış ve bir gün (B)'ye ilaç vermesi gerekmesine karşın, “şimdi hiç bununla uğraşamam” deyip, bu düşüncesinden haberi olmayan Özbekistan'daki sevgilisi (S) ile Skype'tan görüntülü ve sesli bir şekilde uzun uzun konuşmuştur. (B), ilacını alamadığı için ölmüştür. Olayda kimin ya da kimlerin ceza sorumluluğu olduğunu gerekçeli olarak açıklayınız. (20 puan)</p>
 <details class="answer-box">
@@ -2229,7 +2725,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="b-2019-vize-soru-4-10-puan">
 <h4 id="b-2019-vize-soru-4-10-puan">2019 Vize — Soru 4 (10 Puan) <a class="heading-anchor no-print" href="#b-2019-vize-soru-4-10-puan" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>TCK'nın “Bulaşıcı Hastalıklara İlişkin Tedbirlere Aykırı Davranma” başlıklı 195. maddesi şu şekildedir: “Bulaşıcı hastalıklardan birine yakalanmış veya bu hastalıklardan ölmüş kimsenin bulunduğu yerin karantina altına alınmasına dair yetkili makamlarca alınan tedbirlere uymayan kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.” TCK'nın söz konusu hükmü ne tür bir ceza normudur? Türünü ve özelliklerini açıklayınız. (10 puan)</p>
 <details class="answer-box">
@@ -2254,7 +2750,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="b-2019-vize-soru-5-10-puan">
 <h4 id="b-2019-vize-soru-5-10-puan">2019 Vize — Soru 5 (10 Puan) <a class="heading-anchor no-print" href="#b-2019-vize-soru-5-10-puan" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>TCK'nın 109. maddesinde öngörülen “Kişiyi Hürriyetinden Yoksun Kılma” suçunun basit hâli şu şekildedir: “Bir kimseyi hukuka aykırı olarak bir yere gitmek veya bir yerde kalmak hürriyetinden yoksun bırakan kişiye, bir yıldan beş yıla kadar hapis cezası verilir.” Hareket esas olmak üzere gerçekleştirilen tasnif bakımından bu suçun ne tür bir suç olduğunu özelliklerini belirterek açıklayınız. (10 puan)</p>
 <details class="answer-box">
@@ -2268,11 +2764,14 @@ html[data-theme="dark"] .tip-badge {
 </ul>
 <p><strong>Örnek Gerekçeli Cevap:</strong> Hareket esas alınarak yapılan suç tasnifi bakımından <code>TCK m. 109</code>'daki kişiyi hürriyetinden yoksun kılma suçu tipik bir <strong>kesintisiz (mütemadi) suçtur</strong> ve aynı zamanda <strong>serbest hareketli bir suçtur</strong>.</p>
 <ol>
-<li><strong>Kesintisiz (Mütemadi) Suç Niteliği:</strong> Ani suçların aksine kesintisiz suç işlenmekle birlikte tükenmez. Bir suçun kesintisiz sayılabilmesi için <strong>iki özelliğin birlikte</strong> bulunması zorunludur: Ders kitabında bu ikinci koşula karşıt örnek olarak <em>birden çok evlilik suçu</em> verilir: İkinci evlilikte ihlal uzun süre devam eder, ancak fail evliliği tek başına kendi iradesiyle bitiremeyip mahkeme kararına ihtiyaç duyduğundan bu suç kesintisiz sayılmaz. Oysa <code>TCK m. 109</code>'da hürriyet kısıtlaması devam eder ve fail mağduru serbest bırakarak ihlale her an son verebilir. Kesintisiz suçlarda suç, <strong>kesintinin gerçekleştiği anda</strong> işlenmiş sayılır (zaman, yer, zamanaşımı ve meşru savunma bakımından belirleyicidir).
+<li><strong>Kesintisiz (Mütemadi) Suç Niteliği:</strong> Ani suçların aksine kesintisiz suç işlenmekle birlikte tükenmez. Bir suçun kesintisiz sayılabilmesi için <strong>iki özelliğin birlikte</strong> bulunması zorunludur:
 <ul>
 <li>Failin davranışının kendisinin değil, bu davranıştan doğan <strong>ihlalin (hukuka aykırı durumun) belli bir süre devam etmesi</strong>;</li>
 <li>Failin devam eden bu hukuka aykırı duruma <strong>kendi iradi davranışıyla son verme imkânına sahip olması</strong>.</li>
 </ul></li>
+</ol>
+<p>Ders kitabında bu ikinci koşula karşıt örnek olarak <em>birden çok evlilik suçu</em> verilir: İkinci evlilikte ihlal uzun süre devam eder, ancak fail evliliği tek başına kendi iradesiyle bitiremeyip mahkeme kararına ihtiyaç duyduğundan bu suç kesintisiz sayılmaz. Oysa <code>TCK m. 109</code>'da hürriyet kısıtlaması devam eder ve fail mağduru serbest bırakarak ihlale her an son verebilir. Kesintisiz suçlarda suç, <strong>kesintinin gerçekleştiği anda</strong> işlenmiş sayılır (zaman, yer, zamanaşımı ve meşru savunma bakımından belirleyicidir).</p>
+<ol>
 <li><strong>Serbest Hareketli Suç Niteliği:</strong> <code>TCK m. 109</code>'un metninde suçun hangi vasıtayla işleneceği belirtilmemiştir. Dolayısıyla fail bu suçu sonucu doğurmaya elverişli <strong>her türlü davranışla</strong> (mağdurun kolunu tutarak, bağlayarak, bir odaya kilitleyerek vb.) işleyebilir.</li>
 </ol>
 <p><strong>TCK Maddesi &amp; Ders Notu Referansı:</strong> <code>TCK m. 109</code>; <code>d2_h01</code> (Not s. 195), <code>d1_h13</code> (Not s. 181, 184–186).</p>
@@ -2281,7 +2780,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="b-2019-vize-soru-6-20-puan">
 <h4 id="b-2019-vize-soru-6-20-puan">2019 Vize — Soru 6 (20 Puan) <a class="heading-anchor no-print" href="#b-2019-vize-soru-6-20-puan" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>Genişletici, daraltıcı ve ilerletici yorum çeşitlerini örnek vererek açıklayınız. (20 puan)</p>
 <details class="answer-box">
@@ -2320,7 +2819,7 @@ html[data-theme="dark"] .tip-badge {
 <h3 id="b-2018-2019-guz-donemi-pratik-calismasi-gecmis-yil-sinav-sorulari-6-soru">2018–2019 Güz Dönemi Pratik Çalışması — Geçmiş Yıl Sınav Soruları (6 Soru) <a class="heading-anchor no-print" href="#b-2018-2019-guz-donemi-pratik-calismasi-gecmis-yil-sinav-sorulari-6-soru" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
 <p><em>Not: <code>d1_h07</code> (Not s. 76–82) metninde yer alan bu 6 sorunun tamamı geçmiş senelerin gerçek sınav sorularıdır. Kaynakta resmi puan baremi yazmadığından, puan anahtarları 2019 Ara Sınavı standardına paralel olarak örnek rubrik şeklinde (20'şer/15'er puan üzerinden) düzenlenmiştir.</em></p>
 <hr/>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="guz-pratik-calismasi-soru-1-erdem-egitim-kurumu-ornek-20-puan">
 <h4 id="guz-pratik-calismasi-soru-1-erdem-egitim-kurumu-ornek-20-puan">Güz Pratik Çalışması — Soru 1 (Erdem / Eğitim Kurumu — Örnek 20 Puan) <a class="heading-anchor no-print" href="#guz-pratik-calismasi-soru-1-erdem-egitim-kurumu-ornek-20-puan" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>Erdem, 2.6.2005 tarihinde kanuna aykırı bir eğitim kurumu açmıştır. Erdem'in bu faaliyeti 12.6.2005 tarihinde yetkili makamlarca fark edilmiştir ve kurum kapatılmıştır. Kanuna aykırı eğitim kurumu açtığı gerekçesiyle, Erdem'in bu fiiliyle ilgili yargılamaya 8.9.2007'de başlanmıştır. Erdem hakkında verilen 8 aylık hapis cezası Yargıtay'ın onamasıyla 4.4.2013 tarihinde kesinleşmiştir. Bu tarihten sonra Erdem'in cezasının infazına, infaz kurumunda başlanmıştır. Bu suçla ilgili olarak 5237 sayılı TCK'nın yürürlüğe girdiği ilk hâli bakımından madde 263'te öngörülen ceza “altı aydan üç yıla kadar hapis cezası”dır. 5377 sayılı Türk Ceza Kanunu'nda Değişiklik Yapılmasına Dair Kanun ile bu suç için öngörülen ceza “üç aydan bir yıla kadar hapis veya adli para cezası” şeklinde değiştirilmiştir ve bu değişiklik 7.7.2005'te yürürlüğe girmiştir. 29.4.2013 tarihinde ise bu suç, 6460 sayılı Hukuk Usulü Muhakemeleri Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunla yürürlükten kaldırılmıştır. Olayı ceza kanunlarının zaman bakımından uygulanması açısından değerlendiriniz.</p>
 <details class="answer-box">
@@ -2343,7 +2842,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="guz-pratik-calismasi-soru-2-aydin-intihara-tesvik-ornek-15-puan">
 <h4 id="guz-pratik-calismasi-soru-2-aydin-intihara-tesvik-ornek-15-puan">Güz Pratik Çalışması — Soru 2 (Aydın / İntihara Teşvik — Örnek 15 Puan) <a class="heading-anchor no-print" href="#guz-pratik-calismasi-soru-2-aydin-intihara-tesvik-ornek-15-puan" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>Köşe yazarı olan Aydın, 1.6.2005 tarihinde yayımlanan bir gazeteye yazdığı yazıyla başkalarını intihara alenen teşvik etmiştir. Aydın'ın bu faaliyeti neticesinde hiç kimse intihar etmemiştir. Aydın'ın bu fiili 10.6.2005'te yetkili makamlarca fark edilmiştir. 15.6.2005'te yargılama başlamıştır. Yargılama sonunda Aydın hakkında verilen 5 yıllık hapis cezası 20.7.2005 tarihinde kesinleşmiştir. 765 sayılı TCK'da intihara yönlendirmeyle ilgili olan suç “Birini intihara ikna ve buna yardım eden kimse müntehirin intiharı vuku bulduğu takdirde (intihar edenin ölümü hâlinde) üç seneden on seneye kadar ağır hapis cezasına mahkûm olur.” şeklindeydi. 5237 sayılı TCK'nın yürürlüğe girdiği ilk hâlinde TCK m. 84/3: “Başkalarını intihara alenen teşvik eden kişi, üç yıldan sekiz yıla kadar hapis cezası ile cezalandırılır. Bu fiilin basın ve yayın yolu ile işlenmesi hâlinde, kişi dört yıldan on yıla kadar hapis cezası ile cezalandırılır.” şeklinde düzenlenmişti. 8.7.2005 tarihinde yayımlanarak yürürlüğe giren 5377 sayılı Türk Ceza Kanunu'nda Değişiklik Yapılmasına Dair Kanun m. 10 ile 84/3'ün son cümlesi yürürlükten kaldırılmıştır. TCK m. 84/3 artık; “Başkalarını intihara alenen teşvik eden kişi, üç yıldan sekiz yıla kadar hapis cezası ile cezalandırılır.” şeklindedir. Olayı ceza kanunlarının zaman bakımından uygulanması açısından değerlendiriniz.</p>
 <details class="answer-box">
@@ -2367,7 +2866,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="guz-pratik-calismasi-soru-3-cafer-ursula-tck-m-11-vs-m-14-ornek-20-puan">
 <h4 id="guz-pratik-calismasi-soru-3-cafer-ursula-tck-m-11-vs-m-14-ornek-20-puan">Güz Pratik Çalışması — Soru 3 (Cafer &amp; Ursula — <code>TCK m. 11</code> vs. <code>m. 14</code> — Örnek 20 Puan) <a class="heading-anchor no-print" href="#guz-pratik-calismasi-soru-3-cafer-ursula-tck-m-11-vs-m-14-ornek-20-puan" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>80 yaşındaki Türk vatandaşı Cafer, gittiği (A) ülkesinin vatandaşı 20 yaşındaki Ursula'ya 5237 sayılı TCK m. 105'te düzenlenen cinsel taciz suçunu işlemiştir. Bu suçu işledikten bir gün sonra Türkiye'ye dönmüştür. Bu suç için öngörülen ceza 5237 sayılı TCK m. 105 uyarınca “üç aydan iki yıla kadar hapis veya adli para cezası”dır. Cafer'in Türkiye'de bu suçtan dolayı cezalandırılması mümkün müdür? Gerekçeli olarak açıklayınız. <em>(Not: 5237 sayılı TCK m. 105'te düzenlenen cinsel taciz suçu TCK m. 13 kapsamında yer alan suçlardan değildir!)</em></p>
 <details class="answer-box">
@@ -2399,7 +2898,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="guz-pratik-calismasi-soru-4-spk-tebligi-acik-norm-ornek-15-puan">
 <h4 id="guz-pratik-calismasi-soru-4-spk-tebligi-acik-norm-ornek-15-puan">Güz Pratik Çalışması — Soru 4 (SPK Tebliği &amp; Açık Norm — Örnek 15 Puan) <a class="heading-anchor no-print" href="#guz-pratik-calismasi-soru-4-spk-tebligi-acik-norm-ornek-15-puan" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>Sermaye Piyasası Kurulu'nun 10.6.2007 tarihinde çıkardığı tebliğde gösterilen fiilin 20.3.2008 tarihinde gerçekleştirildiği gerekçesiyle, X A.Ş. yönetim kurulu üyelerinin her birine Sermaye Piyasası Kanunu'nun 103. maddesindeki, “Bu kanuna dayanılarak yapılan düzenlemelere, belirtilen standart ve formlara ve Kurulca alınan genel ve özel nitelikteki kararlara aykırı hareket eden kişilere Kurul tarafından yirmi bin Türk Lirasından iki yüz elli bin Türk Lirasına kadar idari para cezası verilir.” şeklindeki hükmü doğrultusunda, 50'şer bin TL idari para cezası verilmiştir. Olayı Kabahatler Kanunu hükmünü de göz önünde bulundurarak kanunilik ilkesi çerçevesinde değerlendiriniz.</p>
 <details class="answer-box">
@@ -2429,7 +2928,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="guz-pratik-calismasi-soru-5-almanya-da-sahte-euro-tck-m-13-ornek-15-puan">
 <h4 id="guz-pratik-calismasi-soru-5-almanya-da-sahte-euro-tck-m-13-ornek-15-puan">Güz Pratik Çalışması — Soru 5 (Almanya'da Sahte Euro — <code>TCK m. 13</code> — Örnek 15 Puan) <a class="heading-anchor no-print" href="#guz-pratik-calismasi-soru-5-almanya-da-sahte-euro-tck-m-13-ornek-15-puan" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>Türk vatandaşı (A) ile Alman vatandaşı (B), 10.5.2018 tarihinde Almanya'da sahte Euro basarak TCK'nın 197. maddesinde öngörülen parada sahtecilik suçunu işlemişlerdir. 15.5.2018 tarihinde ise (A) ve (B) tatil yapmak amacıyla Alanya'ya gelmişlerdir. Yapılan ihbar üzerine yetkili makamlarca yakalanan (A) ve (B)'nin Türkiye'de yargılanmalarının mümkün olup olmadığını tartışınız.</p>
 <details class="answer-box">
@@ -2455,7 +2954,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="guz-pratik-calismasi-soru-6-30-5-2005-ates-30-8-2005-olum-ornek-15-puan">
 <h4 id="guz-pratik-calismasi-soru-6-30-5-2005-ates-30-8-2005-olum-ornek-15-puan">Güz Pratik Çalışması — Soru 6 (30.5.2005 Ateş / 30.8.2005 Ölüm — Örnek 15 Puan) <a class="heading-anchor no-print" href="#guz-pratik-calismasi-soru-6-30-5-2005-ates-30-8-2005-olum-ornek-15-puan" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>(A), 30.5.2005 tarihinde öldürmek amacıyla (B)'nin karnına doğru bir el ateş etmiş ve kaçmıştır. Olayı görenler hemen (B)'yi hastaneye kaldırmışlardır. (B), 3 ay yoğun bakımda kalmıştır. Ancak bütün çabalara rağmen (B), 30.8.2005 tarihinde ölmüştür. (A) hakkında soruşturmaya 1.6.2005 tarihinde başlanmış ve 1.7.2005 tarihinde kovuşturma aşamasına geçilmiştir. 765 sayılı TCK'nın 448. maddesinde bu suç için öngörülen ceza “24 seneden 30 seneye kadar ağır hapis cezası” iken 5237 sayılı TCK'nın 81. maddesinde ise “Müebbet hapis cezası”dır. Ayrıca 765 sayılı TCK döneminde koşullu salıverme süresi, öngörülen cezanın 1/2'siyken 5237 sayılı TCK döneminde ise 2/3'üdür. Olayı ceza kanunlarının zaman bakımından uygulanması kapsamında değerlendiriniz.</p>
 <details class="answer-box">
@@ -2493,12 +2992,13 @@ html[data-theme="dark"] .tip-badge {
 <a class="pager-link pager-link--next" href="#olasi-sorular"><span class="pager-label">Sonraki Bölüm →</span><span class="pager-title">5. Muharrem Özen &amp; Eylem Baş Tarzı Olası 30 Sınav Sorusu (8 Vize/1. Dönem + 22 Final/2. Dönem)</span></a>
 </nav>
 </section>
+
 <section class="study-section" data-section-id="olasi-sorular">
 <h2 id="olasi-sorular">5. Muharrem Özen &amp; Eylem Baş Tarzı Olası 30 Sınav Sorusu (8 Vize/1. Dönem + 22 Final/2. Dönem) <a class="heading-anchor no-print" href="#olasi-sorular" aria-label="Bu başlığa doğrudan bağlantı">#</a></h2>
 <div class="study-subsection" data-sub-id="b-1-donem-vize-finalin-20-si-olasi-8-soru-soru-1-8">
 <h3 id="b-1-donem-vize-finalin-20-si-olasi-8-soru-soru-1-8">1. Dönem (Vize &amp; Finalin %20'si): Olası 8 Soru (Soru 1–8) <a class="heading-anchor no-print" href="#b-1-donem-vize-finalin-20-si-olasi-8-soru-soru-1-8" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
 <hr/>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-1-bicimsel-vs-oze-iliskin-kanunilik-kiyas-yasagi-ve-kaynaklar">
 <h4 id="soru-1-bicimsel-vs-oze-iliskin-kanunilik-kiyas-yasagi-ve-kaynaklar">Soru 1 — Biçimsel vs. Öze İlişkin Kanunilik, Kıyas Yasağı ve Kaynaklar <a class="heading-anchor no-print" href="#soru-1-bicimsel-vs-oze-iliskin-kanunilik-kiyas-yasagi-ve-kaynaklar" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>Ceza hukukunda <strong>biçimsel kanunilik ilkesi</strong> ile <strong>öze ilişkin kanunilik ilkesini</strong> avantaj ve dezavantajlarıyla karşılaştırınız; Türk hukukunun tercihini belirtiniz. Ayrıca <strong>kıyas yasağının</strong> (<code>TCK m. 2/3</code>) mutlak bir yasak olup olmadığını ve <strong>idarenin düzenleyici işlemleriyle suç/ceza koyma yasağının</strong> (<code>TCK m. 2/2</code>) açık ceza normu karşısındaki durumunu örneklerle açıklayınız.</p>
 <details class="answer-box">
@@ -2526,7 +3026,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-2-zaman-bakimindan-uygulama-sucun-islendigi-zaman-ve-gecici-sureli-kanunlar">
 <h4 id="soru-2-zaman-bakimindan-uygulama-sucun-islendigi-zaman-ve-gecici-sureli-kanunlar">Soru 2 — Zaman Bakımından Uygulama, Suçun İşlendiği Zaman ve Geçici/Süreli Kanunlar <a class="heading-anchor no-print" href="#soru-2-zaman-bakimindan-uygulama-sucun-islendigi-zaman-ve-gecici-sureli-kanunlar" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>Aşağıdaki üç alt olayı ceza kanunlarının <strong>zaman bakımından uygulanması</strong> ilkeleri çerçevesinde ayrı ayrı çözünüz:</p>
 <ul>
@@ -2553,7 +3053,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-3-yer-bakimindan-uygulama-karma-olayi-tck-m-8-11-12-13-14">
 <h4 id="soru-3-yer-bakimindan-uygulama-karma-olayi-tck-m-8-11-12-13-14">Soru 3 — Yer Bakımından Uygulama Karma Olayı (<code>TCK m. 8, 11, 12, 13, 14</code>) <a class="heading-anchor no-print" href="#soru-3-yer-bakimindan-uygulama-karma-olayi-tck-m-8-11-12-13-14" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>Aşağıdaki dört bağımsız olayda <strong>Türkiye'nin yargılama yetkisi</strong> bulunup bulunmadığını ilgili TCK maddelerini ve muhakeme şartlarını belirterek değerlendiriniz:</p>
 <ol>
@@ -2585,7 +3085,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-4-kisi-bakimindan-uygulama-yabanci-mahkeme-kararlarinin-taninmasi-ve-mahsup">
 <h4 id="soru-4-kisi-bakimindan-uygulama-yabanci-mahkeme-kararlarinin-taninmasi-ve-mahsup">Soru 4 — Kişi Bakımından Uygulama, Yabancı Mahkeme Kararlarının Tanınması ve Mahsup <a class="heading-anchor no-print" href="#soru-4-kisi-bakimindan-uygulama-yabanci-mahkeme-kararlarinin-taninmasi-ve-mahsup" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>Ceza kanunlarının <strong>kişi bakımından uygulama alanına</strong> iç hukuktan ve uluslararası hukuktan getirilen sınırlamaları (özellikle <em>yasama sorumsuzluğu vs. dokunulmazlığı</em>, <em>Cumhurbaşkanının cezai sorumluluğu</em> ve <em>diplomatik bağışıklık</em>) karşılaştırarak açıklayınız. Ardından Türkiye dışında verilen <strong>yabancı mahkeme kararlarının tanınması</strong> (<code>TCK m. 17</code>), <strong>yeniden yargılama</strong> (<code>TCK m. 9</code>) ve <strong>cezadan mahsup</strong> (<code>TCK m. 16</code>) kurallarını özetleyiniz.</p>
 <details class="answer-box">
@@ -2625,7 +3125,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-5-suclularin-geri-verilmesi-belcika-sarti-ve-teknik-ceza-hukuku-okulunun-elestirileri">
 <h4 id="soru-5-suclularin-geri-verilmesi-belcika-sarti-ve-teknik-ceza-hukuku-okulunun-elestirileri">Soru 5 — Suçluların Geri Verilmesi, “Belçika Şartı” ve Teknik Ceza Hukuku Okulunun Eleştirileri <a class="heading-anchor no-print" href="#soru-5-suclularin-geri-verilmesi-belcika-sarti-ve-teknik-ceza-hukuku-okulunun-elestirileri" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <ol>
 <li><strong>Suçluların geri verilmesi</strong> (yabancı bir devletin Türkiye'den iade talebi) için aranan <strong>olumlu ve olumsuz koşulları</strong> (<code>6706 sayılı Kanun</code>), Türkiye'nin kabul ettiği <strong>karma sistemi</strong> ve <strong>“Belçika şartı”nı</strong> açıklayınız.</li>
@@ -2659,7 +3159,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-6-ceza-normu-tasnifleri-ve-genisletici-yorum-genisletici-ceza-normu">
 <h4 id="soru-6-ceza-normu-tasnifleri-ve-genisletici-yorum-genisletici-ceza-normu">Soru 6 — Ceza Normu Tasnifleri ve Genişletici Yorum ≠ Genişletici Ceza Normu <a class="heading-anchor no-print" href="#soru-6-ceza-normu-tasnifleri-ve-genisletici-yorum-genisletici-ceza-normu" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p>Ceza normlarını <strong>bağımsız</strong> (<em>tam, eksik, açık</em>) ve <strong>bağımlı</strong> (<em>direktif, tanıma/yorum, genişletici/daraltıcı, gerçekleştirici/geçici, çatışma, atıf</em>) normlar olarak birer TCK örneğiyle tasnif ediniz. Ardından <strong>genişletici yorum</strong> ile <strong>genişletici ceza normu</strong> arasındaki farkı ortaya koyunuz.</p>
 <details class="answer-box">
@@ -2706,7 +3206,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-7-sucun-kurucu-asli-unsurlari-d1-h12-ve-icra-ihmal-ihmal-suretiyle-icra-tck-m-83">
 <h4 id="soru-7-sucun-kurucu-asli-unsurlari-d1-h12-ve-icra-ihmal-ihmal-suretiyle-icra-tck-m-83">Soru 7 — Suçun Kurucu/Asli Unsurları (<code>d1_h12</code>) ve İcra–İhmal–İhmal Suretiyle İcra (<code>TCK m. 83</code>) <a class="heading-anchor no-print" href="#soru-7-sucun-kurucu-asli-unsurlari-d1-h12-ve-icra-ihmal-ihmal-suretiyle-icra-tck-m-83" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <ol>
 <li>Prof. Dr. Muharrem Özen ve Prof. Dr. Zeki Hafızoğulları'nın sistematiğine göre <strong>suçun kurucu (asli) unsurları</strong> ile <strong>tali unsurları</strong> arasındaki farkı ve 2'li / 3'lü / 4'lü suç teorisi ayrımlarını açıklayınız.</li>
@@ -2747,7 +3247,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-8-hareket-ve-neticeye-gore-suc-tasnifleri-ve-nedensellik-bagi">
 <h4 id="soru-8-hareket-ve-neticeye-gore-suc-tasnifleri-ve-nedensellik-bagi">Soru 8 — Hareket ve Neticeye Göre Suç Tasnifleri ve Nedensellik Bağı <a class="heading-anchor no-print" href="#soru-8-hareket-ve-neticeye-gore-suc-tasnifleri-ve-nedensellik-bagi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <ol>
 <li><strong>Harekete göre</strong> (<em>serbest / bağlı / seçimlik hareketli</em> ve <em>ani / kesintisiz / itiyadi</em>) ile <strong>neticeye göre</strong> (<em>neticesiz / neticeli; zarar / somut tehlike / soyut tehlike</em>) suç tasniflerini birer TCK örneğiyle açıklayınız.</li>
@@ -2797,7 +3297,7 @@ html[data-theme="dark"] .tip-badge {
 </div>
 <div class="study-subsection" data-sub-id="b-2-donem-finalin-80-i-odakli-klasik-kisa-pratikler-olasi-22-soru-soru-9-30">
 <h3 id="b-2-donem-finalin-80-i-odakli-klasik-kisa-pratikler-olasi-22-soru-soru-9-30">2. Dönem (Finalin %80'i — Odaklı Klasik &amp; Kısa Pratikler): Olası 22 Soru (Soru 9–30) <a class="heading-anchor no-print" href="#b-2-donem-finalin-80-i-odakli-klasik-kisa-pratikler-olasi-22-soru-soru-9-30" aria-label="Bu başlığa doğrudan bağlantı">#</a></h3>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-9-ihlalsiz-suc-olmaz-hukuka-aykirilik-ve-hukuka-uygunluk-nedenlerinin-genel-nitelikleri">
 <h4 id="soru-9-ihlalsiz-suc-olmaz-hukuka-aykirilik-ve-hukuka-uygunluk-nedenlerinin-genel-nitelikleri">Soru 9: “İhlalsiz Suç Olmaz”, Hukuka Aykırılık ve Hukuka Uygunluk Nedenlerinin Genel Nitelikleri <a class="heading-anchor no-print" href="#soru-9-ihlalsiz-suc-olmaz-hukuka-aykirilik-ve-hukuka-uygunluk-nedenlerinin-genel-nitelikleri" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Klasik — 20 Puan):</strong> Prof. Dr. Muharrem Özen ve Prof. Dr. Zeki Hafızoğulları'nın benimsediği suç teorisi ışığında; <strong>“ihlalsiz suç olmaz”</strong> ilkesini açıklayınız. Bu kapsamda <strong>3'lü ve 2'li suç anlayışı</strong>, <strong>biçimsel ve maddi hukuka aykırılık</strong>, <strong>suçun hukuki konusu ile maddi konusu</strong> (hayvanların durumu ve mağdurun 5 grubu dahil) ve <strong>hukuka uygunluk nedenlerinin genel niteliklerini</strong> (objektif etki, genel etki ve <em>TBK m. 64</em> istisnasının izahı) gerekçeli olarak ortaya koyunuz.</p>
 <details class="answer-box">
@@ -2830,7 +3330,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-10-isnat-yetenegi-yas-kucuklugu-ve-sagir-dilsizlik-pratigi">
 <h4 id="soru-10-isnat-yetenegi-yas-kucuklugu-ve-sagir-dilsizlik-pratigi">Soru 10: İsnat Yeteneği — Yaş Küçüklüğü ve Sağır-Dilsizlik Pratiği <a class="heading-anchor no-print" href="#soru-10-isnat-yetenegi-yas-kucuklugu-ve-sagir-dilsizlik-pratigi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Kısa Pratik — 20 Puan):</strong> 11 yaşındaki <strong>(A)</strong>, kırtasiyeden beğendiği bir kalem kutusunu parasını ödemeden çantasına koyarak alır. Aynı hafta 14 yaşındaki işitme ve konuşma engelli (sağır ve dilsiz) <strong>(B)</strong> ile 17 yaşındaki sağır ve dilsiz <strong>(C)</strong> ayrı ayrı birer mağazadan telefon çalarlar. Ayrıca 10 yaşındaki <strong>(D)</strong>, kendisine yumrukla saldıran <strong>(E)</strong>'den kurtulmak için taş fırlatarak <strong>(E)</strong>'yi yaralar. <strong>(A)</strong>, <strong>(B)</strong>, <strong>(C)</strong> ve <strong>(D)</strong>'nin cezai sorumluluklarını ve <strong>isnat yeteneğinin sistematik yerini</strong> Özen–Hafızoğulları ekolüne göre gerekçeli olarak değerlendiriniz.</p>
 <details class="answer-box">
@@ -2856,7 +3356,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-11-akil-hastaligi-tck-m-32-ve-gecici-nedenler-alkol-uyusturucu-tck-m-34-actio-libera-in-causa">
 <h4 id="soru-11-akil-hastaligi-tck-m-32-ve-gecici-nedenler-alkol-uyusturucu-tck-m-34-actio-libera-in-causa">Soru 11: Akıl Hastalığı (<code>TCK m. 32</code>) ve Geçici Nedenler / Alkol–Uyuşturucu (<code>TCK m. 34</code>, <em>Actio Libera in Causa</em>) <a class="heading-anchor no-print" href="#soru-11-akil-hastaligi-tck-m-32-ve-gecici-nedenler-alkol-uyusturucu-tck-m-34-actio-libera-in-causa" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Kısa Pratik — 20 Puan):</strong> Kleptomani (çalmaktan kendini alamama) boyutunda akıl hastası olan <strong>(A)</strong>, bir mağazadan ceket çalar; ertesi gün kavga ettiği komşusu <strong>(B)</strong>'yi yumrukla yaralar. Öte yandan tren makinisti <strong>(M)</strong>, görevdeki bir seferi sabote edip kargaşa çıkarmayı planlamakta fakat cesaret bulamadığı için bilerek alkol alarak sarhoş olup makası değiştirmez ve kaza sonucu ölümlere yol açar. <strong>(A)</strong>'nın iki fiili ile <strong>(M)</strong>'nin fiilini <strong>TCK m. 32, m. 34 ve</strong> <em>actio libera in causa</em> <strong>(sebebinde serbest hareketler)</strong> çerçevesinde değerlendiriniz.</p>
 <details class="answer-box">
@@ -2880,7 +3380,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-12-genel-af-vs-ozel-af-tck-m-65-ve-dava-ceza-zamanasimi-tck-m-66-72">
 <h4 id="soru-12-genel-af-vs-ozel-af-tck-m-65-ve-dava-ceza-zamanasimi-tck-m-66-72">Soru 12: Genel Af vs. Özel Af (<code>TCK m. 65</code>) ve Dava/Ceza Zamanaşımı (<code>TCK m. 66–72</code>) <a class="heading-anchor no-print" href="#soru-12-genel-af-vs-ozel-af-tck-m-65-ve-dava-ceza-zamanasimi-tck-m-66-72" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Klasik —</strong> <em>2. Dönem 9. Hafta Dersteki Quiz Sorusu + Zamanaşımı</em> <strong>— 20 Puan):</strong> TCK'ya göre <strong>genel af</strong> ve <strong>özel affı</strong> (yetkili organ, Cumhurbaşkanının yetkisi, orman suçları istisnası ve adli sicil/arşiv kaydı dahil) örnek vererek ve hukuki sonuçlarını karşılaştırarak açıklayınız. Ardından <strong>dava zamanaşımı (<code>m. 66–67</code>)</strong> ile <strong>ceza zamanaşımının (<code>m. 68–72</code>)</strong> temel farklarını ve sürelerini belirtiniz.</p>
 <details class="answer-box">
@@ -2910,7 +3410,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-13-sikayet-tck-m-73-uzlasma-cmk-m-253-ve-onodeme-tck-m-75-pratigi">
 <h4 id="soru-13-sikayet-tck-m-73-uzlasma-cmk-m-253-ve-onodeme-tck-m-75-pratigi">Soru 13: Şikâyet (<code>TCK m. 73</code>), Uzlaşma (<code>CMK m. 253</code>) ve Önödeme (<code>TCK m. 75</code>) Pratiği <a class="heading-anchor no-print" href="#soru-13-sikayet-tck-m-73-uzlasma-cmk-m-253-ve-onodeme-tck-m-75-pratigi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Kısa Pratik — 20 Puan):</strong> <strong>(A)</strong>, <strong>(B)</strong> ve <strong>(C)</strong> fikir ve eylem birliği içinde, evli çift <strong>(M1)</strong> ile <strong>(M2)</strong>'nin konutuna gündüz vakti rızaları dışında girer (TCK m. 116/1 — şikâyete bağlı). <strong>(M1)</strong> faillerin üçünü de 10.01.2019'da öğrenir; <strong>(M2)</strong> ise 15.08.2019'da öğrenir. <strong>(M1)</strong> yalnızca <strong>(B)</strong> ve <strong>(C)</strong>'den şikâyetçi olup arkadaşı <strong>(A)</strong>'dan şikâyetçi olmadığını beyan eder; duruşmanın 2. celsesinde de <strong>(B)</strong> hakkındaki şikâyetini geri almak ister ancak <strong>(B)</strong> bunu kabul etmez. Ayrıca <strong>(M1)</strong>'in şikâyetten vazgeçerken “tazminat davası da açmayacağım” dediği tutanağa geçer. Soruyu <strong>TCK m. 73</strong> çerçevesinde çözünüz; <strong>uzlaşma</strong> (<code>CMK m. 253</code>) ve <strong>önödeme</strong> (<code>TCK m. 75</code>, 2016 değişikliği) kurumlarının temel işleyişini de kısaca karşılaştırınız.</p>
 <details class="answer-box">
@@ -2940,7 +3440,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-14-kanun-hukmunu-icra-ve-amirin-emri-tck-m-24-anayasa-m-137">
 <h4 id="soru-14-kanun-hukmunu-icra-ve-amirin-emri-tck-m-24-anayasa-m-137">Soru 14: Kanun Hükmünü İcra ve Amirin Emri (<code>TCK m. 24</code>, Anayasa <code>m. 137</code>) <a class="heading-anchor no-print" href="#soru-14-kanun-hukmunu-icra-ve-amirin-emri-tck-m-24-anayasa-m-137" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Kısa Pratik — 20 Puan):</strong> <strong>(1)</strong> Bir vatandaş, komşusunun balkonundan kaçmaya çalışan hırsızı yakalayıp polis gelinceye dek zapt eder; ancak başka bir olayda komşular yakaladıkları hırsızı boğulma tehlikesi geçireceği kömürlüğe kapatırlar. <strong>(2)</strong> İzinli olmadığı hâlde bir kamu kurumu müdürü <strong>(M)</strong>, memuru <strong>(K)</strong>'ya kendi yerine imza atmasını sözlü olarak emreder; ertesi gün ise <strong>(M)</strong>'nin yerine gelen müdür, <strong>(K)</strong>'ya ihale dosyasında sahte belge düzenlemesini emreder. <strong>(3)</strong> Bir mobilyacı çırağına “çek tahsil etme” emri verir. Tüm fiilleri <strong>TCK m. 24</strong>, <strong>Anayasa m. 137</strong> ve <strong>CMK m. 90</strong> çerçevesinde değerlendiriniz.</p>
 <details class="answer-box">
@@ -2970,7 +3470,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-15-mesru-savunma-tck-m-25-1-ve-zorunluluk-hali-tck-m-25-2-karsilastirmali-pratik-olayi">
 <h4 id="soru-15-mesru-savunma-tck-m-25-1-ve-zorunluluk-hali-tck-m-25-2-karsilastirmali-pratik-olayi">Soru 15: Meşru Savunma (<code>TCK m. 25/1</code>) ve Zorunluluk Hali (<code>TCK m. 25/2</code>) Karşılaştırmalı Pratik Olayı <a class="heading-anchor no-print" href="#soru-15-mesru-savunma-tck-m-25-1-ve-zorunluluk-hali-tck-m-25-2-karsilastirmali-pratik-olayi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Karşılaştırmalı Pratik — 20 Puan):</strong> <strong>Olay I:</strong> Eşi <strong>(K)</strong> istemediği hâlde <strong>(E)</strong> zorla cinsel ilişkide bulunmak üzere <strong>(K)</strong>'yı yumruklamaya başlar; <strong>(K)</strong> komodinin üzerindeki abajurla <strong>(E)</strong>'ye vurarak elmacık kemiğini kırar. Ertesi hafta bir barda <strong>(S)</strong>, <strong>(T)</strong>'ye ağır küfürler eder; <strong>(T)</strong> de <strong>(S)</strong>'ye tokat atar. <strong>Olay II:</strong> Kış günü dağda fırtınaya yakalanan <strong>(D)</strong>, donmamak için boş bir kulübenin camını kırıp içeri girer, odun yakar ve dolaptaki yemekleri yer. Diğer yandan açık denizde batan yolcu gemisinin kaptanı <strong>(G)</strong>, panikle yolcuları beklemeden ilk filikaya binip kaçar; kurtulmak için filikaya asılan bir yolcuyu iter ve yolcu boğulur. Tüm kişilerin durumlarını <strong>meşru savunma</strong>, <strong>zorunluluk hali</strong>, <strong>TCK m. 129</strong> ve <strong>TBK m. 64</strong> çerçevesinde karşılaştırmalı olarak çözünüz.</p>
 <details class="answer-box">
@@ -3001,7 +3501,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-16-hakkin-kullanilmasi-tck-m-26-1-ve-ilgilinin-rizasi-tck-m-26-2">
 <h4 id="soru-16-hakkin-kullanilmasi-tck-m-26-1-ve-ilgilinin-rizasi-tck-m-26-2">Soru 16: Hakkın Kullanılması (<code>TCK m. 26/1</code>) ve İlgilinin Rızası (<code>TCK m. 26/2</code>) <a class="heading-anchor no-print" href="#soru-16-hakkin-kullanilmasi-tck-m-26-1-ve-ilgilinin-rizasi-tck-m-26-2" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Klasik —</strong> <em>2. Dönem 11.–12. Hafta Dersteki Quiz Sorusu</em> <strong>— 20 Puan):</strong> TCK m. 26'da düzenlenen <strong>hakkın kullanılması</strong> (özellikle hekimlik, sportif faaliyetler ve <strong>basın özgürlüğünün 4 koşulu</strong>) ile <strong>ilgilinin rızası</strong> hukuka uygunluk nedenlerinin kapsam, geçerlilik şartları ve sınırlarını (geçerli ve geçersiz hak grupları, <strong>ötenazi</strong> ve <strong>örtülü rıza</strong> dahil) örnekler vererek açıklayınız.</p>
 <details class="answer-box">
@@ -3034,7 +3534,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-17-hukuka-uygunluk-nedenlerinde-sinirin-asilmasi-tck-m-27-1-2">
 <h4 id="soru-17-hukuka-uygunluk-nedenlerinde-sinirin-asilmasi-tck-m-27-1-2">Soru 17: Hukuka Uygunluk Nedenlerinde Sınırın Aşılması (<code>TCK m. 27/1–2</code>) <a class="heading-anchor no-print" href="#soru-17-hukuka-uygunluk-nedenlerinde-sinirin-asilmasi-tck-m-27-1-2" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Kısa Pratik — 20 Puan):</strong> Gece vakti evine silahla giren hırsızı etkisiz hâle getirmek için meşru savunma hâlinde olan <strong>(A)</strong>, büyük panik ve korku içinde elindeki tabancayla ardı ardına ateş ederek zaten yere düşüp etkisizleşmiş hırsızı öldürür. Başka bir olayda ise <strong>(B)</strong>, bir komşusunun bahçesine giren başıboş köpeği kovmak amacıyla zorunluluk hali içinde hareket ederken dikkat ve özen göstermeyerek komşunun cam serasını taşla kırar. <strong>(A)</strong> ve <strong>(B)</strong>'nin sorumluluklarını <strong>TCK m. 27/1 ve 27/2</strong> kapsamında değerlendiriniz.</p>
 <details class="answer-box">
@@ -3060,7 +3560,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-18-suclarin-ictimai-i-bilesik-suc-tck-m-42-ve-zincirleme-suc-tck-m-43-1-3">
 <h4 id="soru-18-suclarin-ictimai-i-bilesik-suc-tck-m-42-ve-zincirleme-suc-tck-m-43-1-3">Soru 18: Suçların İçtimaı I — Bileşik Suç (<code>TCK m. 42</code>) ve Zincirleme Suç (<code>TCK m. 43/1–3</code>) <a class="heading-anchor no-print" href="#soru-18-suclarin-ictimai-i-bilesik-suc-tck-m-42-ve-zincirleme-suc-tck-m-43-1-3" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Karşılaştırmalı Pratik — 20 Puan):</strong> <strong>Olay I:</strong> <strong>(A)</strong>, âşık olduğu <strong>(B)</strong>'yi kaçırmak için eve gider; karşı çıkan anne <strong>(C)</strong>'yi kaçırmayı kolaylaştırmak amacıyla öldürür ve <strong>(B)</strong>'yi kaçırır. Başka bir olayda <strong>(D)</strong>, apartman dairesinin kapısını kırıp girerek içeriden dizüstü bilgisayar çalar. <strong>Olay II:</strong> <strong>(E)</strong>, yazlıkta olduğunu bildiği <strong>(M)</strong>'nin evinden eşyaların tamamını bir kerede taşıyamayacağını düşünerek ikişer gün arayla üç gece eve girip farklı eşyalar çalar. Ayrıca <strong>(F)</strong>, komşusunu üç gün üst üste tokatlar ve <strong>bir hafta sonra</strong> da aynı sokaktaki <strong>4 kişiye tek seferde</strong> 10 dakika boyunca hakaret eder. Tüm olaylarda <strong>suç sayısının tespiti</strong>, <strong>bileşik suç (m. 42)</strong> ve <strong>zincirleme suç (m. 43/1–3)</strong> ilkelerini uygulayarak faillerin hangi suçlardan yargılanacağını açıklayınız.</p>
 <details class="answer-box">
@@ -3090,7 +3590,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-19-suclarin-ictimai-ii-farkli-neviden-fikri-ictima-tck-m-44-ve-gorunuste-ictima-catisma-normlari">
 <h4 id="soru-19-suclarin-ictimai-ii-farkli-neviden-fikri-ictima-tck-m-44-ve-gorunuste-ictima-catisma-normlari">Soru 19: Suçların İçtimaı II — Farklı Neviden Fikri İçtima (<code>TCK m. 44</code>) ve Görünüşte İçtima (Çatışma Normları) <a class="heading-anchor no-print" href="#soru-19-suclarin-ictimai-ii-farkli-neviden-fikri-ictima-tck-m-44-ve-gorunuste-ictima-catisma-normlari" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Pratik — 20 Puan):</strong> <strong>Olay I:</strong> <strong>(A)</strong>, hasmı <strong>(B)</strong>'yi öldürmek için bir el ateş eder; kurşun <strong>(B)</strong>'nin vücudundan geçip hemen arkasında duran <strong>(C)</strong>'ye isabet eder; <strong>(B)</strong> ölür, <strong>(C)</strong> ağır yaralanır. <strong>Olay II:</strong> 20 yaşındaki <strong>(K)</strong>, 17 yaşındaki <strong>(L)</strong> ile yoğun saatte herkesin bulunduğu Kurtuluş Parkında rızaen cinsel ilişkiye girer (<strong>TCK m. 104/1</strong> şikâyete bağlı 2–5 yıl hapis; <strong>TCK m. 225</strong> re'sen 6 ay–1 yıl hapis). İki olayı <strong>Prof. Dr. Muharrem Özen'in görüşü ile Yargıtay uygulaması arasındaki farkı</strong> vurgulayarak <strong>TCK m. 44</strong> ve <strong>görünüşte içtima (genel–özel, tüketen, asli–tali norm ilkeleri)</strong> bakımından çözünüz.</p>
 <details class="answer-box">
@@ -3119,7 +3619,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-20-kisa-sureli-hapis-cezasina-secenek-yaptirimlar-m-50-hapis-cezasinin-ertelenmesi-m-51-hagb-cmk-m-231-ve-adli-para-cezasi-m-52">
 <h4 id="soru-20-kisa-sureli-hapis-cezasina-secenek-yaptirimlar-m-50-hapis-cezasinin-ertelenmesi-m-51-hagb-cmk-m-231-ve-adli-para-cezasi-m-52">Soru 20: Kısa Süreli Hapis Cezasına Seçenek Yaptırımlar (<code>m. 50</code>), Hapis Cezasının Ertelenmesi (<code>m. 51</code>), HAGB (<code>CMK m. 231</code>) ve Adli Para Cezası (<code>m. 52</code>) <a class="heading-anchor no-print" href="#soru-20-kisa-sureli-hapis-cezasina-secenek-yaptirimlar-m-50-hapis-cezasinin-ertelenmesi-m-51-hagb-cmk-m-231-ve-adli-para-cezasi-m-52" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Kısa Pratik / Karşılaştırma — 20 Puan):</strong> <strong>(1)</strong> Hakaret suçundan (TCK m. 125 — hapis <strong>veya</strong> adli para cezası) yargılanan sanığa hâkim seçimlik yaptırımlardan <strong>4 ay hapis cezası</strong> vermiş; sanık bu kısa süreli hapsin <strong>adli para cezasına çevrilmesini</strong> talep etmiştir. <strong>(2)</strong> 66 yaşındaki <strong>(D)</strong> hakkında ise ilk kez işlediği bir suçtan <strong>2 yıl 8 ay hapis cezası</strong> verilmiştir. <strong>(D)</strong>'nin hapis cezası ertelenebilir mi? Ayrıca <strong>TCK m. 50</strong> (zorunlu çevirme ve taksir istisnası dahil), <strong>m. 51</strong>, <strong>HAGB (CMK m. 231)</strong> ve <strong>adli para cezasının (m. 52)</strong> temel farklarını açıklayınız.</p>
 <details class="answer-box">
@@ -3151,7 +3651,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-21-guvenlik-tedbirleri-m-53-60-tekerrur-m-58-tuzel-kisiler-m-60-ve-cezanin-bireysellestirilmesi-m-61-62">
 <h4 id="soru-21-guvenlik-tedbirleri-m-53-60-tekerrur-m-58-tuzel-kisiler-m-60-ve-cezanin-bireysellestirilmesi-m-61-62">Soru 21: Güvenlik Tedbirleri (<code>m. 53–60</code>), Tekerrür (<code>m. 58</code>), Tüzel Kişiler (<code>m. 60</code>) ve Cezanın Bireyselleştirilmesi (<code>m. 61–62</code>) <a class="heading-anchor no-print" href="#soru-21-guvenlik-tedbirleri-m-53-60-tekerrur-m-58-tuzel-kisiler-m-60-ve-cezanin-bireysellestirilmesi-m-61-62" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Klasik — 20 Puan):</strong> Güvenlik tedbirlerini cezalardan ayıran temel özellikleri ve suç şartının iki istisnasını açıklayınız. Ardından <strong>belli hakları kullanmaktan yoksun bırakılma (<code>m. 53</code> fer'i ceza tartışması)</strong>, <strong>müsadere (<code>m. 54–55</code>)</strong>, <strong>tekerrür (<code>m. 58</code> — 765 vs. 5237 farkı!)</strong>, <strong>tüzel kişiler hakkında güvenlik tedbirleri (<code>m. 60</code>)</strong> ve <strong>cezanın belirlenmesi/bireyselleştirilmesi sırasını (<code>m. 61–62</code>)</strong> özetleyiniz.</p>
 <details class="answer-box">
@@ -3180,7 +3680,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-22-kusurluluk-dogrudan-kast-vs-olasi-kast-tck-m-21-1-2-pratik-olayi">
 <h4 id="soru-22-kusurluluk-dogrudan-kast-vs-olasi-kast-tck-m-21-1-2-pratik-olayi">Soru 22: Kusurluluk — Doğrudan Kast vs. Olası Kast (<code>TCK m. 21/1–2</code>) Pratik Olayı <a class="heading-anchor no-print" href="#soru-22-kusurluluk-dogrudan-kast-vs-olasi-kast-tck-m-21-1-2-pratik-olayi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Kısa Pratik — 20 Puan):</strong> <strong>Olay I:</strong> <strong>(A)</strong>, kendisini aldattığını düşündüğü eşi <strong>(E)</strong> ve patronunu öldürmek amacıyla bir haftalık takibin ardından ruhsatsız tabancayla ofise girer; odada <strong>(E)</strong>, patronu ve o sırada tayin işi için bulunan üçüncü kişi <strong>(Ü)</strong> vardır. <strong>(A)</strong> kimseye “çekilin” demeden, <strong>hedef göstermeksizin</strong> kısa mesafeden üç el ateş eder ve üçü de ölür. <strong>Olay II:</strong> <strong>(B)</strong>, bir iş yerinin sigorta parasını almak veya siyasi mesaj vermek amacıyla, insan öldürme amacı gütmeksizin gece geç saatte cadde üzerindeki dükkâna <strong>bomba</strong> koyar; “gece bu saatte geçen varsa da ne yapayım, olursa olsun” diye düşünür. Bomba patlar ve yoldan geçen <strong>(Y)</strong> ölür. <strong>Kusurluluk ilkesini</strong> (<em>fiilin sübjektifliği</em> ve <code>m. 21/1–2</code> eleştirisiyle) açıklayarak <strong>(A)</strong>'nın <strong>(Ü)</strong>'ye, <strong>(B)</strong>'nin ise <strong>(Y)</strong>'ye karşı kast türünü belirleyiniz.</p>
 <details class="answer-box">
@@ -3209,7 +3709,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-23-genel-kast-ozel-kast-ve-tasarlama-d2-h13-dersteki-quiz-sorusu-kastin-yogunlugu">
 <h4 id="soru-23-genel-kast-ozel-kast-ve-tasarlama-d2-h13-dersteki-quiz-sorusu-kastin-yogunlugu">Soru 23: Genel Kast, Özel Kast ve Tasarlama (<code>d2_h13</code> Dersteki Quiz Sorusu) + Kastın Yoğunluğu <a class="heading-anchor no-print" href="#soru-23-genel-kast-ozel-kast-ve-tasarlama-d2-h13-dersteki-quiz-sorusu-kastin-yogunlugu" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Klasik —</strong> <em>2. Dönem 13. Hafta Dersteki Quiz Sorusu</em> <strong>— 20 Puan):</strong> <strong>Genel kast</strong> ile <strong>özel kastı</strong> (saikin maddi unsurda vs. manevi unsurda yer almasının sonucunu <strong>örnekle</strong> açıklayarak) karşılaştırınız. Ardından kastın oluştuğu zamana göre türlerini (özellikle <em>sonradan oluşan kast</em>) ve kastın yoğunluğu kapsamında <strong>tasarlamaya (<code>TCK m. 82/1-a</code>) ilişkin iki teoriyi</strong> ve pratik sonuçlarını yazınız.</p>
 <details class="answer-box">
@@ -3247,7 +3747,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-24-taksir-tck-m-22-2-temel-ilke-taksirli-fiile-katilma-m-22-5-ve-bilincli-taksir-vs-olasi-kast-pratigi">
 <h4 id="soru-24-taksir-tck-m-22-2-temel-ilke-taksirli-fiile-katilma-m-22-5-ve-bilincli-taksir-vs-olasi-kast-pratigi">Soru 24: Taksir (<code>TCK m. 22</code>), 2 Temel İlke, Taksirli Fiile Katılma (<code>m. 22/5</code>) ve Bilinçli Taksir vs. Olası Kast Pratiği <a class="heading-anchor no-print" href="#soru-24-taksir-tck-m-22-2-temel-ilke-taksirli-fiile-katilma-m-22-5-ve-bilincli-taksir-vs-olasi-kast-pratigi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Pratik — 20 Puan):</strong> <strong>Olay I:</strong> Kış gecesi buzlu ve kaygan Çorum yolunda 25 yıllık otobüs şoförü <strong>(Ş)</strong>, yolcuların uyarısına rağmen “ben 25 yıldır bu yolları gözüm kapalı biliyorum, kaza yapmam” diyerek önündeki kamyonu sollamaya kalkışır; otobüs şarampole yuvarlanır, 3 yolcu ölür. Yan koltuktaki arkadaşı <strong>(Y)</strong> de “bas gaza, araba yeni, bir şey olmaz” diyerek onu cesaretlendirmiştir. <strong>Olay II:</strong> Toprak yolda 4 ton yerine 6 ton inşaat atığı taşıyan damperli kamyon sürücüsü <strong>(K)</strong>, tümsekte dingilin zıplamasıyla kopan beton borunun yol kenarında <strong>sıcaktan uyuyan çobanın</strong> başına düşüp ölümüne yol açar. <strong>Taksirin 5 unsurunu</strong>, tespitinde <strong>asla unutulmayacak 2 ilkeyi</strong>, <strong>bilinçli taksir–olası kast farkını</strong> ve <strong>TCK m. 22/5–6 ile m. 50/4</strong> sonuçlarını belirterek <strong>(Ş)</strong>, <strong>(Y)</strong> ve <strong>(K)</strong>'nın sorumluluklarını belirleyiniz.</p>
 <details class="answer-box">
@@ -3273,7 +3773,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-25-kusurlulugu-kaldiran-nedenler-m-28-ve-digerleri-objektif-sorumluluk-neticesi-sebebiyle-agirlasmis-suc-m-23">
 <h4 id="soru-25-kusurlulugu-kaldiran-nedenler-m-28-ve-digerleri-objektif-sorumluluk-neticesi-sebebiyle-agirlasmis-suc-m-23">Soru 25: Kusurluluğu Kaldıran Nedenler (<code>m. 28</code> ve Diğerleri) + Objektif Sorumluluk / Neticesi Sebebiyle Ağırlaşmış Suç (<code>m. 23</code>) <a class="heading-anchor no-print" href="#soru-25-kusurlulugu-kaldiran-nedenler-m-28-ve-digerleri-objektif-sorumluluk-neticesi-sebebiyle-agirlasmis-suc-m-23" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Karma / Kısa Pratik — 20 Puan):</strong> <strong>(A)</strong> Kendini halatla bağlayan çatı ustasını şiddetli <strong>hortum</strong> savurup yaya üzerine düşürerek yaralar; <strong>(B)</strong>'ye ise hasmı <strong>(H)</strong> silah dayayıp <strong>“çek imzalayacaksın”</strong> diyerek karşılıksız çek imzalatır; <strong>(C)</strong> ise otobüs sürerken <strong>ani sara nöbeti</strong> geçirip durağa çarpar. Öte yandan <strong>(D)</strong>, kalp hastası olduğunu bilmediği <strong>(M)</strong>'ye tartışma sırasında <strong>basit bir tokat</strong> atar (<strong>TCK m. 86/2</strong>); <strong>(M)</strong> sendeleyip yere düşerek kalp krizinden ölür. <strong>(A)</strong>, <strong>(B)</strong>, <strong>(C)</strong>'nin sorumluluklarını (mücbir sebep vs. maddi/manevi cebir ayrımıyla) ve <strong>(D)</strong>'nin sorumluluğunu <strong>TCK m. 23, m. 87/4 boşluğu, Basın K. m. 11 ve “taksir karinesi”</strong> eleştirisiyle birlikte çözünüz.</p>
 <details class="answer-box">
@@ -3303,7 +3803,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-26-hata-tck-m-30-1-4-ve-tck-m-4">
 <h4 id="soru-26-hata-tck-m-30-1-4-ve-tck-m-4">Soru 26: Hata (<code>TCK m. 30/1–4</code> ve <code>TCK m. 4</code>) <a class="heading-anchor no-print" href="#soru-26-hata-tck-m-30-1-4-ve-tck-m-4" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Kısa Pratik / Karma — 20 Puan):</strong> <strong>(1)</strong> Avcı <strong>(A)</strong>, şafak vakti çalılıkların arasındaki karaltıyı tavşan sanarak ateş eder; ancak uyuyan bir çocuk yaralanır. <strong>(2)</strong> <strong>(B)</strong>, çok değerli bir antika vazo çaldığını düşünerek evden bir vazo alır; meğer vazo 50 TL'lik ucuz bir imitasyondur. <strong>(3)</strong> Ev sahibi <strong>(E)</strong>, gece bahçe avlusunda elinde kasaturayla panik hâlinde koşan hizmetçinin sevgilisini kendisine saldıracak hırsız sanarak vurup öldürür. <strong>(4)</strong> Mahkemenin <strong>ayrılık kararını</strong> boşanma kararı sanan <strong>(K)</strong> ikinci evliliği yapar; izin almadan yurt dışına giden asker <strong>(S)</strong> ise “anne–babamın hayır duasını almaya gittim, haksızlık yaptığımı düşünmedim” der. Tüm olayları <strong>TCK m. 4</strong> ve <strong>TCK m. 30/1–4</strong> kapsamında çözünüz.</p>
 <details class="answer-box">
@@ -3331,7 +3831,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-27-sapma-d2-h14-quiz-sorusu-isabette-hedefte-sapma-765-vs-5237-sucta-sapma-ve-nedensellik-baginda-sapma">
 <h4 id="soru-27-sapma-d2-h14-quiz-sorusu-isabette-hedefte-sapma-765-vs-5237-sucta-sapma-ve-nedensellik-baginda-sapma">Soru 27: Sapma (<code>d2_h14</code> Quiz Sorusu!) — İsabette/Hedefte Sapma (765 vs. 5237), Suçta Sapma ve Nedensellik Bağında Sapma <a class="heading-anchor no-print" href="#soru-27-sapma-d2-h14-quiz-sorusu-isabette-hedefte-sapma-765-vs-5237-sucta-sapma-ve-nedensellik-baginda-sapma" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Pratik —</strong> <em>2. Dönem 14. Hafta Dersteki Quiz Sorusu</em> <strong>— 20 Puan):</strong> <strong>Olay I (Çift Neticeli):</strong> <strong>(A)</strong>, hasmı <strong>(B)</strong>'yi öldürmek için ateş eder; kurşun <strong>(B)</strong>'nin kolunu sıyırıp arkasında duran <strong>(C)</strong>'nin göğsüne isabet eder; <strong>(B)</strong> yaralanır, <strong>(C)</strong> ölür. <em>(Ayrıca kurşun (B)'ye hiç isabet etmeyip yalnız (C) ölseydi ne değişirdi — 765 ve 5237 farkıyla açıklayınız!)</em> <strong>Olay II:</strong> <strong>(D)</strong>, karanlıkta annesi sanarak hedefte tek başına duran <strong>babasını</strong> öldürür. <strong>Olay III:</strong> <strong>(E)</strong>, <strong>(F)</strong>'ye bastonla vurmak isterken <strong>(F)</strong> çekilir ve baston pahalı cam vitrini kırar. <strong>Olay IV:</strong> <strong>(G)</strong>, <strong>(H)</strong>'yi suda boğmak için nehre atar; <strong>(H)</strong> boğulmadan önce kafasını taşa çarpıp beyin kanamasından ölür. Tüm olayları hukuken nitelendiriniz <em>(özellikle (C)'nin ölümü bakımından tartışılması gereken 4 ihtimali eksiksiz yazınız!)</em>.</p>
 <details class="answer-box">
@@ -3359,7 +3859,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-28-suca-tesebbus-tck-m-35-islenemez-suc-ve-sozde-suc-pratigi">
 <h4 id="soru-28-suca-tesebbus-tck-m-35-islenemez-suc-ve-sozde-suc-pratigi">Soru 28: Suça Teşebbüs (<code>TCK m. 35</code>), İşlenemez Suç ve Sözde Suç Pratiği <a class="heading-anchor no-print" href="#soru-28-suca-tesebbus-tck-m-35-islenemez-suc-ve-sozde-suc-pratigi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Pratik — 20 Puan):</strong> <strong>Olay I:</strong> Çilingir <strong>(Ç)</strong> hırsızlık yapmak amacıyla apartmanın 3 numaralı dairesinin kapı kilidini zorlarken komşularca yakalanır. <em>(Sadece apartman girişinde yakalansaydı ne değişirdi?)</em> <strong>Olay II:</strong> <strong>(T)</strong>, dedesinin mirasına konmak için suyuna <strong>az miktarda zehir</strong> koyar; dedesi suyu az içtiği için ölmez. Başka bir olayda <strong>(K)</strong> ise hasmını öldürmek için suyuna <strong>tebeşir tozu</strong> karıştırır. <strong>(M)</strong> ise gece 03.00'te açık pencereden husumetlisi <strong>(H)</strong>'ye ateş eder; otopside <strong>(H)</strong>'nin 21.00'de kalp krizinden öldüğü anlaşılır. <em>(Metrobüste cüzdanını evde unutan yolcunun cebine el atan yankesici örneğiyle karşılaştırınız!)</em> <strong>Olay III:</strong> <strong>(S)</strong>, özel bir sahte belge düzenler fakat henüz <strong>hiçbir yerde kullanmadan</strong> pişman olup karakola teslim olur. <strong>Teşebbüsün 4 unsurunu</strong>, hazırlık–icra ölçütlerini, <strong>olası kast/taksirde teşebbüs</strong> meselesini, <strong>işlenemez suç</strong> ve <strong>sözde suçu</strong> açıklayarak olayları çözünüz.</p>
 <details class="answer-box">
@@ -3386,7 +3886,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-29-gonullu-vazgecme-tck-m-36-etkin-pismanlik-ve-istirak-halinde-gonullu-vazgecme-tck-m-41">
 <h4 id="soru-29-gonullu-vazgecme-tck-m-36-etkin-pismanlik-ve-istirak-halinde-gonullu-vazgecme-tck-m-41">Soru 29: Gönüllü Vazgeçme (<code>TCK m. 36</code>), Etkin Pişmanlık ve İştirak Halinde Gönüllü Vazgeçme (<code>TCK m. 41</code>) <a class="heading-anchor no-print" href="#soru-29-gonullu-vazgecme-tck-m-36-etkin-pismanlik-ve-istirak-halinde-gonullu-vazgecme-tck-m-41" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Kısa Pratik — 20 Puan):</strong> <strong>Olay I:</strong> <strong>(A)</strong>, kapıyı kırarak hırsızlık için girdiği öğrenci evinde yalnız kanun kitapları ve eski bir bilgisayar görünce acıyıp özür notu bırakarak hiçbir şey almadan çıkar. <strong>Olay II:</strong> <strong>(B)</strong>, Kızılay'da <strong>(C)</strong>'yi öldürmek için 5 el ateş eder; hemen ardından pişman olup <strong>(C)</strong>'yi hastaneye yetiştirir ve <strong>(C)</strong>'nin hayatı kurtulur. <strong>Olay III:</strong> Üç arkadaş bir evde hırsızlık yapmaya karar verir; dışarıdaki gözcü <strong>(G)</strong> pişman olup polise ulaşmaya çalışır. Küçük ilçede nöbetçi polis telefonla meşgul olduğundan 155'e ulaşamaz — <em>(a) 100 metre ötedeki karakola gitme imkânı varken gitmezse; (b) başka hiçbir imkânı yokken defalarca arasa da ulaşamazsa</em> <strong>(G)</strong>'nin durumunu <strong>TCK m. 36, m. 41</strong> ve <strong>etkin pişmanlık</strong> farkıyla çözünüz. <em>(Ayrıca hangi suç türlerine teşebbüsün mümkün olduğunu kısaca belirtiniz.)</em></p>
 <details class="answer-box">
@@ -3414,7 +3914,7 @@ html[data-theme="dark"] .tip-badge {
 </details>
 <hr/>
 </div>
-<div class="qa-item">
+<div class="qa-item" data-qa-id="soru-30-suca-istirak-tck-m-37-40-faillik-seriklik-baglilik-kurali-ve-ozgu-suclar-pratigi">
 <h4 id="soru-30-suca-istirak-tck-m-37-40-faillik-seriklik-baglilik-kurali-ve-ozgu-suclar-pratigi">Soru 30: Suça İştirak (<code>TCK m. 37–40</code>) — Faillik, Şeriklik, Bağlılık Kuralı ve Özgü Suçlar Pratiği <a class="heading-anchor no-print" href="#soru-30-suca-istirak-tck-m-37-40-faillik-seriklik-baglilik-kurali-ve-ozgu-suclar-pratigi" aria-label="Bu başlığa doğrudan bağlantı">#</a></h4>
 <p><strong>(Pratik — 20 Puan):</strong> <strong>Olay I:</strong> Kahvede oturan ve hiç suç fikri olmayan 4 işsiz gencin aklına, orta yaşlı <strong>(M)</strong> “şu villada el yazması eserler var, alın” diyerek hırsızlık fikrini sokar; ayrıca “çaldıklarınızı Yunan adalarına ben çıkarırım” vaadinde bulunur. Gençler villaya girer; <strong>(G1)</strong> ve <strong>(G2)</strong> içeri girer, <strong>(G3)</strong> gözcülük yapar (ancak panikleyip polise hırsızlık yaptıklarını ağzından kaçırır). Öte yandan <strong>(B)</strong>, <strong>11 yaşındaki oğlu</strong>nu kullanarak ablasını öldürtür. <strong>Olay II:</strong> Bir sivil vatandaş olan <strong>(S)</strong>, gümrük memuru <strong>(K)</strong>'yı yabancı yolculardan <strong>rüşvet almaya</strong> ikna eder ve “(K) parayı aldıktan sonra saklamana yardım ederim” der. <strong>Olay III:</strong> <strong>(T1)</strong> ve <strong>(T2)</strong>, <strong>(F)</strong>'yi kaçırmak için anlaşır; <strong>(T1)</strong> kaçırmadan önce <strong>(F)</strong>'ye zorla cinsel saldırıda bulunur. <em>(Kararlaştırılan suçun “ne pahasına olursa olsun evden para alma” olması ve ev sahibinin yaralanması hâliyle karşılaştırınız!)</em> Tüm faillerin hukuki sıfat ve sorumluluklarını <strong>TCK m. 37–40</strong> çerçevesinde belirleyiniz.</p>
 <details class="answer-box">
@@ -3453,6 +3953,7 @@ html[data-theme="dark"] .tip-badge {
 <a class="pager-link pager-link--next" href="#hizli-tekrar"><span class="pager-label">Sonraki Bölüm →</span><span class="pager-title">6. Hızlı Tekrar: Kritik TCK Maddeleri Dizini ve 25 Doğru/Yanlış Sınav Tuzağı</span></a>
 </nav>
 </section>
+
 <section class="study-section" data-section-id="hizli-tekrar">
 <h2 id="hizli-tekrar">6. Hızlı Tekrar: Kritik TCK Maddeleri Dizini ve 25 Doğru/Yanlış Sınav Tuzağı <a class="heading-anchor no-print" href="#hizli-tekrar" aria-label="Bu başlığa doğrudan bağlantı">#</a></h2>
 <div class="study-subsection" data-sub-id="kritik-tck-6706-sk-maddeleri-dizini">
@@ -3577,7 +4078,6 @@ html[data-theme="dark"] .tip-badge {
   <div class="heraldic-bar heraldic-bar--bottom" aria-hidden="true"></div>
 
   <script>
-
 (function () {
   // Tema düğmesi (portal ile ortak localStorage anahtarı)
   var themeBtn = document.getElementById('themeToggle');
@@ -3720,6 +4220,7 @@ html[data-theme="dark"] .tip-badge {
           }
         });
         subsections.forEach(function (sub) {
+          if (sub.classList.contains('qa-item')) return;
           var subHead = sub.querySelector(':scope > h3');
           var subHit = subHead && matches(subHead.textContent);
           var subQas = Array.prototype.slice.call(sub.querySelectorAll('.qa-item'));
@@ -3812,7 +4313,6 @@ html[data-theme="dark"] .tip-badge {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 })();
-
   </script>
 </body>
 </html>

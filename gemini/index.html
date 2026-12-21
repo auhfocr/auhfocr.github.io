@@ -51,11 +51,13 @@
       <div class="hero__stats" role="status">
         <span>Gemini Alt Sitesi</span>
         <span class="hero__stat-sep" aria-hidden="true">•</span>
-        <span>0 Ders</span>
+        <span>1 Çalışma Seti</span>
         <span class="hero__stat-sep" aria-hidden="true">•</span>
-        <span>Hazırlanıyor</span>
+        <span>10 Bölüm</span>
         <span class="hero__stat-sep" aria-hidden="true">•</span>
-        <span>Web / PDF / EPUB3</span>
+        <span>12 Çıkmış + 30 Olası Soru</span>
+        <span class="hero__stat-sep" aria-hidden="true">•</span>
+        <span>Web / MD / EPUB3</span>
       </div>
     </div>
   </section>
@@ -63,28 +65,93 @@
   <main>
     <div class="container">
       <div class="section-header">
-        <h2>Dersler</h2>
-        <p>Gemini sürümünde yayınlanan dersler eklendikçe burada listelenecektir.</p>
+        <h2>Dersler ve Çalışma Setleri</h2>
+        <p>Sınav çalışma kağıtları, karşılaştırma tabloları ve çıkmış soru çözümleri Web, MD ve EPUB3 olarak sunulur.</p>
       </div>
 
-      <div class="placeholder-wrap">
-        <span class="status-badge status-badge--pending">
-          <span class="status-badge__dot" aria-hidden="true"></span>
-          Hazırlanıyor
-        </span>
-        <h3 class="course-card__title" style="margin-top: 0.85rem;">Henüz Ders Eklenmedi</h3>
-        <p>
-          Bu alt site, Gemini ile hazırlanacak Web, PDF ve EPUB3 ders notları sürümleri için oluşturulmuştur.
-          İndirilebilir PDF ve EPUB3 dosyaları bu alt siteye ait <code>downloads/</code> klasöründen sunulacaktır.
-        </p>
+      <div class="course-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+        <article class="course-card course-card--ready" style="grid-column: auto;">
+          <div class="course-card__top">
+            <span class="course-card__code">GDT • Çalışma Seti</span>
+            <span class="status-badge status-badge--ready">
+              <span class="status-badge__dot" aria-hidden="true"></span>
+              Yayında
+            </span>
+          </div>
+          <h3 class="course-card__title">Genel Kamu Hukuku (GDT) — Sınav Çalışma Kağıdı &amp; Olası Sorular</h3>
+          <p class="course-card__instructor">Öğretim Üyesi: Bülent Algan</p>
+          <div class="course-card__meta">
+            <span class="meta-chip">10 Bölüm (s. 1–209)</span>
+            <span class="meta-chip">10 Karşılaştırma Tablosu</span>
+            <span class="meta-chip">42 Cevap Kutusu</span>
+            <span class="meta-chip">33 Düşünür • 20 D/Y</span>
+          </div>
+          <p class="course-card__desc">
+            Sınav DNA'sı ve puan stratejisi, 10 bölümlük yoğunlaştırılmış ders özeti, 10 büyük karşılaştırma tablosu,
+            12 çıkmış soru çözüm anahtarı, 1. ve 2. dönem için 30 olası klasik soru, 33 düşünürlük hızlı tekrar
+            sözlüğü ve 20 Doğru/Yanlış sınav tuzağı.
+          </p>
+          <div class="course-card__actions">
+            <a class="btn btn--primary" href="genel-kamu-calisma-kagidi/index.html">
+              <span>Web'de Oku</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <div class="btn-row">
+              <a class="btn btn--download" href="downloads/genel-kamu-calisma-kagidi.md" download>
+                <span>Markdown İndir</span>
+                <span class="btn-size">(306 KB)</span>
+              </a>
+              <a class="btn btn--download btn--epub" href="downloads/genel-kamu-calisma-kagidi.epub" download>
+                <span>EPUB3 İndir</span>
+                <span class="btn-size">(262 KB)</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card course-card--ready" style="grid-column: auto;">
+          <div class="course-card__top">
+            <span class="course-card__code">GDT • Kaynaklar</span>
+            <span class="status-badge status-badge--ready">
+              <span class="status-badge__dot" aria-hidden="true"></span>
+              Erişilebilir
+            </span>
+          </div>
+          <h3 class="course-card__title">GDT Örnek Sınavlar (2002–2024) &amp; Ders Notları</h3>
+          <p class="course-card__instructor">Ankara Üniversitesi Hukuk Fakültesi • 1925</p>
+          <div class="course-card__meta">
+            <span class="meta-chip">4 Örnek Sınav</span>
+            <span class="meta-chip">12 Çıkmış Soru</span>
+            <span class="meta-chip">10 Bölüm Not</span>
+            <span class="meta-chip">PDF &amp; Web</span>
+          </div>
+          <p class="course-card__desc">
+            27 Kasım 2002, 07.01.2005, 9 Mart 2021 ve 1 Mart 2024 sınav metinlerini içeren özgün PDF kitapçığı,
+            her sorunun gerekçeli puan anahtarı ve sayısallaştırılmış tam ders notları arşivi.
+          </p>
+          <div class="course-card__actions">
+            <a class="btn btn--download btn--pdf" href="GDT%20%C3%96rnek%20S%C4%B1navlar.pdf" style="padding: 0.62rem 1rem; font-size: 0.93rem;">
+              <span>Örnek Sınavlar PDF</span>
+              <span class="btn-size">(247 KB)</span>
+            </a>
+            <div class="btn-row">
+              <a class="btn btn--outline" href="genel-kamu-calisma-kagidi/index.html#cikmis-sorular" style="padding: 0.48rem 0.65rem; font-size: 0.84rem;">
+                <span>Çözüm Anahtarına Git</span>
+              </a>
+              <a class="btn btn--outline" href="../genel-kamu/index.html" style="padding: 0.48rem 0.65rem; font-size: 0.84rem;">
+                <span>Tam Ders Notları</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p style="margin: -1.6rem 0 2.6rem; text-align: center;">
         <a class="btn btn--outline" href="../index.html">
           <span aria-hidden="true">←</span>
           <span>Ana Arşive Dön</span>
         </a>
-      </div>
-
-      <!-- Gelecekte yayınlanacak ders kartları bu alanda <div class="course-grid"> içinde yer alacaktır.
-           İndirilebilir PDF ve EPUB3 dosyaları downloads/ klasörüne eklenmelidir. -->
+      </p>
 
       <div class="section-header">
         <h2>Biçimler ve Yayın İlkeleri</h2>

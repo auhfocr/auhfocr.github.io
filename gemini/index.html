@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AÜHF 1925 — Ders Notları Arşivi (Gemini)</title>
+  <meta name="description" content="Ankara Üniversitesi Hukuk Fakültesi (AÜHF 1925) ders notlarının Gemini ile hazırlanan Web, PDF ve EPUB3 sürümleri.">
+  <link rel="icon" type="image/png" href="../assets/auhf_favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/portal.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('auhf_portal_theme');
+      if (saved === 'dark' || saved === 'light') {
+        document.documentElement.setAttribute('data-theme', saved);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div class="heraldic-bar heraldic-bar--top" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="topbar__brand" href="index.html">
+        <img src="../assets/auhf_logo_thumb.png" alt="AÜHF 1925 Arması">
+        <span>AÜHF • 1925 — Gemini</span>
+      </a>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Açık ve koyu tema arasında geç">
+        <span id="themeIcon" aria-hidden="true">☾</span>
+        <span id="themeLabel">Koyu Tema</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <img class="hero__crest" src="../assets/auhf_logo_thumb.png" alt="Ankara Üniversitesi Hukuk Fakültesi 1925 Arması">
+      <p class="hero__kicker">Ankara Üniversitesi Hukuk Fakültesi • 1925</p>
+      <h1 class="hero__title">Ders Notları Arşivi — Gemini</h1>
+      <div class="hero__rule" aria-hidden="true"></div>
+      <p class="hero__lead">
+        Fakülte ders notlarının Gemini ile hazırlanan, cümleleri bozmadan imla editörlüğü ile sayısallaştırılmış
+        ve ayrıştırılmış <strong>Editör Özeti &amp; Karşılaştırma Tabloları</strong> içeren
+        <strong>Web</strong>, <strong>PDF</strong> ve <strong>EPUB3</strong> sürümleri için bağımsız alt site.
+      </p>
+      <div class="hero__stats" role="status">
+        <span>Gemini Alt Sitesi</span>
+        <span class="hero__stat-sep" aria-hidden="true">•</span>
+        <span>0 Ders</span>
+        <span class="hero__stat-sep" aria-hidden="true">•</span>
+        <span>Hazırlanıyor</span>
+        <span class="hero__stat-sep" aria-hidden="true">•</span>
+        <span>Web / PDF / EPUB3</span>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="container">
+      <div class="section-header">
+        <h2>Dersler</h2>
+        <p>Gemini sürümünde yayınlanan dersler eklendikçe burada listelenecektir.</p>
+      </div>
+
+      <div class="placeholder-wrap">
+        <span class="status-badge status-badge--pending">
+          <span class="status-badge__dot" aria-hidden="true"></span>
+          Hazırlanıyor
+        </span>
+        <h3 class="course-card__title" style="margin-top: 0.85rem;">Henüz Ders Eklenmedi</h3>
+        <p>
+          Bu alt site, Gemini ile hazırlanacak Web, PDF ve EPUB3 ders notları sürümleri için oluşturulmuştur.
+          İndirilebilir PDF ve EPUB3 dosyaları bu alt siteye ait <code>downloads/</code> klasöründen sunulacaktır.
+        </p>
+        <a class="btn btn--outline" href="../index.html">
+          <span aria-hidden="true">←</span>
+          <span>Ana Arşive Dön</span>
+        </a>
+      </div>
+
+      <!-- Gelecekte yayınlanacak ders kartları bu alanda <div class="course-grid"> içinde yer alacaktır.
+           İndirilebilir PDF ve EPUB3 dosyaları downloads/ klasörüne eklenmelidir. -->
+
+      <div class="section-header">
+        <h2>Biçimler ve Yayın İlkeleri</h2>
+        <p>Tüm dersler aynı AÜHF 1925 tipografik standartlarıyla sunulur.</p>
+      </div>
+
+      <div class="principles-grid">
+        <div class="principle-box">
+          <h3>İmla Editörlüğü &amp; Çalışma Kutuları</h3>
+          <p>
+            Ders notları cümleleri bozmadan titiz imla editörlüğünden geçirilir; özgün metinden
+            ayrıştırılmış yeşil <strong>Editör Özeti &amp; Karşılaştırma Tabloları</strong> ile desteklenir.
+          </p>
+        </div>
+        <div class="principle-box principle-box--red">
+          <h3>Web Okuma (Sphinx Book)</h3>
+          <p>
+            Türkçe kök duyarlı tam metin arama, bölüm içi gezinti, göz yormayan Caladea/Carlito tipografisi,
+            koyu tema ve her sayfada doğrudan PDF/EPUB indirme bağlantıları.
+          </p>
+        </div>
+        <div class="principle-box principle-box--green">
+          <h3>Çevrimdışı PDF &amp; EPUB3</h3>
+          <p>
+            XeLaTeX ile dizilmiş A4 baskı kalitesinde PDF ders kitapları ile Kindle, Kobo, Apple Books ve
+            mobil e-kitap okuyuculara uyumlu kapaklı EPUB3 sürümleri.
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span><strong>AÜHF • 1925</strong> — Ders Notları Arşivi (Gemini Alt Sitesi)</span>
+      <span>Öğrenci ders notlarının akademik erişilebilirlik amacıyla sayısallaştırılmış sürümüdür.</span>
+    </div>
+  </footer>
+  <div class="heraldic-bar heraldic-bar--bottom" aria-hidden="true"></div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('themeToggle');
+      var icon = document.getElementById('themeIcon');
+      var label = document.getElementById('themeLabel');
+      function sync() {
+        var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        icon.textContent = dark ? '☀' : '☾';
+        label.textContent = dark ? 'Açık Tema' : 'Koyu Tema';
+      }
+      sync();
+      btn.addEventListener('click', function () {
+        var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('auhf_portal_theme', next);
+        sync();
+      });
+    })();
+  </script>
+</body>
+</html>
